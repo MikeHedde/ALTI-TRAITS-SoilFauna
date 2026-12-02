@@ -1,0 +1,43 @@
+# -------------------------------------------------
+# ALTI-TRAITS - Local research data
+# -------------------------------------------------
+
+# Raw data
+/data/raw/
+
+# Intermediate and derived data
+/data/processed/
+
+# Working documents
+/docs/
+
+# R data files
+*.rds
+*.RData
+*.rda
+
+# Credentials and local configuration
+.Renviron
+.Renviron.*
+.env
+.env.*
+config.local.yml
+credentials.json
+secrets.yml
+
+# RStudio and R session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Temporary files
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Local package libraries
+renv/library/
+renv/staging/
+renv/cache/
