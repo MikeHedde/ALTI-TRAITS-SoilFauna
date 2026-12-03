@@ -1,0 +1,41 @@
+group,information_type,n_species,n_FR,pct_FR
+Acari,No validated trait,455,455,100
+Acari,Inherited only,0,455,0
+Acari,Other only,0,455,0
+Acari,Inherited and other,0,455,0
+Araneae,No validated trait,68,1663,4.08899579073963
+Araneae,Inherited only,0,1663,0
+Araneae,Other only,0,1663,0
+Araneae,Inherited and other,1595,1663,95.9110042092604
+Carabidae,No validated trait,73,1048,6.96564885496183
+Carabidae,Inherited only,488,1048,46.5648854961832
+Carabidae,Other only,0,1048,0
+Carabidae,Inherited and other,487,1048,46.469465648855
+Chilopoda,No validated trait,13,119,10.9243697478992
+Chilopoda,Inherited only,0,119,0
+Chilopoda,Other only,0,119,0
+Chilopoda,Inherited and other,106,119,89.0756302521008
+Collembola,No validated trait,18,639,2.8169014084507
+Collembola,Inherited only,0,639,0
+Collembola,Other only,0,639,0
+Collembola,Inherited and other,621,639,97.1830985915493
+Crassiclitellata,No validated trait,86,149,57.7181208053691
+Crassiclitellata,Inherited only,0,149,0
+Crassiclitellata,Other only,0,149,0
+Crassiclitellata,Inherited and other,63,149,42.2818791946309
+Diplopoda,No validated trait,19,280,6.78571428571429
+Diplopoda,Inherited only,0,280,0
+Diplopoda,Other only,0,280,0
+Diplopoda,Inherited and other,261,280,93.2142857142857
+Enchytraeidae,No validated trait,48,48,100
+Enchytraeidae,Inherited only,0,48,0
+Enchytraeidae,Other only,0,48,0
+Enchytraeidae,Inherited and other,0,48,0
+Formicidae,No validated trait,1,237,0.421940928270042
+Formicidae,Inherited only,0,237,0
+Formicidae,Other only,0,237,0
+Formicidae,Inherited and other,236,237,99.57805907173
+Oniscidea,No validated trait,13,246,5.28455284552846
+Oniscidea,Inherited only,0,246,0
+Oniscidea,Other only,7,246,2.84552845528455
+Oniscidea,Inherited and other,226,246,91.869918699187

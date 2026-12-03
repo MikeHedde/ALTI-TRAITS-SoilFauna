@@ -1,0 +1,11 @@
+check,pass,severity
+Ten target groups,TRUE,error
+Unique species IDs,TRUE,error
+Accepted species only,TRUE,error
+All selected species have accepted FR status,TRUE,error
+No excluded habitat retained,TRUE,error
+All selected IDs have accepted name in lookup,TRUE,error
+No orphan synonym IDs,TRUE,error
+Counts reconcile,TRUE,error
+Diagnostic counts reproduced,TRUE,warning
+No new Opisthopora families,TRUE,warning

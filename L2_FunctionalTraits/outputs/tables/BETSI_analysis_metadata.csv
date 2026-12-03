@@ -1,0 +1,2 @@
+snapshot_date,snapshot_file,extraction_date,betsir_version,analysis_date,r_version,script_version,execution_time_seconds
+2026-12-02,data/raw/BETSI/BETSI_snapshot_2026-12-02.rds,2026-12-02 13:33:10 UTC,0.1.0,2026-12-02 21:05:43 UTC,R version 4.5.1 (2025-06-13 ucrt),0.1.0,11.72

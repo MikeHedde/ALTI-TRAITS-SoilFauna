@@ -1,0 +1,9 @@
+check,passed
+Unique taxonomic identifiers,TRUE
+Unique semantic identifiers,TRUE
+No trait without value,TRUE
+No value without trait name,TRUE
+All documented trait names matched to semantic tree,TRUE
+No ambiguous documented semantic labels,TRUE
+Taxon-trait counts consistent,TRUE
+Functional completeness counts consistent,TRUE

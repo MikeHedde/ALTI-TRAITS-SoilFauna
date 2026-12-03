@@ -1,0 +1,105 @@
+"scenario","n_sources","n_pairs","proportion"
+"All traits",0,1,6.96272158861456e-06
+"All traits",1,135866,0.945997131358705
+"All traits",2,4377,0.0304758323933659
+"All traits",3,1280,0.00891228363342663
+"All traits",4,688,0.00479035245296682
+"All traits",5,406,0.00282686496497751
+"All traits",6,230,0.00160142596538135
+"All traits",7,162,0.00112796089735556
+"All traits",8,91,0.000633607664563925
+"All traits",9,92,0.000640570386152539
+"All traits",10,62,0.000431688738494103
+"All traits",11,45,0.000313322471487655
+"All traits",12,47,0.000327247914664884
+"All traits",13,32,0.000222807090835666
+"All traits",14,28,0.000194956204481208
+"All traits",15,32,0.000222807090835666
+"All traits",16,12,8.35526590633747e-05
+"All traits",17,16,0.000111403545417833
+"All traits",18,16,0.000111403545417833
+"All traits",19,22,0.00015317987494952
+"All traits",20,12,8.35526590633747e-05
+"All traits",21,10,6.96272158861456e-05
+"All traits",22,10,6.96272158861456e-05
+"All traits",23,7,4.87390511203019e-05
+"All traits",24,4,2.78508863544582e-05
+"All traits",25,8,5.57017727089165e-05
+"All traits",26,8,5.57017727089165e-05
+"All traits",27,5,3.48136079430728e-05
+"All traits",28,5,3.48136079430728e-05
+"All traits",29,2,1.39254431772291e-05
+"All traits",30,8,5.57017727089165e-05
+"All traits",31,2,1.39254431772291e-05
+"All traits",32,3,2.08881647658437e-05
+"All traits",33,2,1.39254431772291e-05
+"All traits",34,3,2.08881647658437e-05
+"All traits",35,5,3.48136079430728e-05
+"All traits",36,2,1.39254431772291e-05
+"All traits",37,1,6.96272158861456e-06
+"All traits",38,5,3.48136079430728e-05
+"All traits",39,2,1.39254431772291e-05
+"All traits",40,1,6.96272158861456e-06
+"All traits",41,2,1.39254431772291e-05
+"All traits",44,1,6.96272158861456e-06
+"All traits",45,1,6.96272158861456e-06
+"All traits",46,1,6.96272158861456e-06
+"All traits",48,1,6.96272158861456e-06
+"All traits",52,1,6.96272158861456e-06
+"All traits",57,1,6.96272158861456e-06
+"All traits",65,1,6.96272158861456e-06
+"All traits",72,1,6.96272158861456e-06
+"All traits",77,1,6.96272158861456e-06
+"All traits",93,1,6.96272158861456e-06
+"Excluding inherited traits",0,1,1.44316804248687e-05
+"Excluding inherited traits",1,61614,0.889193557697858
+"Excluding inherited traits",2,4300,0.0620562258269353
+"Excluding inherited traits",3,1279,0.018458119263407
+"Excluding inherited traits",4,688,0.00992899613230965
+"Excluding inherited traits",5,406,0.00585926225249668
+"Excluding inherited traits",6,230,0.00331928649771979
+"Excluding inherited traits",7,162,0.00233793222882872
+"Excluding inherited traits",8,91,0.00131328291866305
+"Excluding inherited traits",9,92,0.00132771459908792
+"Excluding inherited traits",10,62,0.000894764186341858
+"Excluding inherited traits",11,45,0.00064942561911909
+"Excluding inherited traits",12,47,0.000678288979968828
+"Excluding inherited traits",13,32,0.000461813773595797
+"Excluding inherited traits",14,28,0.000404087051896323
+"Excluding inherited traits",15,32,0.000461813773595797
+"Excluding inherited traits",16,12,0.000173180165098424
+"Excluding inherited traits",17,16,0.000230906886797899
+"Excluding inherited traits",18,16,0.000230906886797899
+"Excluding inherited traits",19,22,0.000317496969347111
+"Excluding inherited traits",20,12,0.000173180165098424
+"Excluding inherited traits",21,10,0.000144316804248687
+"Excluding inherited traits",22,10,0.000144316804248687
+"Excluding inherited traits",23,7,0.000101021762974081
+"Excluding inherited traits",24,4,5.77267216994747e-05
+"Excluding inherited traits",25,8,0.000115453443398949
+"Excluding inherited traits",26,8,0.000115453443398949
+"Excluding inherited traits",27,5,7.21584021243434e-05
+"Excluding inherited traits",28,5,7.21584021243434e-05
+"Excluding inherited traits",29,2,2.88633608497373e-05
+"Excluding inherited traits",30,8,0.000115453443398949
+"Excluding inherited traits",31,2,2.88633608497373e-05
+"Excluding inherited traits",32,3,4.3295041274606e-05
+"Excluding inherited traits",33,2,2.88633608497373e-05
+"Excluding inherited traits",34,3,4.3295041274606e-05
+"Excluding inherited traits",35,5,7.21584021243434e-05
+"Excluding inherited traits",36,2,2.88633608497373e-05
+"Excluding inherited traits",37,1,1.44316804248687e-05
+"Excluding inherited traits",38,5,7.21584021243434e-05
+"Excluding inherited traits",39,2,2.88633608497373e-05
+"Excluding inherited traits",40,1,1.44316804248687e-05
+"Excluding inherited traits",41,2,2.88633608497373e-05
+"Excluding inherited traits",44,1,1.44316804248687e-05
+"Excluding inherited traits",45,1,1.44316804248687e-05
+"Excluding inherited traits",46,1,1.44316804248687e-05
+"Excluding inherited traits",48,1,1.44316804248687e-05
+"Excluding inherited traits",52,1,1.44316804248687e-05
+"Excluding inherited traits",57,1,1.44316804248687e-05
+"Excluding inherited traits",65,1,1.44316804248687e-05
+"Excluding inherited traits",72,1,1.44316804248687e-05
+"Excluding inherited traits",77,1,1.44316804248687e-05
+"Excluding inherited traits",93,1,1.44316804248687e-05

@@ -1,0 +1,72 @@
+trait_name,inherited,path
+Adult_activity,FALSE,Trait > Phenology > Adult_activity
+Adult_activity_medium,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium
+Altitudinal_distribution,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution
+Altitudinal_zone_preference,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference
+Antenna_categorical_length,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length
+Antenna_length,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length
+Body_diameter,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter
+Body_length,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length
+Body_shape,FALSE,Trait > Morphology > Growth_and_development > Body_shape
+Body_width,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width
+Breeding,FALSE,Trait > Phenology > Breeding
+Calcareous_preferences,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences
+Carbon,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon
+Carbonates,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates
+Circadian_activity_rhythm,FALSE,Trait > Physiology > Circadian_activity_rhythm
+Clutch_size,FALSE,Trait > Physiology > Clutch > Clutch_size
+Cn_ratio,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio
+Collembola_maxnumber_visualorgan_class,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class
+Conglobation,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation
+Costal_wing_nervure_length,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length
+Diet,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet
+Dry_body_weight,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight
+Ecomorphosis,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis
+Elytra_length,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length
+Eye_diameter,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter
+Female_body_diameter,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter
+Female_body_length,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length
+Female_body_width,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width
+Foraging,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging
+Fresh_body_weight,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight
+Furcula_length,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length
+Gizzard_extension,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension
+Habitat,FALSE,Ecological_preference > Habitat
+Humidity_preference,FALSE,Ecological_preference > Humidity_preference
+Humus_form,FALSE,Ecological_preference > Soil_preference > Humus_form
+Integument,TRUE,Trait > Morphology > Relation > Protection > Integument
+Leg_length,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length
+Male_body_diameter,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter
+Male_body_length,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length
+Male_body_width,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width
+Mandible_height,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height
+Mandible_length,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length
+Mandible_width,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width
+Mating_strategy,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy
+Max_number_of_visual_organs,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs
+Maximum_depth_of_the_pronotum,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum
+Maximum_width_of_the_elytra,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra
+Maximum_width_of_the_head,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head
+Maximum_width_of_the_pronotum,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum
+Metafemora_maximum_length,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length
+Metafemora_maximum_width,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width
+Metarsi_maximum_length,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length
+Metatibia_maximum_length,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length
+Microhabitat,FALSE,Ecological_preference > Microhabitat
+Motion_strategies,FALSE,Trait > Behaviour > Motion_strategies
+Mouthpart_type,TRUE,Trait > Morphology > Nutrition > Mouthpart_type
+Nitrogen,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen
+Overwintering_life_cycle_stadium,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium
+Parental_care,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care
+Postantennal_organ,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ
+Pronotum_length,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length
+Radial_wing_nervure_length,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length
+Reproduction_type,FALSE,Trait > Physiology > Reproduction_type
+Respiratory_organ_type,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type
+Scales,FALSE,Trait > Morphology > Relation > Protection > Scales
+Soil_ph_distribution,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution
+Soil_pH_range,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range
+Soil_texture,FALSE,Ecological_preference > Soil_preference > Soil_texture
+Trichobotria,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria
+Trochanter_maximum_length,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length
+Wing_development,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development

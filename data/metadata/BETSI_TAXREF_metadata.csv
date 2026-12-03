@@ -1,0 +1,7 @@
+parameter,value
+TAXREF input,data/processed/TAXREF/TAXREF_FR.rds
+BETSI input,data/raw/BETSI/BETSI_snapshot_2026-12-02.rds
+TAXREF MD5,35031042a75e7567c9d2ef0534f8a52c
+BETSI MD5,1752d9dfaf362a0b65ae0dc423637f1f
+run date,2026-12-02
+matching policy,V4: multiple BETSI IDs per CD_REF; all edges safe

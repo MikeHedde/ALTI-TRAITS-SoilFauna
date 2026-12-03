@@ -1,0 +1,396 @@
+trait_id,trait_name,parent_trait_id,parent_trait_name,level,path,label,root_category,documented,terminal_node,inherited
+1409908,Ecological_preference,,,0,Ecological_preference,Ecological_preference,Ecological_preference,FALSE,FALSE,FALSE
+1410058,Vertical_position,1409908,Ecological_preference,1,Ecological_preference > Vertical_position,  |-- Vertical_position,Ecological_preference,FALSE,TRUE,FALSE
+1409909,Altitude_preference,1409908,Ecological_preference,1,Ecological_preference > Altitude_preference,  |-- Altitude_preference,Ecological_preference,FALSE,FALSE,FALSE
+1169666,Altitudinal_distribution,1409909,Altitude_preference,2,Ecological_preference > Altitude_preference > Altitudinal_distribution,    |-- Altitudinal_distribution,Ecological_preference,TRUE,TRUE,FALSE
+1169720,Altitudinal_zone_preference,1409909,Altitude_preference,2,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,    |-- Altitudinal_zone_preference,Ecological_preference,TRUE,FALSE,FALSE
+1169721,Montane_zone,1169720,Altitudinal_zone_preference,3,Ecological_preference > Altitude_preference > Altitudinal_zone_preference > Montane_zone,      |-- Montane_zone,Ecological_preference,FALSE,TRUE,FALSE
+1170061,Nival_zone,1169720,Altitudinal_zone_preference,3,Ecological_preference > Altitude_preference > Altitudinal_zone_preference > Nival_zone,      |-- Nival_zone,Ecological_preference,FALSE,TRUE,FALSE
+1169736,Alpine_zone,1169720,Altitudinal_zone_preference,3,Ecological_preference > Altitude_preference > Altitudinal_zone_preference > Alpine_zone,      |-- Alpine_zone,Ecological_preference,FALSE,FALSE,FALSE
+1409987,Sub_nival_level,1169736,Alpine_zone,4,Ecological_preference > Altitude_preference > Altitudinal_zone_preference > Alpine_zone > Sub_nival_level,        |-- Sub_nival_level,Ecological_preference,FALSE,TRUE,FALSE
+1409988,Treeless_alpine_level,1169736,Alpine_zone,4,Ecological_preference > Altitude_preference > Altitudinal_zone_preference > Alpine_zone > Treeless_alpine_level,        |-- Treeless_alpine_level,Ecological_preference,FALSE,TRUE,FALSE
+1169724,Lowland_layers,1169720,Altitudinal_zone_preference,3,Ecological_preference > Altitude_preference > Altitudinal_zone_preference > Lowland_layers,      |-- Lowland_layers,Ecological_preference,FALSE,FALSE,FALSE
+1409959,Foothill_zone,1169724,Lowland_layers,4,Ecological_preference > Altitude_preference > Altitudinal_zone_preference > Lowland_layers > Foothill_zone,        |-- Foothill_zone,Ecological_preference,FALSE,TRUE,FALSE
+1389673,Planar_zone,1169724,Lowland_layers,4,Ecological_preference > Altitude_preference > Altitudinal_zone_preference > Lowland_layers > Planar_zone,        |-- Planar_zone,Ecological_preference,FALSE,TRUE,FALSE
+570044,Habitat,1409908,Ecological_preference,1,Ecological_preference > Habitat,  |-- Habitat,Ecological_preference,TRUE,FALSE,FALSE
+1175443,Caves,570044,Habitat,2,Ecological_preference > Habitat > Caves,    |-- Caves,Ecological_preference,FALSE,TRUE,FALSE
+584225,Agricultural_area,570044,Habitat,2,Ecological_preference > Habitat > Agricultural_area,    |-- Agricultural_area,Ecological_preference,FALSE,FALSE,FALSE
+611368,Fallow,584225,Agricultural_area,3,Ecological_preference > Habitat > Agricultural_area > Fallow,      |-- Fallow,Ecological_preference,FALSE,TRUE,FALSE
+570068,Arable_land,584225,Agricultural_area,3,Ecological_preference > Habitat > Agricultural_area > Arable_land,      |-- Arable_land,Ecological_preference,FALSE,FALSE,FALSE
+600427,Crop,570068,Arable_land,4,Ecological_preference > Habitat > Agricultural_area > Arable_land > Crop,        |-- Crop,Ecological_preference,FALSE,TRUE,FALSE
+1409971,Perennial,584225,Agricultural_area,3,Ecological_preference > Habitat > Agricultural_area > Perennial,      |-- Perennial,Ecological_preference,FALSE,FALSE,FALSE
+584979,Orchards,1409971,Perennial,4,Ecological_preference > Habitat > Agricultural_area > Perennial > Orchards,        |-- Orchards,Ecological_preference,FALSE,TRUE,FALSE
+585004,Pasture_meadows,1409971,Perennial,4,Ecological_preference > Habitat > Agricultural_area > Perennial > Pasture_meadows,        |-- Pasture_meadows,Ecological_preference,FALSE,TRUE,FALSE
+585106,Vineyards,1409971,Perennial,4,Ecological_preference > Habitat > Agricultural_area > Perennial > Vineyards,        |-- Vineyards,Ecological_preference,FALSE,TRUE,FALSE
+587143,Artificial_surface,570044,Habitat,2,Ecological_preference > Habitat > Artificial_surface,    |-- Artificial_surface,Ecological_preference,FALSE,FALSE,FALSE
+584329,Buildings,587143,Artificial_surface,3,Ecological_preference > Habitat > Artificial_surface > Buildings,      |-- Buildings,Ecological_preference,FALSE,TRUE,FALSE
+587312,Communication_networks,587143,Artificial_surface,3,Ecological_preference > Habitat > Artificial_surface > Communication_networks,      |-- Communication_networks,Ecological_preference,FALSE,TRUE,FALSE
+584959,Industrial_area,587143,Artificial_surface,3,Ecological_preference > Habitat > Artificial_surface > Industrial_area,      |-- Industrial_area,Ecological_preference,FALSE,FALSE,FALSE
+584403,Dump,584959,Industrial_area,4,Ecological_preference > Habitat > Artificial_surface > Industrial_area > Dump,        |-- Dump,Ecological_preference,FALSE,TRUE,FALSE
+584967,Mineral_extraction_sites,584959,Industrial_area,4,Ecological_preference > Habitat > Artificial_surface > Industrial_area > Mineral_extraction_sites,        |-- Mineral_extraction_sites,Ecological_preference,FALSE,TRUE,FALSE
+585079,Urban_green_areas,587143,Artificial_surface,3,Ecological_preference > Habitat > Artificial_surface > Urban_green_areas,      |-- Urban_green_areas,Ecological_preference,FALSE,FALSE,FALSE
+584787,Gardens,585079,Urban_green_areas,4,Ecological_preference > Habitat > Artificial_surface > Urban_green_areas > Gardens,        |-- Gardens,Ecological_preference,FALSE,TRUE,FALSE
+584983,Parks,585079,Urban_green_areas,4,Ecological_preference > Habitat > Artificial_surface > Urban_green_areas > Parks,        |-- Parks,Ecological_preference,FALSE,TRUE,FALSE
+584424,Forest_semi_natural_area,570044,Habitat,2,Ecological_preference > Habitat > Forest_semi_natural_area,    |-- Forest_semi_natural_area,Ecological_preference,FALSE,FALSE,FALSE
+609963,Few_no_vegetation,584424,Forest_semi_natural_area,3,Ecological_preference > Habitat > Forest_semi_natural_area > Few_no_vegetation,      |-- Few_no_vegetation,Ecological_preference,FALSE,TRUE,FALSE
+584854,Grassland,584424,Forest_semi_natural_area,3,Ecological_preference > Habitat > Forest_semi_natural_area > Grassland,      |-- Grassland,Ecological_preference,FALSE,TRUE,FALSE
+585045,Shrub_heatland,584424,Forest_semi_natural_area,3,Ecological_preference > Habitat > Forest_semi_natural_area > Shrub_heatland,      |-- Shrub_heatland,Ecological_preference,FALSE,TRUE,FALSE
+570045,Forest,584424,Forest_semi_natural_area,3,Ecological_preference > Habitat > Forest_semi_natural_area > Forest,      |-- Forest,Ecological_preference,FALSE,FALSE,FALSE
+584372,Deciduous,570045,Forest,4,Ecological_preference > Habitat > Forest_semi_natural_area > Forest > Deciduous,        |-- Deciduous,Ecological_preference,FALSE,TRUE,FALSE
+584975,Mixed,570045,Forest,4,Ecological_preference > Habitat > Forest_semi_natural_area > Forest > Mixed,        |-- Mixed,Ecological_preference,FALSE,TRUE,FALSE
+585038,Sempervirent,570045,Forest,4,Ecological_preference > Habitat > Forest_semi_natural_area > Forest > Sempervirent,        |-- Sempervirent,Ecological_preference,FALSE,FALSE,FALSE
+602827,Angiosperm,585038,Sempervirent,5,Ecological_preference > Habitat > Forest_semi_natural_area > Forest > Sempervirent > Angiosperm,          |-- Angiosperm,Ecological_preference,FALSE,TRUE,FALSE
+602834,Gymnosperm,585038,Sempervirent,5,Ecological_preference > Habitat > Forest_semi_natural_area > Forest > Sempervirent > Gymnosperm,          |-- Gymnosperm,Ecological_preference,FALSE,TRUE,FALSE
+585111,Wetland,570044,Habitat,2,Ecological_preference > Habitat > Wetland,    |-- Wetland,Ecological_preference,FALSE,FALSE,FALSE
+584339,Coastal,585111,Wetland,3,Ecological_preference > Habitat > Wetland > Coastal,      |-- Coastal,Ecological_preference,FALSE,FALSE,FALSE
+601381,Saltmarsh,584339,Coastal,4,Ecological_preference > Habitat > Wetland > Coastal > Saltmarsh,        |-- Saltmarsh,Ecological_preference,FALSE,TRUE,FALSE
+584962,Inland,585111,Wetland,3,Ecological_preference > Habitat > Wetland > Inland,      |-- Inland,Ecological_preference,FALSE,FALSE,FALSE
+585030,Peatbog,584962,Inland,4,Ecological_preference > Habitat > Wetland > Inland > Peatbog,        |-- Peatbog,Ecological_preference,FALSE,TRUE,FALSE
+570048,Running_water_banks,584962,Inland,4,Ecological_preference > Habitat > Wetland > Inland > Running_water_banks,        |-- Running_water_banks,Ecological_preference,FALSE,TRUE,FALSE
+585075,Standing_water_banks,584962,Inland,4,Ecological_preference > Habitat > Wetland > Inland > Standing_water_banks,        |-- Standing_water_banks,Ecological_preference,FALSE,TRUE,FALSE
+1190000,Humidity_preference,1409908,Ecological_preference,1,Ecological_preference > Humidity_preference,  |-- Humidity_preference,Ecological_preference,TRUE,FALSE,FALSE
+1190001,Dry,1190000,Humidity_preference,2,Ecological_preference > Humidity_preference > Dry,    |-- Dry,Ecological_preference,FALSE,TRUE,FALSE
+1190127,Very_dry,1190000,Humidity_preference,2,Ecological_preference > Humidity_preference > Very_dry,    |-- Very_dry,Ecological_preference,FALSE,TRUE,FALSE
+1190006,Very_wet,1190000,Humidity_preference,2,Ecological_preference > Humidity_preference > Very_wet,    |-- Very_wet,Ecological_preference,FALSE,TRUE,FALSE
+1190015,Wet,1190000,Humidity_preference,2,Ecological_preference > Humidity_preference > Wet,    |-- Wet,Ecological_preference,FALSE,TRUE,FALSE
+570070,Microhabitat,1409908,Ecological_preference,1,Ecological_preference > Microhabitat,  |-- Microhabitat,Ecological_preference,TRUE,FALSE,FALSE
+585142,Ant_hill,570070,Microhabitat,2,Ecological_preference > Microhabitat > Ant_hill,    |-- Ant_hill,Ecological_preference,FALSE,TRUE,FALSE
+587381,Anthropic_detritus,570070,Microhabitat,2,Ecological_preference > Microhabitat > Anthropic_detritus,    |-- Anthropic_detritus,Ecological_preference,FALSE,TRUE,FALSE
+1400539,Corpse_carcass,570070,Microhabitat,2,Ecological_preference > Microhabitat > Corpse_carcass,    |-- Corpse_carcass,Ecological_preference,FALSE,TRUE,FALSE
+601772,Faeces,570070,Microhabitat,2,Ecological_preference > Microhabitat > Faeces,    |-- Faeces,Ecological_preference,FALSE,TRUE,FALSE
+570083,Herb,570070,Microhabitat,2,Ecological_preference > Microhabitat > Herb,    |-- Herb,Ecological_preference,FALSE,TRUE,FALSE
+570074,Litter,570070,Microhabitat,2,Ecological_preference > Microhabitat > Litter,    |-- Litter,Ecological_preference,FALSE,TRUE,FALSE
+570071,Moss,570070,Microhabitat,2,Ecological_preference > Microhabitat > Moss,    |-- Moss,Ecological_preference,FALSE,TRUE,FALSE
+602273,Mushroom,570070,Microhabitat,2,Ecological_preference > Microhabitat > Mushroom,    |-- Mushroom,Ecological_preference,FALSE,TRUE,FALSE
+587538,On_mineral_surfaces_natural_anthropic,570070,Microhabitat,2,Ecological_preference > Microhabitat > On_mineral_surfaces_natural_anthropic,    |-- On_mineral_surfaces_natural_anthropic,Ecological_preference,FALSE,TRUE,FALSE
+570086,Phloeophilous,570070,Microhabitat,2,Ecological_preference > Microhabitat > Phloeophilous,    |-- Phloeophilous,Ecological_preference,FALSE,TRUE,FALSE
+585194,Root,570070,Microhabitat,2,Ecological_preference > Microhabitat > Root,    |-- Root,Ecological_preference,FALSE,TRUE,FALSE
+1296827,Sediment,570070,Microhabitat,2,Ecological_preference > Microhabitat > Sediment,    |-- Sediment,Ecological_preference,FALSE,TRUE,FALSE
+585135,Soil,570070,Microhabitat,2,Ecological_preference > Microhabitat > Soil,    |-- Soil,Ecological_preference,FALSE,TRUE,FALSE
+570081,Under_rock,570070,Microhabitat,2,Ecological_preference > Microhabitat > Under_rock,    |-- Under_rock,Ecological_preference,FALSE,TRUE,FALSE
+570078,Decaying_trunk,570070,Microhabitat,2,Ecological_preference > Microhabitat > Decaying_trunk,    |-- Decaying_trunk,Ecological_preference,FALSE,FALSE,FALSE
+585170,Corticolous,570078,Decaying_trunk,3,Ecological_preference > Microhabitat > Decaying_trunk > Corticolous,      |-- Corticolous,Ecological_preference,FALSE,TRUE,FALSE
+585125,Decaying_wood,570078,Decaying_trunk,3,Ecological_preference > Microhabitat > Decaying_trunk > Decaying_wood,      |-- Decaying_wood,Ecological_preference,FALSE,TRUE,FALSE
+587521,Living_tree,570070,Microhabitat,2,Ecological_preference > Microhabitat > Living_tree,    |-- Living_tree,Ecological_preference,FALSE,FALSE,FALSE
+584421,Epiphytous,587521,Living_tree,3,Ecological_preference > Microhabitat > Living_tree > Epiphytous,      |-- Epiphytous,Ecological_preference,FALSE,TRUE,FALSE
+585145,Holes,587521,Living_tree,3,Ecological_preference > Microhabitat > Living_tree > Holes,      |-- Holes,Ecological_preference,FALSE,TRUE,FALSE
+587684,Wood,587521,Living_tree,3,Ecological_preference > Microhabitat > Living_tree > Wood,      |-- Wood,Ecological_preference,FALSE,TRUE,FALSE
+1409910,Soil_preference,1409908,Ecological_preference,1,Ecological_preference > Soil_preference,  |-- Soil_preference,Ecological_preference,FALSE,FALSE,FALSE
+1175754,Humus_form,1409910,Soil_preference,2,Ecological_preference > Soil_preference > Humus_form,    |-- Humus_form,Ecological_preference,TRUE,FALSE,FALSE
+1409911,Amphi,1175754,Humus_form,3,Ecological_preference > Soil_preference > Humus_form > Amphi,      |-- Amphi,Ecological_preference,FALSE,TRUE,FALSE
+1409912,Anmoor,1175754,Humus_form,3,Ecological_preference > Soil_preference > Humus_form > Anmoor,      |-- Anmoor,Ecological_preference,FALSE,TRUE,FALSE
+1409933,Cultivated_soil,1175754,Humus_form,3,Ecological_preference > Soil_preference > Humus_form > Cultivated_soil,      |-- Cultivated_soil,Ecological_preference,FALSE,TRUE,FALSE
+1409303,Mor,1175754,Humus_form,3,Ecological_preference > Soil_preference > Humus_form > Mor,      |-- Mor,Ecological_preference,FALSE,TRUE,FALSE
+1409296,Tangel,1175754,Humus_form,3,Ecological_preference > Soil_preference > Humus_form > Tangel,      |-- Tangel,Ecological_preference,FALSE,TRUE,FALSE
+1175758,Moder,1175754,Humus_form,3,Ecological_preference > Soil_preference > Humus_form > Moder,      |-- Moder,Ecological_preference,FALSE,FALSE,FALSE
+1409950,Dysmoder,1175758,Moder,4,Ecological_preference > Soil_preference > Humus_form > Moder > Dysmoder,        |-- Dysmoder,Ecological_preference,FALSE,TRUE,FALSE
+1409954,Eumoder,1175758,Moder,4,Ecological_preference > Soil_preference > Humus_form > Moder > Eumoder,        |-- Eumoder,Ecological_preference,FALSE,TRUE,FALSE
+1409964,Hemi-moder,1175758,Moder,4,Ecological_preference > Soil_preference > Humus_form > Moder > Hemi-moder,        |-- Hemi-moder,Ecological_preference,FALSE,TRUE,FALSE
+1175755,Mull,1175754,Humus_form,3,Ecological_preference > Soil_preference > Humus_form > Mull,      |-- Mull,Ecological_preference,FALSE,FALSE,FALSE
+1409951,Dysmull,1175755,Mull,4,Ecological_preference > Soil_preference > Humus_form > Mull > Dysmull,        |-- Dysmull,Ecological_preference,FALSE,TRUE,FALSE
+1409955,Eumull,1175755,Mull,4,Ecological_preference > Soil_preference > Humus_form > Mull > Eumull,        |-- Eumull,Ecological_preference,FALSE,TRUE,FALSE
+1409966,Mesomull,1175755,Mull,4,Ecological_preference > Soil_preference > Humus_form > Mull > Mesomull,        |-- Mesomull,Ecological_preference,FALSE,TRUE,FALSE
+1409970,Oligomull,1175755,Mull,4,Ecological_preference > Soil_preference > Humus_form > Mull > Oligomull,        |-- Oligomull,Ecological_preference,FALSE,TRUE,FALSE
+1409925,Soil_chemistry,1409910,Soil_preference,2,Ecological_preference > Soil_preference > Soil_chemistry,    |-- Soil_chemistry,Ecological_preference,FALSE,FALSE,FALSE
+1372739,Carbon,1409925,Soil_chemistry,3,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,      |-- Carbon,Ecological_preference,TRUE,TRUE,FALSE
+1372745,Carbonates,1409925,Soil_chemistry,3,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,      |-- Carbonates,Ecological_preference,TRUE,TRUE,FALSE
+1372736,Cn_ratio,1409925,Soil_chemistry,3,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,      |-- Cn_ratio,Ecological_preference,TRUE,TRUE,FALSE
+1372742,Nitrogen,1409925,Soil_chemistry,3,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,      |-- Nitrogen,Ecological_preference,TRUE,TRUE,FALSE
+1410051,Organic_carbon,1409925,Soil_chemistry,3,Ecological_preference > Soil_preference > Soil_chemistry > Organic_carbon,      |-- Organic_carbon,Ecological_preference,FALSE,TRUE,FALSE
+1176940,Calcareous_preferences,1409925,Soil_chemistry,3,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,      |-- Calcareous_preferences,Ecological_preference,TRUE,FALSE,FALSE
+1176941,Calcicole,1176940,Calcareous_preferences,4,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences > Calcicole,        |-- Calcicole,Ecological_preference,FALSE,TRUE,FALSE
+1177188,Calcifuge,1176940,Calcareous_preferences,4,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences > Calcifuge,        |-- Calcifuge,Ecological_preference,FALSE,TRUE,FALSE
+1410053,Metals,1409925,Soil_chemistry,3,Ecological_preference > Soil_preference > Soil_chemistry > Metals,      |-- Metals,Ecological_preference,FALSE,FALSE,FALSE
+1410054,Soil_Cd,1410053,Metals,4,Ecological_preference > Soil_preference > Soil_chemistry > Metals > Soil_Cd,        |-- Soil_Cd,Ecological_preference,FALSE,TRUE,FALSE
+1410055,Soil_Cu,1410053,Metals,4,Ecological_preference > Soil_preference > Soil_chemistry > Metals > Soil_Cu,        |-- Soil_Cu,Ecological_preference,FALSE,TRUE,FALSE
+1410056,Soil_Pb,1410053,Metals,4,Ecological_preference > Soil_preference > Soil_chemistry > Metals > Soil_Pb,        |-- Soil_Pb,Ecological_preference,FALSE,TRUE,FALSE
+1410057,Soil_Zn,1410053,Metals,4,Ecological_preference > Soil_preference > Soil_chemistry > Metals > Soil_Zn,        |-- Soil_Zn,Ecological_preference,FALSE,TRUE,FALSE
+1409956,Soil_ph,1409925,Soil_chemistry,3,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph,      |-- Soil_ph,Ecological_preference,FALSE,FALSE,FALSE
+1302665,Soil_ph_distribution,1409956,Soil_ph,4,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,        |-- Soil_ph_distribution,Ecological_preference,TRUE,TRUE,FALSE
+1409957,Soil_pH_range,1409956,Soil_ph,4,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,        |-- Soil_pH_range,Ecological_preference,TRUE,FALSE,FALSE
+1177082,Extremely_acidic,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Extremely_acidic,          |-- Extremely_acidic,Ecological_preference,FALSE,TRUE,FALSE
+1176985,Moderately_acidic,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Moderately_acidic,          |-- Moderately_acidic,Ecological_preference,FALSE,TRUE,FALSE
+1177005,Moderately_alkaline,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Moderately_alkaline,          |-- Moderately_alkaline,Ecological_preference,FALSE,TRUE,FALSE
+1177002,Neutral,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Neutral,          |-- Neutral,Ecological_preference,FALSE,TRUE,FALSE
+1176982,Slightly_acidic,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Slightly_acidic,          |-- Slightly_acidic,Ecological_preference,FALSE,TRUE,FALSE
+1177013,Slightly_alkaline,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Slightly_alkaline,          |-- Slightly_alkaline,Ecological_preference,FALSE,TRUE,FALSE
+1176987,Strongly_acidic,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Strongly_acidic,          |-- Strongly_acidic,Ecological_preference,FALSE,TRUE,FALSE
+1177011,Strongly_alkaline,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Strongly_alkaline,          |-- Strongly_alkaline,Ecological_preference,FALSE,TRUE,FALSE
+1409995,Ultra_acidic,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Ultra_acidic,          |-- Ultra_acidic,Ecological_preference,FALSE,TRUE,FALSE
+1176989,Very_strongly_acidic,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Very_strongly_acidic,          |-- Very_strongly_acidic,Ecological_preference,FALSE,TRUE,FALSE
+1177007,Very_strongly_alkaline,1409957,Soil_pH_range,5,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range > Very_strongly_alkaline,          |-- Very_strongly_alkaline,Ecological_preference,FALSE,TRUE,FALSE
+1176946,Soil_texture,1409910,Soil_preference,2,Ecological_preference > Soil_preference > Soil_texture,    |-- Soil_texture,Ecological_preference,TRUE,FALSE,FALSE
+1176947,Clayish_soil,1176946,Soil_texture,3,Ecological_preference > Soil_preference > Soil_texture > Clayish_soil,      |-- Clayish_soil,Ecological_preference,FALSE,TRUE,FALSE
+1290637,Gravelly_soil,1176946,Soil_texture,3,Ecological_preference > Soil_preference > Soil_texture > Gravelly_soil,      |-- Gravelly_soil,Ecological_preference,FALSE,TRUE,FALSE
+1176954,Sandy_soil,1176946,Soil_texture,3,Ecological_preference > Soil_preference > Soil_texture > Sandy_soil,      |-- Sandy_soil,Ecological_preference,FALSE,TRUE,FALSE
+1176950,Silty_soil,1176946,Soil_texture,3,Ecological_preference > Soil_preference > Soil_texture > Silty_soil,      |-- Silty_soil,Ecological_preference,FALSE,TRUE,FALSE
+1409900,Trait,,,0,Trait,Trait,Trait,FALSE,FALSE,FALSE
+1409907,Behaviour,1409900,Trait,1,Trait > Behaviour,  |-- Behaviour,Trait,FALSE,FALSE,FALSE
+1410007,Bioturbation,1409907,Behaviour,2,Trait > Behaviour > Bioturbation,    |-- Bioturbation,Trait,FALSE,FALSE,FALSE
+1410008,Burrow,1410007,Bioturbation,3,Trait > Behaviour > Bioturbation > Burrow,      |-- Burrow,Trait,FALSE,FALSE,FALSE
+1410009,Burrow_continuity,1410008,Burrow,4,Trait > Behaviour > Bioturbation > Burrow > Burrow_continuity,        |-- Burrow_continuity,Trait,FALSE,TRUE,FALSE
+1410010,Burrow_diameter,1410008,Burrow,4,Trait > Behaviour > Bioturbation > Burrow > Burrow_diameter,        |-- Burrow_diameter,Trait,FALSE,TRUE,FALSE
+1410011,Burrow_number,1410008,Burrow,4,Trait > Behaviour > Bioturbation > Burrow > Burrow_number,        |-- Burrow_number,Trait,FALSE,TRUE,FALSE
+1410012,Burrow_volume,1410008,Burrow,4,Trait > Behaviour > Bioturbation > Burrow > Burrow_volume,        |-- Burrow_volume,Trait,FALSE,TRUE,FALSE
+1410022,Dejection,1410007,Bioturbation,3,Trait > Behaviour > Bioturbation > Dejection,      |-- Dejection,Trait,FALSE,FALSE,FALSE
+1410023,Dejection_ash_change,1410022,Dejection,4,Trait > Behaviour > Bioturbation > Dejection > Dejection_ash_change,        |-- Dejection_ash_change,Trait,FALSE,TRUE,FALSE
+1410024,Dejection_belowground,1410022,Dejection,4,Trait > Behaviour > Bioturbation > Dejection > Dejection_belowground,        |-- Dejection_belowground,Trait,FALSE,TRUE,FALSE
+1410025,Dejection_CNP_change,1410022,Dejection,4,Trait > Behaviour > Bioturbation > Dejection > Dejection_CNP_change,        |-- Dejection_CNP_change,Trait,FALSE,TRUE,FALSE
+1409926,Intraspecific_relation,1409907,Behaviour,2,Trait > Behaviour > Intraspecific_relation,    |-- Intraspecific_relation,Trait,FALSE,FALSE,FALSE
+1409927,Reproduction_behaviour,1409926,Intraspecific_relation,3,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour,      |-- Reproduction_behaviour,Trait,FALSE,FALSE,FALSE
+1376023,Mating_strategy,1409927,Reproduction_behaviour,4,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,        |-- Mating_strategy,Trait,TRUE,FALSE,FALSE
+1409930,Chemical_strategies,1376023,Mating_strategy,5,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy > Chemical_strategies,          |-- Chemical_strategies,Trait,FALSE,TRUE,FALSE
+1376024,Stridulation_strategy,1376023,Mating_strategy,5,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy > Stridulation_strategy,          |-- Stridulation_strategy,Trait,FALSE,TRUE,FALSE
+1288995,Parental_care,1409927,Reproduction_behaviour,4,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,        |-- Parental_care,Trait,TRUE,FALSE,FALSE
+1289000,Carrying_eggs_strategy,1288995,Parental_care,5,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care > Carrying_eggs_strategy,          |-- Carrying_eggs_strategy,Trait,FALSE,TRUE,FALSE
+1372349,Feeding_strategy,1288995,Parental_care,5,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care > Feeding_strategy,          |-- Feeding_strategy,Trait,FALSE,TRUE,FALSE
+1288996,Physical_eggs_protection,1288995,Parental_care,5,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care > Physical_eggs_protection,          |-- Physical_eggs_protection,Trait,FALSE,TRUE,FALSE
+1240384,Motion_strategies,1409907,Behaviour,2,Trait > Behaviour > Motion_strategies,    |-- Motion_strategies,Trait,TRUE,FALSE,FALSE
+1296764,Active_flight_strategy,1240384,Motion_strategies,3,Trait > Behaviour > Motion_strategies > Active_flight_strategy,      |-- Active_flight_strategy,Trait,FALSE,TRUE,FALSE
+1363288,Crawling_strategy,1240384,Motion_strategies,3,Trait > Behaviour > Motion_strategies > Crawling_strategy,      |-- Crawling_strategy,Trait,FALSE,TRUE,FALSE
+1240391,Diggingburrowing_strategies,1240384,Motion_strategies,3,Trait > Behaviour > Motion_strategies > Diggingburrowing_strategies,      |-- Diggingburrowing_strategies,Trait,FALSE,TRUE,FALSE
+1377825,Jumping_strategy,1240384,Motion_strategies,3,Trait > Behaviour > Motion_strategies > Jumping_strategy,      |-- Jumping_strategy,Trait,FALSE,TRUE,FALSE
+1301673,Passive_flight_strategy,1240384,Motion_strategies,3,Trait > Behaviour > Motion_strategies > Passive_flight_strategy,      |-- Passive_flight_strategy,Trait,FALSE,TRUE,FALSE
+1296695,Walking_strategy,1240384,Motion_strategies,3,Trait > Behaviour > Motion_strategies > Walking_strategy,      |-- Walking_strategy,Trait,FALSE,TRUE,FALSE
+1163646,Nutrition_behaviour,1409907,Behaviour,2,Trait > Behaviour > Nutrition_behaviour,    |-- Nutrition_behaviour,Trait,FALSE,FALSE,FALSE
+570022,Diet,1163646,Nutrition_behaviour,3,Trait > Behaviour > Nutrition_behaviour > Diet,      |-- Diet,Trait,TRUE,FALSE,FALSE
+594114,Geophagous,570022,Diet,4,Trait > Behaviour > Nutrition_behaviour > Diet > Geophagous,        |-- Geophagous,Trait,FALSE,TRUE,FALSE
+570026,Zoophage,570022,Diet,4,Trait > Behaviour > Nutrition_behaviour > Diet > Zoophage,        |-- Zoophage,Trait,FALSE,TRUE,FALSE
+584039,Detritivorous,570022,Diet,4,Trait > Behaviour > Nutrition_behaviour > Diet > Detritivorous,        |-- Detritivorous,Trait,FALSE,FALSE,FALSE
+594108,Coprophagous,584039,Detritivorous,5,Trait > Behaviour > Nutrition_behaviour > Diet > Detritivorous > Coprophagous,          |-- Coprophagous,Trait,FALSE,TRUE,FALSE
+620140,Necrophagous,584039,Detritivorous,5,Trait > Behaviour > Nutrition_behaviour > Diet > Detritivorous > Necrophagous,          |-- Necrophagous,Trait,FALSE,TRUE,FALSE
+1409985,Saprophagous,584039,Detritivorous,5,Trait > Behaviour > Nutrition_behaviour > Diet > Detritivorous > Saprophagous,          |-- Saprophagous,Trait,FALSE,TRUE,FALSE
+1409986,Saproxylophagous,584039,Detritivorous,5,Trait > Behaviour > Nutrition_behaviour > Diet > Detritivorous > Saproxylophagous,          |-- Saproxylophagous,Trait,FALSE,TRUE,FALSE
+584126,Microbivore-microphytophagous,570022,Diet,4,Trait > Behaviour > Nutrition_behaviour > Diet > Microbivore-microphytophagous,        |-- Microbivore-microphytophagous,Trait,FALSE,FALSE,FALSE
+1312151,Algophagous,584126,Microbivore-microphytophagous,5,Trait > Behaviour > Nutrition_behaviour > Diet > Microbivore-microphytophagous > Algophagous,          |-- Algophagous,Trait,FALSE,TRUE,FALSE
+1409920,Bacterivore,584126,Microbivore-microphytophagous,5,Trait > Behaviour > Nutrition_behaviour > Diet > Microbivore-microphytophagous > Bacterivore,          |-- Bacterivore,Trait,FALSE,TRUE,FALSE
+584217,Fungivorous,584126,Microbivore-microphytophagous,5,Trait > Behaviour > Nutrition_behaviour > Diet > Microbivore-microphytophagous > Fungivorous,          |-- Fungivorous,Trait,FALSE,TRUE,FALSE
+1409984,Protozoan_feeders,584126,Microbivore-microphytophagous,5,Trait > Behaviour > Nutrition_behaviour > Diet > Microbivore-microphytophagous > Protozoan_feeders,          |-- Protozoan_feeders,Trait,FALSE,TRUE,FALSE
+570035,Phytophage,570022,Diet,4,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage,        |-- Phytophage,Trait,FALSE,FALSE,FALSE
+1164327,Bryophagous,570035,Phytophage,5,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage > Bryophagous,          |-- Bryophagous,Trait,FALSE,TRUE,FALSE
+1164325,Fructivore_carpophagous,570035,Phytophage,5,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage > Fructivore_carpophagous,          |-- Fructivore_carpophagous,Trait,FALSE,TRUE,FALSE
+1164329,Granivorous,570035,Phytophage,5,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage > Granivorous,          |-- Granivorous,Trait,FALSE,TRUE,FALSE
+1164987,Honeydew_feeders,570035,Phytophage,5,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage > Honeydew_feeders,          |-- Honeydew_feeders,Trait,FALSE,TRUE,FALSE
+1164341,Nectarivorous,570035,Phytophage,5,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage > Nectarivorous,          |-- Nectarivorous,Trait,FALSE,TRUE,FALSE
+1164339,Phloem_sap_feeders,570035,Phytophage,5,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage > Phloem_sap_feeders,          |-- Phloem_sap_feeders,Trait,FALSE,TRUE,FALSE
+1409982,Phyllophagous,570035,Phytophage,5,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage > Phyllophagous,          |-- Phyllophagous,Trait,FALSE,TRUE,FALSE
+1164336,Pollen_feeders,570035,Phytophage,5,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage > Pollen_feeders,          |-- Pollen_feeders,Trait,FALSE,TRUE,FALSE
+584220,Rhizophagous,570035,Phytophage,5,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage > Rhizophagous,          |-- Rhizophagous,Trait,FALSE,TRUE,FALSE
+600146,Xylophagous,570035,Phytophage,5,Trait > Behaviour > Nutrition_behaviour > Diet > Phytophage > Xylophagous,          |-- Xylophagous,Trait,FALSE,TRUE,FALSE
+1204506,Foraging,1163646,Nutrition_behaviour,3,Trait > Behaviour > Nutrition_behaviour > Foraging,      |-- Foraging,Trait,TRUE,FALSE,FALSE
+1204531,Trap_strategy,1204506,Foraging,4,Trait > Behaviour > Nutrition_behaviour > Foraging > Trap_strategy,        |-- Trap_strategy,Trait,FALSE,TRUE,FALSE
+1204551,Hunting_strategy,1204506,Foraging,4,Trait > Behaviour > Nutrition_behaviour > Foraging > Hunting_strategy,        |-- Hunting_strategy,Trait,FALSE,FALSE,FALSE
+1204507,Run_and_kill,1204551,Hunting_strategy,5,Trait > Behaviour > Nutrition_behaviour > Foraging > Hunting_strategy > Run_and_kill,          |-- Run_and_kill,Trait,FALSE,TRUE,FALSE
+1204567,Sit_and_wait,1204551,Hunting_strategy,5,Trait > Behaviour > Nutrition_behaviour > Foraging > Hunting_strategy > Sit_and_wait,          |-- Sit_and_wait,Trait,FALSE,TRUE,FALSE
+1409915,Protection_behaviour,1409907,Behaviour,2,Trait > Behaviour > Protection_behaviour,    |-- Protection_behaviour,Trait,FALSE,FALSE,FALSE
+1287930,Antipredator_behaviour,1409915,Protection_behaviour,3,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour,      |-- Antipredator_behaviour,Trait,FALSE,FALSE,FALSE
+1377426,Camouflage_strategies,1287930,Antipredator_behaviour,4,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Camouflage_strategies,        |-- Camouflage_strategies,Trait,FALSE,TRUE,FALSE
+1401459,Chemical_defense,1287930,Antipredator_behaviour,4,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Chemical_defense,        |-- Chemical_defense,Trait,FALSE,TRUE,FALSE
+1409967,Mimicry,1287930,Antipredator_behaviour,4,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Mimicry,        |-- Mimicry,Trait,FALSE,TRUE,FALSE
+1287931,Conglobation,1287930,Antipredator_behaviour,4,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,        |-- Conglobation,Trait,TRUE,FALSE,FALSE
+1410590,Conglobating,1287931,Conglobation,5,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation > Conglobating,          |-- Conglobating,Trait,FALSE,TRUE,FALSE
+1410592,Non_conglobating,1287931,Conglobation,5,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation > Non_conglobating,          |-- Non_conglobating,Trait,FALSE,TRUE,FALSE
+1409952,Protection_against_climatic_adversity,1409915,Protection_behaviour,3,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity,      |-- Protection_against_climatic_adversity,Trait,FALSE,FALSE,FALSE
+1286130,Ecomorphosis,1409952,Protection_against_climatic_adversity,4,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,        |-- Ecomorphosis,Trait,TRUE,FALSE,FALSE
+1409953,Ecomorphosis_absence,1286130,Ecomorphosis,5,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis > Ecomorphosis_absence,          |-- Ecomorphosis_absence,Trait,FALSE,TRUE,FALSE
+1286131,Ecomorphosis_presence,1286130,Ecomorphosis,5,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis > Ecomorphosis_presence,          |-- Ecomorphosis_presence,Trait,FALSE,TRUE,FALSE
+1196622,Overwintering_life_cycle_stadium,1409952,Protection_against_climatic_adversity,4,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,        |-- Overwintering_life_cycle_stadium,Trait,TRUE,FALSE,FALSE
+1196631,Overwintering_adult,1196622,Overwintering_life_cycle_stadium,5,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium > Overwintering_adult,          |-- Overwintering_adult,Trait,FALSE,TRUE,FALSE
+1409972,Overwintering_egg,1196622,Overwintering_life_cycle_stadium,5,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium > Overwintering_egg,          |-- Overwintering_egg,Trait,FALSE,TRUE,FALSE
+1196623,Overwintering_larvae,1196622,Overwintering_life_cycle_stadium,5,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium > Overwintering_larvae,          |-- Overwintering_larvae,Trait,FALSE,TRUE,FALSE
+1409973,Overwintering_nymph,1196622,Overwintering_life_cycle_stadium,5,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium > Overwintering_nymph,          |-- Overwintering_nymph,Trait,FALSE,TRUE,FALSE
+1409974,Overwintering_pupae,1196622,Overwintering_life_cycle_stadium,5,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium > Overwintering_pupae,          |-- Overwintering_pupae,Trait,FALSE,TRUE,FALSE
+1401309,Overwintering_sub_adult,1196622,Overwintering_life_cycle_stadium,5,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium > Overwintering_sub_adult,          |-- Overwintering_sub_adult,Trait,FALSE,TRUE,FALSE
+1409960,Overwintering_strategy,1409952,Protection_against_climatic_adversity,4,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_strategy,        |-- Overwintering_strategy,Trait,FALSE,FALSE,FALSE
+1409961,Freeze_avoidance,1409960,Overwintering_strategy,5,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_strategy > Freeze_avoidance,          |-- Freeze_avoidance,Trait,FALSE,TRUE,FALSE
+1409962,Freeze_tolerance,1409960,Overwintering_strategy,5,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_strategy > Freeze_tolerance,          |-- Freeze_tolerance,Trait,FALSE,TRUE,FALSE
+1409901,Morphology,1409900,Trait,1,Trait > Morphology,  |-- Morphology,Trait,FALSE,FALSE,FALSE
+1409928,Earthworm_flattening_position,1409901,Morphology,2,Trait > Morphology > Earthworm_flattening_position,    |-- Earthworm_flattening_position,Trait,FALSE,FALSE,FALSE
+1409929,Caudal,1409928,Earthworm_flattening_position,3,Trait > Morphology > Earthworm_flattening_position > Caudal,      |-- Caudal,Trait,FALSE,TRUE,FALSE
+1409931,Clitellial,1409928,Earthworm_flattening_position,3,Trait > Morphology > Earthworm_flattening_position > Clitellial,      |-- Clitellial,Trait,FALSE,TRUE,FALSE
+1409932,Clitellial_caudal,1409928,Earthworm_flattening_position,3,Trait > Morphology > Earthworm_flattening_position > Clitellial_caudal,      |-- Clitellial_caudal,Trait,FALSE,TRUE,FALSE
+1409949,Dorso_ventral,1409928,Earthworm_flattening_position,3,Trait > Morphology > Earthworm_flattening_position > Dorso_ventral,      |-- Dorso_ventral,Trait,FALSE,TRUE,FALSE
+1409958,Flattening_absence,1409928,Earthworm_flattening_position,3,Trait > Morphology > Earthworm_flattening_position > Flattening_absence,      |-- Flattening_absence,Trait,FALSE,TRUE,FALSE
+1409924,Growth_and_development,1409901,Morphology,2,Trait > Morphology > Growth_and_development,    |-- Growth_and_development,Trait,FALSE,FALSE,FALSE
+1410004,Body_dimension,1409924,Growth_and_development,3,Trait > Morphology > Growth_and_development > Body_dimension,      |-- Body_dimension,Trait,FALSE,FALSE,FALSE
+1410005,Body_density,1410004,Body_dimension,4,Trait > Morphology > Growth_and_development > Body_dimension > Body_density,        |-- Body_density,Trait,FALSE,TRUE,FALSE
+1410006,Body_volume,1410004,Body_dimension,4,Trait > Morphology > Growth_and_development > Body_dimension > Body_volume,        |-- Body_volume,Trait,FALSE,TRUE,FALSE
+1196492,Body_diameter,1410004,Body_dimension,4,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,        |-- Body_diameter,Trait,TRUE,FALSE,FALSE
+1373542,Female_body_diameter,1196492,Body_diameter,5,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,          |-- Female_body_diameter,Trait,TRUE,TRUE,FALSE
+1373654,Male_body_diameter,1196492,Body_diameter,5,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,          |-- Male_body_diameter,Trait,TRUE,TRUE,FALSE
+541328,Body_length,1410004,Body_dimension,4,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,        |-- Body_length,Trait,TRUE,FALSE,FALSE
+1166414,Female_body_length,541328,Body_length,5,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,          |-- Female_body_length,Trait,TRUE,TRUE,FALSE
+1166416,Male_body_length,541328,Body_length,5,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,          |-- Male_body_length,Trait,TRUE,TRUE,FALSE
+541334,Body_width,1410004,Body_dimension,4,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,        |-- Body_width,Trait,TRUE,FALSE,FALSE
+1171157,Female_body_width,541334,Body_width,5,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,          |-- Female_body_width,Trait,TRUE,TRUE,FALSE
+1171483,Male_body_width,541334,Body_width,5,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,          |-- Male_body_width,Trait,TRUE,TRUE,FALSE
+881344,Body_shape,1409924,Growth_and_development,3,Trait > Morphology > Growth_and_development > Body_shape,      |-- Body_shape,Trait,TRUE,FALSE,FALSE
+1366005,Ovoid-body,881344,Body_shape,4,Trait > Morphology > Growth_and_development > Body_shape > Ovoid-body,        |-- Ovoid-body,Trait,FALSE,TRUE,FALSE
+881351,Spherical-body,881344,Body_shape,4,Trait > Morphology > Growth_and_development > Body_shape > Spherical-body,        |-- Spherical-body,Trait,FALSE,TRUE,FALSE
+881345,Cylindrical-body,881344,Body_shape,4,Trait > Morphology > Growth_and_development > Body_shape > Cylindrical-body,        |-- Cylindrical-body,Trait,FALSE,FALSE,FALSE
+881504,Slender_cylindrical,881345,Cylindrical-body,5,Trait > Morphology > Growth_and_development > Body_shape > Cylindrical-body > Slender_cylindrical,          |-- Slender_cylindrical,Trait,FALSE,TRUE,FALSE
+881507,Wide_cylindrical,881345,Cylindrical-body,5,Trait > Morphology > Growth_and_development > Body_shape > Cylindrical-body > Wide_cylindrical,          |-- Wide_cylindrical,Trait,FALSE,TRUE,FALSE
+1410026,Body_weight,1409924,Growth_and_development,3,Trait > Morphology > Growth_and_development > Body_weight,      |-- Body_weight,Trait,FALSE,FALSE,FALSE
+1402390,Dry_body_weight,1410026,Body_weight,4,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,        |-- Dry_body_weight,Trait,TRUE,FALSE,FALSE
+1410030,Female_dry_body_weight,1402390,Dry_body_weight,5,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight > Female_dry_body_weight,          |-- Female_dry_body_weight,Trait,FALSE,TRUE,FALSE
+1410040,Male_dry_body_weight,1402390,Dry_body_weight,5,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight > Male_dry_body_weight,          |-- Male_dry_body_weight,Trait,FALSE,TRUE,FALSE
+541331,Fresh_body_weight,1410026,Body_weight,4,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,        |-- Fresh_body_weight,Trait,TRUE,FALSE,FALSE
+1410031,Female_fresh_body_weight,541331,Fresh_body_weight,5,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight > Female_fresh_body_weight,          |-- Female_fresh_body_weight,Trait,FALSE,TRUE,FALSE
+1410041,Male_fresh_body_weight,541331,Fresh_body_weight,5,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight > Male_fresh_body_weight,          |-- Male_fresh_body_weight,Trait,FALSE,TRUE,FALSE
+1410027,Egg_dimension,1409924,Growth_and_development,3,Trait > Morphology > Growth_and_development > Egg_dimension,      |-- Egg_dimension,Trait,FALSE,FALSE,FALSE
+1410028,Egg_dry_mass,1410027,Egg_dimension,4,Trait > Morphology > Growth_and_development > Egg_dimension > Egg_dry_mass,        |-- Egg_dry_mass,Trait,FALSE,TRUE,FALSE
+1410029,Egg_volume,1410027,Egg_dimension,4,Trait > Morphology > Growth_and_development > Egg_dimension > Egg_volume,        |-- Egg_volume,Trait,FALSE,TRUE,FALSE
+1410044,Head_dimension,1409924,Growth_and_development,3,Trait > Morphology > Growth_and_development > Head_dimension,      |-- Head_dimension,Trait,FALSE,FALSE,FALSE
+1288009,Maximum_width_of_the_head,1410044,Head_dimension,4,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,        |-- Maximum_width_of_the_head,Trait,TRUE,TRUE,FALSE
+1410013,Muscle,1409924,Growth_and_development,3,Trait > Morphology > Growth_and_development > Muscle,      |-- Muscle,Trait,FALSE,FALSE,FALSE
+1410014,Circular_muscle_thickness,1410013,Muscle,4,Trait > Morphology > Growth_and_development > Muscle > Circular_muscle_thickness,        |-- Circular_muscle_thickness,Trait,FALSE,TRUE,FALSE
+1410039,Longitudinal_muscle_thickness,1410013,Muscle,4,Trait > Morphology > Growth_and_development > Muscle > Longitudinal_muscle_thickness,        |-- Longitudinal_muscle_thickness,Trait,FALSE,TRUE,FALSE
+1410043,Pronotum_dimension,1409924,Growth_and_development,3,Trait > Morphology > Growth_and_development > Pronotum_dimension,      |-- Pronotum_dimension,Trait,FALSE,FALSE,FALSE
+1288001,Maximum_depth_of_the_pronotum,1410043,Pronotum_dimension,4,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,        |-- Maximum_depth_of_the_pronotum,Trait,TRUE,TRUE,FALSE
+1317984,Maximum_width_of_the_pronotum,1410043,Pronotum_dimension,4,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,        |-- Maximum_width_of_the_pronotum,Trait,TRUE,TRUE,FALSE
+1205135,Pronotum_length,1410043,Pronotum_dimension,4,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,        |-- Pronotum_length,Trait,TRUE,TRUE,FALSE
+1409906,Nutrition,1409901,Morphology,2,Trait > Morphology > Nutrition,    |-- Nutrition,Trait,FALSE,FALSE,FALSE
+1410050,Mouth_aera,1409906,Nutrition,3,Trait > Morphology > Nutrition > Mouth_aera,      |-- Mouth_aera,Trait,FALSE,TRUE,FALSE
+1409937,Earthworm_gastrointestinal_tract,1409906,Nutrition,3,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract,      |-- Earthworm_gastrointestinal_tract,Trait,FALSE,FALSE,FALSE
+1410017,Earthworm_crop,1409937,Earthworm_gastrointestinal_tract,4,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_crop,        |-- Earthworm_crop,Trait,FALSE,FALSE,FALSE
+1410018,Crop_mass,1410017,Earthworm_crop,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_crop > Crop_mass,          |-- Crop_mass,Trait,FALSE,TRUE,FALSE
+1410019,Crop_mass_ratio,1410017,Earthworm_crop,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_crop > Crop_mass_ratio,          |-- Crop_mass_ratio,Trait,FALSE,TRUE,FALSE
+1410020,Crop_segment_ratio,1410017,Earthworm_crop,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_crop > Crop_segment_ratio,          |-- Crop_segment_ratio,Trait,FALSE,TRUE,FALSE
+1410021,Crop_volume,1410017,Earthworm_crop,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_crop > Crop_volume,          |-- Crop_volume,Trait,FALSE,TRUE,FALSE
+1410032,Earthworm_gizzard,1409937,Earthworm_gastrointestinal_tract,4,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard,        |-- Earthworm_gizzard,Trait,FALSE,FALSE,FALSE
+1382085,Gizzard_extension,1410032,Earthworm_gizzard,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,          |-- Gizzard_extension,Trait,TRUE,TRUE,FALSE
+1410033,Gizzard_mass_ratio,1410032,Earthworm_gizzard,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_mass_ratio,          |-- Gizzard_mass_ratio,Trait,FALSE,TRUE,FALSE
+1410034,Gizzard_number,1410032,Earthworm_gizzard,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_number,          |-- Gizzard_number,Trait,FALSE,TRUE,FALSE
+1410035,Gizzard_segment_ratio,1410032,Earthworm_gizzard,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_segment_ratio,          |-- Gizzard_segment_ratio,Trait,FALSE,TRUE,FALSE
+1410036,Gizzard_volume,1410032,Earthworm_gizzard,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_volume,          |-- Gizzard_volume,Trait,FALSE,TRUE,FALSE
+1409938,Earthworm_morren_gland,1409937,Earthworm_gastrointestinal_tract,4,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland,        |-- Earthworm_morren_gland,Trait,FALSE,FALSE,FALSE
+1410047,Morren_gland_mass,1409938,Earthworm_morren_gland,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_mass,          |-- Morren_gland_mass,Trait,FALSE,TRUE,FALSE
+1410048,Morren_gland_mass_ratio,1409938,Earthworm_morren_gland,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_mass_ratio,          |-- Morren_gland_mass_ratio,Trait,FALSE,TRUE,FALSE
+1410049,Morren_gland_segment_ratio,1409938,Earthworm_morren_gland,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_segment_ratio,          |-- Morren_gland_segment_ratio,Trait,FALSE,TRUE,FALSE
+1409968,Morren_gland_volume,1409938,Earthworm_morren_gland,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_volume,          |-- Morren_gland_volume,Trait,FALSE,TRUE,FALSE
+1409939,Morren_gland_diverticules,1409938,Earthworm_morren_gland,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_diverticules,          |-- Morren_gland_diverticules,Trait,FALSE,FALSE,FALSE
+1409940,Diverticule_absence,1409939,Morren_gland_diverticules,6,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_diverticules > Diverticule_absence,            |-- Diverticule_absence,Trait,FALSE,TRUE,FALSE
+1409943,Diverticules_bilobated,1409939,Morren_gland_diverticules,6,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_diverticules > Diverticules_bilobated,            |-- Diverticules_bilobated,Trait,FALSE,TRUE,FALSE
+1409944,Diverticules_developped,1409939,Morren_gland_diverticules,6,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_diverticules > Diverticules_developped,            |-- Diverticules_developped,Trait,FALSE,TRUE,FALSE
+1409945,Diverticules_dilated,1409939,Morren_gland_diverticules,6,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_diverticules > Diverticules_dilated,            |-- Diverticules_dilated,Trait,FALSE,TRUE,FALSE
+1409941,Diverticules_rudimentary,1409939,Morren_gland_diverticules,6,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_diverticules > Diverticules_rudimentary,            |-- Diverticules_rudimentary,Trait,FALSE,FALSE,FALSE
+1409942,Diverticules_atrophied,1409941,Diverticules_rudimentary,7,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_diverticules > Diverticules_rudimentary > Diverticules_atrophied,              |-- Diverticules_atrophied,Trait,FALSE,TRUE,FALSE
+1409946,Diverticules_lamella,1409941,Diverticules_rudimentary,7,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_diverticules > Diverticules_rudimentary > Diverticules_lamella,              |-- Diverticules_lamella,Trait,FALSE,TRUE,FALSE
+1409947,Diverticules_lamina,1409941,Diverticules_rudimentary,7,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_diverticules > Diverticules_rudimentary > Diverticules_lamina,              |-- Diverticules_lamina,Trait,FALSE,TRUE,FALSE
+1409948,Diverticules_reduced,1409941,Diverticules_rudimentary,7,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_morren_gland > Morren_gland_diverticules > Diverticules_rudimentary > Diverticules_reduced,              |-- Diverticules_reduced,Trait,FALSE,TRUE,FALSE
+1409991,Earthworm_typhlosole,1409937,Earthworm_gastrointestinal_tract,4,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_typhlosole,        |-- Earthworm_typhlosole,Trait,FALSE,FALSE,FALSE
+1409992,Typhlosole_type,1409991,Earthworm_typhlosole,5,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_typhlosole > Typhlosole_type,          |-- Typhlosole_type,Trait,FALSE,FALSE,FALSE
+1409993,Typhlosole_absent,1409992,Typhlosole_type,6,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_typhlosole > Typhlosole_type > Typhlosole_absent,            |-- Typhlosole_absent,Trait,FALSE,TRUE,FALSE
+1409994,Typhlosole_present,1409992,Typhlosole_type,6,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_typhlosole > Typhlosole_type > Typhlosole_present,            |-- Typhlosole_present,Trait,FALSE,TRUE,FALSE
+1410042,Mandible_dimension,1409906,Nutrition,3,Trait > Morphology > Nutrition > Mandible_dimension,      |-- Mandible_dimension,Trait,FALSE,FALSE,FALSE
+1287983,Mandible_height,1410042,Mandible_dimension,4,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,        |-- Mandible_height,Trait,TRUE,TRUE,FALSE
+1287986,Mandible_length,1410042,Mandible_dimension,4,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,        |-- Mandible_length,Trait,TRUE,TRUE,FALSE
+1288007,Mandible_width,1410042,Mandible_dimension,4,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,        |-- Mandible_width,Trait,TRUE,TRUE,FALSE
+607262,Mouthpart_type,1409906,Nutrition,3,Trait > Morphology > Nutrition > Mouthpart_type,      |-- Mouthpart_type,Trait,TRUE,FALSE,TRUE
+607929,Absent,607262,Mouthpart_type,4,Trait > Morphology > Nutrition > Mouthpart_type > Absent,        |-- Absent,Trait,FALSE,TRUE,FALSE
+607481,Chewing,607262,Mouthpart_type,4,Trait > Morphology > Nutrition > Mouthpart_type > Chewing,        |-- Chewing,Trait,FALSE,TRUE,FALSE
+607263,Piercing-sucking,607262,Mouthpart_type,4,Trait > Morphology > Nutrition > Mouthpart_type > Piercing-sucking,        |-- Piercing-sucking,Trait,FALSE,TRUE,FALSE
+607820,Sucking,607262,Mouthpart_type,4,Trait > Morphology > Nutrition > Mouthpart_type > Sucking,        |-- Sucking,Trait,FALSE,TRUE,FALSE
+880781,Swallowing,607262,Mouthpart_type,4,Trait > Morphology > Nutrition > Mouthpart_type > Swallowing,        |-- Swallowing,Trait,FALSE,TRUE,FALSE
+570090,Respiratory_organ_type,1409906,Nutrition,3,Trait > Morphology > Nutrition > Respiratory_organ_type,      |-- Respiratory_organ_type,Trait,TRUE,FALSE,TRUE
+607266,Dermis,570090,Respiratory_organ_type,4,Trait > Morphology > Nutrition > Respiratory_organ_type > Dermis,        |-- Dermis,Trait,FALSE,TRUE,FALSE
+607259,Lung,570090,Respiratory_organ_type,4,Trait > Morphology > Nutrition > Respiratory_organ_type > Lung,        |-- Lung,Trait,FALSE,TRUE,FALSE
+570091,Trachea,570090,Respiratory_organ_type,4,Trait > Morphology > Nutrition > Respiratory_organ_type > Trachea,        |-- Trachea,Trait,FALSE,TRUE,FALSE
+1409902,Relation,1409901,Morphology,2,Trait > Morphology > Relation,    |-- Relation,Trait,FALSE,FALSE,FALSE
+1409916,Locomotion,1409902,Relation,3,Trait > Morphology > Relation > Locomotion,      |-- Locomotion,Trait,FALSE,FALSE,FALSE
+1410038,Leg,1409916,Locomotion,4,Trait > Morphology > Relation > Locomotion > Leg,        |-- Leg,Trait,FALSE,FALSE,FALSE
+1299894,Leg_length,1410038,Leg,5,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,          |-- Leg_length,Trait,TRUE,TRUE,FALSE
+1410046,Article_dimension,1410038,Leg,5,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension,          |-- Article_dimension,Trait,FALSE,FALSE,FALSE
+612502,Metafemora_maximum_length,1410046,Article_dimension,6,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,            |-- Metafemora_maximum_length,Trait,TRUE,TRUE,FALSE
+1288003,Metafemora_maximum_width,1410046,Article_dimension,6,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,            |-- Metafemora_maximum_width,Trait,TRUE,TRUE,FALSE
+1317842,Metarsi_maximum_length,1410046,Article_dimension,6,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,            |-- Metarsi_maximum_length,Trait,TRUE,TRUE,FALSE
+1287990,Metatibia_maximum_length,1410046,Article_dimension,6,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,            |-- Metatibia_maximum_length,Trait,TRUE,TRUE,FALSE
+1287992,Trochanter_maximum_length,1410046,Article_dimension,6,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,            |-- Trochanter_maximum_length,Trait,TRUE,TRUE,FALSE
+1409963,Saltatory_apparatus,1409916,Locomotion,4,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus,        |-- Saltatory_apparatus,Trait,FALSE,FALSE,FALSE
+1410052,Saltatory_apparatus_length,1409963,Saltatory_apparatus,5,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Saltatory_apparatus_length,          |-- Saltatory_apparatus_length,Trait,FALSE,TRUE,FALSE
+1287386,Furcula_length,1409963,Saltatory_apparatus,5,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,          |-- Furcula_length,Trait,TRUE,FALSE,FALSE
+882543,Furcula-absent,1287386,Furcula_length,6,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length > Furcula-absent,            |-- Furcula-absent,Trait,FALSE,TRUE,FALSE
+882538,Long-furcula,1287386,Furcula_length,6,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length > Long-furcula,            |-- Long-furcula,Trait,FALSE,TRUE,FALSE
+882600,Reduced-furcula,1287386,Furcula_length,6,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length > Reduced-furcula,            |-- Reduced-furcula,Trait,FALSE,TRUE,FALSE
+882591,Short-furcula,1287386,Furcula_length,6,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length > Short-furcula,            |-- Short-furcula,Trait,FALSE,TRUE,FALSE
+882552,Vestigial-furcula,1287386,Furcula_length,6,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length > Vestigial-furcula,            |-- Vestigial-furcula,Trait,FALSE,TRUE,FALSE
+1409917,Wing,1409916,Locomotion,4,Trait > Morphology > Relation > Locomotion > Wing,        |-- Wing,Trait,FALSE,FALSE,FALSE
+1410016,Costal_radial_nervure_angle,1409917,Wing,5,Trait > Morphology > Relation > Locomotion > Wing > Costal_radial_nervure_angle,          |-- Costal_radial_nervure_angle,Trait,FALSE,TRUE,FALSE
+1287997,Costal_wing_nervure_length,1409917,Wing,5,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,          |-- Costal_wing_nervure_length,Trait,TRUE,TRUE,FALSE
+1167765,Elytra_length,1409917,Wing,5,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,          |-- Elytra_length,Trait,TRUE,TRUE,FALSE
+1410037,Hind_wing_length,1409917,Wing,5,Trait > Morphology > Relation > Locomotion > Wing > Hind_wing_length,          |-- Hind_wing_length,Trait,FALSE,TRUE,FALSE
+1288005,Maximum_width_of_the_elytra,1409917,Wing,5,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,          |-- Maximum_width_of_the_elytra,Trait,TRUE,TRUE,FALSE
+1410045,Median_nervure_length,1409917,Wing,5,Trait > Morphology > Relation > Locomotion > Wing > Median_nervure_length,          |-- Median_nervure_length,Trait,FALSE,TRUE,FALSE
+1287999,Radial_wing_nervure_length,1409917,Wing,5,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,          |-- Radial_wing_nervure_length,Trait,TRUE,TRUE,FALSE
+1410059,Wing_surface,1409917,Wing,5,Trait > Morphology > Relation > Locomotion > Wing > Wing_surface,          |-- Wing_surface,Trait,FALSE,TRUE,FALSE
+570248,Wing_development,1409917,Wing,5,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,          |-- Wing_development,Trait,TRUE,FALSE,FALSE
+570260,Apterous,570248,Wing_development,6,Trait > Morphology > Relation > Locomotion > Wing > Wing_development > Apterous,            |-- Apterous,Trait,FALSE,TRUE,FALSE
+570269,Brachypterous,570248,Wing_development,6,Trait > Morphology > Relation > Locomotion > Wing > Wing_development > Brachypterous,            |-- Brachypterous,Trait,FALSE,TRUE,FALSE
+570249,Macropterous,570248,Wing_development,6,Trait > Morphology > Relation > Locomotion > Wing > Wing_development > Macropterous,            |-- Macropterous,Trait,FALSE,TRUE,FALSE
+1409934,Protection,1409902,Relation,3,Trait > Morphology > Relation > Protection,      |-- Protection,Trait,FALSE,FALSE,FALSE
+907697,Integument,1409934,Protection,4,Trait > Morphology > Relation > Protection > Integument,        |-- Integument,Trait,TRUE,FALSE,TRUE
+1409935,Cuticle_sclerotization,907697,Integument,5,Trait > Morphology > Relation > Protection > Integument > Cuticle_sclerotization,          |-- Cuticle_sclerotization,Trait,FALSE,TRUE,FALSE
+1253530,No_sclerotization,907697,Integument,5,Trait > Morphology > Relation > Protection > Integument > No_sclerotization,          |-- No_sclerotization,Trait,FALSE,TRUE,FALSE
+1285699,Scales,1409934,Protection,4,Trait > Morphology > Relation > Protection > Scales,        |-- Scales,Trait,TRUE,FALSE,FALSE
+1285700,Scales_absence,1285699,Scales,5,Trait > Morphology > Relation > Protection > Scales > Scales_absence,          |-- Scales_absence,Trait,FALSE,TRUE,FALSE
+1285849,Scales_presence,1285699,Scales,5,Trait > Morphology > Relation > Protection > Scales > Scales_presence,          |-- Scales_presence,Trait,FALSE,TRUE,FALSE
+1409903,Sensitivity,1409902,Relation,3,Trait > Morphology > Relation > Sensitivity,      |-- Sensitivity,Trait,FALSE,FALSE,FALSE
+1409913,Antenna,1409903,Sensitivity,4,Trait > Morphology > Relation > Sensitivity > Antenna,        |-- Antenna,Trait,FALSE,FALSE,FALSE
+1287994,Antenna_length,1409913,Antenna,5,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,          |-- Antenna_length,Trait,TRUE,TRUE,FALSE
+1409914,Antenna_shape,1409913,Antenna,5,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_shape,          |-- Antenna_shape,Trait,FALSE,TRUE,FALSE
+1410003,Antenna_surface,1409913,Antenna,5,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_surface,          |-- Antenna_surface,Trait,FALSE,TRUE,FALSE
+1211855,Antenna_categorical_length,1409913,Antenna,5,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,          |-- Antenna_categorical_length,Trait,TRUE,FALSE,FALSE
+1211870,Long-antenna,1211855,Antenna_categorical_length,6,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length > Long-antenna,            |-- Long-antenna,Trait,FALSE,TRUE,FALSE
+1211863,Medium-sized-antenna,1211855,Antenna_categorical_length,6,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length > Medium-sized-antenna,            |-- Medium-sized-antenna,Trait,FALSE,TRUE,FALSE
+1211856,Short-antenna,1211855,Antenna_categorical_length,6,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length > Short-antenna,            |-- Short-antenna,Trait,FALSE,TRUE,FALSE
+1409975,Receptor_type,1409903,Sensitivity,4,Trait > Morphology > Relation > Sensitivity > Receptor_type,        |-- Receptor_type,Trait,FALSE,FALSE,FALSE
+1409976,Chemoreceptor,1409975,Receptor_type,5,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor,          |-- Chemoreceptor,Trait,FALSE,FALSE,FALSE
+1285581,Postantennal_organ,1409976,Chemoreceptor,6,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,            |-- Postantennal_organ,Trait,TRUE,FALSE,FALSE
+1285582,Pao_absence,1285581,Postantennal_organ,7,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ > Pao_absence,              |-- Pao_absence,Trait,FALSE,TRUE,FALSE
+1409981,Pao_simple,1285581,Postantennal_organ,7,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ > Pao_simple,              |-- Pao_simple,Trait,FALSE,TRUE,FALSE
+1409977,Pao_complexe,1285581,Postantennal_organ,7,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ > Pao_complexe,              |-- Pao_complexe,Trait,FALSE,FALSE,FALSE
+1409978,Pao_0_10_vesicles,1409977,Pao_complexe,8,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ > Pao_complexe > Pao_0_10_vesicles,                |-- Pao_0_10_vesicles,Trait,FALSE,TRUE,FALSE
+1409979,Pao_11_20_vesicles,1409977,Pao_complexe,8,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ > Pao_complexe > Pao_11_20_vesicles,                |-- Pao_11_20_vesicles,Trait,FALSE,TRUE,FALSE
+1409980,Pao_21_40_vesicles,1409977,Pao_complexe,8,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ > Pao_complexe > Pao_21_40_vesicles,                |-- Pao_21_40_vesicles,Trait,FALSE,TRUE,FALSE
+1409989,Mechanoreceptor,1409975,Receptor_type,5,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor,          |-- Mechanoreceptor,Trait,FALSE,FALSE,FALSE
+1286136,Trichobotria,1409989,Mechanoreceptor,6,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,            |-- Trichobotria,Trait,TRUE,FALSE,FALSE
+1409990,Trichobotria_absence,1286136,Trichobotria,7,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria > Trichobotria_absence,              |-- Trichobotria_absence,Trait,FALSE,TRUE,FALSE
+1286137,Trichobotria_presence,1286136,Trichobotria,7,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria > Trichobotria_presence,              |-- Trichobotria_presence,Trait,FALSE,TRUE,FALSE
+1409904,Visual,1409903,Sensitivity,4,Trait > Morphology > Relation > Sensitivity > Visual,        |-- Visual,Trait,FALSE,FALSE,FALSE
+1287980,Eye_diameter,1409904,Visual,5,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,          |-- Eye_diameter,Trait,TRUE,TRUE,FALSE
+1175835,Max_number_of_visual_organs,1409904,Visual,5,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,          |-- Max_number_of_visual_organs,Trait,TRUE,TRUE,FALSE
+1409905,Collembola_maxnumber_visualorgan_class,1409904,Visual,5,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,          |-- Collembola_maxnumber_visualorgan_class,Trait,TRUE,FALSE,FALSE
+1286243,Absence_visual_organ,1409905,Collembola_maxnumber_visualorgan_class,6,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class > Absence_visual_organ,            |-- Absence_visual_organ,Trait,FALSE,TRUE,FALSE
+1409983,Presence_visual_organ,1409905,Collembola_maxnumber_visualorgan_class,6,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class > Presence_visual_organ,            |-- Presence_visual_organ,Trait,FALSE,FALSE,FALSE
+1286240,Visual_organ_13_16,1409983,Presence_visual_organ,7,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class > Presence_visual_organ > Visual_organ_13_16,              |-- Visual_organ_13_16,Trait,FALSE,TRUE,FALSE
+1286246,Visual_organ_2_6,1409983,Presence_visual_organ,7,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class > Presence_visual_organ > Visual_organ_2_6,              |-- Visual_organ_2_6,Trait,FALSE,TRUE,FALSE
+1286154,Visual_organ_7_12,1409983,Presence_visual_organ,7,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class > Presence_visual_organ > Visual_organ_7_12,              |-- Visual_organ_7_12,Trait,FALSE,TRUE,FALSE
+1409921,Phenology,1409900,Trait,1,Trait > Phenology,  |-- Phenology,Trait,FALSE,FALSE,FALSE
+1163647,Adult_activity,1409921,Phenology,2,Trait > Phenology > Adult_activity,    |-- Adult_activity,Trait,TRUE,FALSE,FALSE
+1163648,Adult_activity_medium,1163647,Adult_activity,3,Trait > Phenology > Adult_activity > Adult_activity_medium,      |-- Adult_activity_medium,Trait,TRUE,TRUE,FALSE
+1409998,Adult_emergence,1409921,Phenology,2,Trait > Phenology > Adult_emergence,    |-- Adult_emergence,Trait,FALSE,FALSE,FALSE
+1409999,Adult_emergence_medium,1409998,Adult_emergence,3,Trait > Phenology > Adult_emergence > Adult_emergence_medium,      |-- Adult_emergence_medium,Trait,FALSE,TRUE,FALSE
+1297633,Breeding,1409921,Phenology,2,Trait > Phenology > Breeding,    |-- Breeding,Trait,TRUE,FALSE,FALSE
+1410000,Breeding_period,1297633,Breeding,3,Trait > Phenology > Breeding > Breeding_period,      |-- Breeding_period,Trait,FALSE,TRUE,FALSE
+1410001,Swarming,1409921,Phenology,2,Trait > Phenology > Swarming,    |-- Swarming,Trait,FALSE,FALSE,FALSE
+1410002,Swarming_period,1410001,Swarming,3,Trait > Phenology > Swarming > Swarming_period,      |-- Swarming_period,Trait,FALSE,TRUE,FALSE
+1409922,Voltinism,1409921,Phenology,2,Trait > Phenology > Voltinism,    |-- Voltinism,Trait,FALSE,FALSE,FALSE
+1409923,Bivoltine,1409922,Voltinism,3,Trait > Phenology > Voltinism > Bivoltine,      |-- Bivoltine,Trait,FALSE,TRUE,FALSE
+1409969,Multivoltine,1409922,Voltinism,3,Trait > Phenology > Voltinism > Multivoltine,      |-- Multivoltine,Trait,FALSE,TRUE,FALSE
+1409996,Univoltine,1409922,Voltinism,3,Trait > Phenology > Voltinism > Univoltine,      |-- Univoltine,Trait,FALSE,TRUE,FALSE
+1409918,Physiology,1409900,Trait,1,Trait > Physiology,  |-- Physiology,Trait,FALSE,FALSE,FALSE
+1175363,Circadian_activity_rhythm,1409918,Physiology,2,Trait > Physiology > Circadian_activity_rhythm,    |-- Circadian_activity_rhythm,Trait,TRUE,FALSE,FALSE
+1175368,Cathemeral,1175363,Circadian_activity_rhythm,3,Trait > Physiology > Circadian_activity_rhythm > Cathemeral,      |-- Cathemeral,Trait,FALSE,TRUE,FALSE
+1175372,Diurnal,1175363,Circadian_activity_rhythm,3,Trait > Physiology > Circadian_activity_rhythm > Diurnal,      |-- Diurnal,Trait,FALSE,TRUE,FALSE
+1175364,Nocturnal,1175363,Circadian_activity_rhythm,3,Trait > Physiology > Circadian_activity_rhythm > Nocturnal,      |-- Nocturnal,Trait,FALSE,TRUE,FALSE
+1215010,Crepuscular,1175363,Circadian_activity_rhythm,3,Trait > Physiology > Circadian_activity_rhythm > Crepuscular,      |-- Crepuscular,Trait,FALSE,FALSE,FALSE
+1409965,Matutinal,1215010,Crepuscular,4,Trait > Physiology > Circadian_activity_rhythm > Crepuscular > Matutinal,        |-- Matutinal,Trait,FALSE,TRUE,FALSE
+1409997,Vespertine,1215010,Crepuscular,4,Trait > Physiology > Circadian_activity_rhythm > Crepuscular > Vespertine,        |-- Vespertine,Trait,FALSE,TRUE,FALSE
+1410015,Clutch,1409918,Physiology,2,Trait > Physiology > Clutch,    |-- Clutch,Trait,FALSE,FALSE,FALSE
+1205435,Clutch_size,1410015,Clutch,3,Trait > Physiology > Clutch > Clutch_size,      |-- Clutch_size,Trait,TRUE,TRUE,FALSE
+585468,Reproduction_type,1409918,Physiology,2,Trait > Physiology > Reproduction_type,    |-- Reproduction_type,Trait,TRUE,FALSE,FALSE
+585472,Sexual_reproduction,585468,Reproduction_type,3,Trait > Physiology > Reproduction_type > Sexual_reproduction,      |-- Sexual_reproduction,Trait,FALSE,TRUE,FALSE
+585469,Asexual_reproduction,585468,Reproduction_type,3,Trait > Physiology > Reproduction_type > Asexual_reproduction,      |-- Asexual_reproduction,Trait,FALSE,FALSE,FALSE
+1409919,Arrhenotokous,585469,Asexual_reproduction,4,Trait > Physiology > Reproduction_type > Asexual_reproduction > Arrhenotokous,        |-- Arrhenotokous,Trait,FALSE,TRUE,FALSE
+1409936,Deuterotokous,585469,Asexual_reproduction,4,Trait > Physiology > Reproduction_type > Asexual_reproduction > Deuterotokous,        |-- Deuterotokous,Trait,FALSE,TRUE,FALSE
+1375025,Thelytokous,585469,Asexual_reproduction,4,Trait > Physiology > Reproduction_type > Asexual_reproduction > Thelytokous,        |-- Thelytokous,Trait,FALSE,TRUE,FALSE

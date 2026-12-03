@@ -1,0 +1,14 @@
+check,pass
+National denominator preserved,TRUE
+Unique species rows,TRUE
+Unique matched CD_REF x BETSI ID pairs,TRUE
+Unique matched BETSI IDs,TRUE
+All matched edges safe,TRUE
+Counts reconcile,TRUE
+Trait counts nested,TRUE
+All linked traits assigned to matched species,TRUE
+At least 90% of BETSI species names usable,TRUE
+All V3 links retained,TRUE
+No loss of V3 species trait richness,TRUE
+Unique species x trait pairs,TRUE
+Link counts reconcile,TRUE

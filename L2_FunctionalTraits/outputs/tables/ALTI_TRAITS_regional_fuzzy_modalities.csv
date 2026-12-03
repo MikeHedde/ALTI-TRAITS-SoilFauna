@@ -1,0 +1,929 @@
+"group","region","status","comparison","trait_name","modality","total","n_usable","n_pool","pct_usable","mean_affinity"
+"Araneae","Alpes","Documented","GBIF documented pool","Diet","Zoophage",1048,1048,1068,98.12734082397,1
+"Araneae","Alpes","Documented","GBIF documented pool","Foraging","Hunting_strategy",55.7916666666667,574,1068,53.7453183520599,0.0971980255516841
+"Araneae","Alpes","Documented","GBIF documented pool","Foraging","Run_and_kill",215.675,574,1068,53.7453183520599,0.375740418118467
+"Araneae","Alpes","Documented","GBIF documented pool","Foraging","Sit_and_wait",33.0166666666667,574,1068,53.7453183520599,0.057520325203252
+"Araneae","Alpes","Documented","GBIF documented pool","Foraging","Trap_strategy",269.516666666667,574,1068,53.7453183520599,0.469541231126597
+"Araneae","Alpes","Documented","GBIF documented pool","Humidity_preference","Dry",51.3184884559885,387,1068,36.2359550561798,0.132605913322968
+"Araneae","Alpes","Documented","GBIF documented pool","Humidity_preference","Very_dry",5.16666666666667,387,1068,36.2359550561798,0.0133505598621878
+"Araneae","Alpes","Documented","GBIF documented pool","Humidity_preference","Very_wet",213.424163336663,387,1068,36.2359550561798,0.551483626192928
+"Araneae","Alpes","Documented","GBIF documented pool","Humidity_preference","Wet",117.090681540682,387,1068,36.2359550561798,0.302559900621916
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Ant_hill",2.52529761904762,675,1068,63.2022471910112,0.00374118165784832
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Anthropic_detritus",20.7700950465656,675,1068,63.2022471910112,0.0307705111800972
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Corpse_carcass",0.333333333333333,675,1068,63.2022471910112,0.000493827160493827
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Corticolous",9.09452789737878,675,1068,63.2022471910112,0.0134733746627834
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Decaying_trunk",3.94858865671366,675,1068,63.2022471910112,0.00584976097290912
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Decaying_wood",4.74874425120039,675,1068,63.2022471910112,0.00703517666844502
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Epiphytous",190.797302751715,675,1068,63.2022471910112,0.282662670743281
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Faeces",0.15530303030303,675,1068,63.2022471910112,0.000230078563411897
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Herb",53.0825308270161,675,1068,63.2022471910112,0.0786407864103943
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Holes",2.40749158249158,675,1068,63.2022471910112,0.00356665419628383
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Litter",60.5579411676645,675,1068,63.2022471910112,0.0897154683965399
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Living_tree",11.0028291153291,675,1068,63.2022471910112,0.0163004875782654
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Moss",64.9517129359718,675,1068,63.2022471910112,0.0962247599051435
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","On_mineral_surfaces_natural_anthropic",79.7254648401707,675,1068,63.2022471910112,0.118111799763216
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Root",0.125,675,1068,63.2022471910112,0.000185185185185185
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Soil",28.7509871936343,675,1068,63.2022471910112,0.0425940551016804
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Under_rock",140.292294195909,675,1068,63.2022471910112,0.207840435845792
+"Araneae","Alpes","Documented","GBIF documented pool","Microhabitat","Wood",1.73055555555556,675,1068,63.2022471910112,0.00256378600823045
+"Araneae","Alpes","Documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",5.29166666666667,389,1068,36.4232209737828,0.0136032562125107
+"Araneae","Alpes","Documented","GBIF documented pool","Motion_strategies","Jumping_strategy",28.2916666666667,389,1068,36.4232209737828,0.0727292202227935
+"Araneae","Alpes","Documented","GBIF documented pool","Motion_strategies","Passive_flight_strategy",195.083333333333,389,1068,36.4232209737828,0.501499571550985
+"Araneae","Alpes","Documented","GBIF documented pool","Motion_strategies","Walking_strategy",160.333333333333,389,1068,36.4232209737828,0.41216795201371
+"Araneae","Alpes","Documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_adult",1,1,1068,0.0936329588014981,1
+"Araneae","Alpes","Documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",37,37,1068,3.46441947565543,1
+"Araneae","Alpes","Documented","National pool","Diet","Zoophage",1048,1048,1068,98.12734082397,1
+"Araneae","Alpes","Documented","National pool","Foraging","Hunting_strategy",55.7916666666667,574,1068,53.7453183520599,0.0971980255516841
+"Araneae","Alpes","Documented","National pool","Foraging","Run_and_kill",215.675,574,1068,53.7453183520599,0.375740418118467
+"Araneae","Alpes","Documented","National pool","Foraging","Sit_and_wait",33.0166666666667,574,1068,53.7453183520599,0.057520325203252
+"Araneae","Alpes","Documented","National pool","Foraging","Trap_strategy",269.516666666667,574,1068,53.7453183520599,0.469541231126597
+"Araneae","Alpes","Documented","National pool","Humidity_preference","Dry",51.3184884559885,387,1068,36.2359550561798,0.132605913322968
+"Araneae","Alpes","Documented","National pool","Humidity_preference","Very_dry",5.16666666666667,387,1068,36.2359550561798,0.0133505598621878
+"Araneae","Alpes","Documented","National pool","Humidity_preference","Very_wet",213.424163336663,387,1068,36.2359550561798,0.551483626192928
+"Araneae","Alpes","Documented","National pool","Humidity_preference","Wet",117.090681540682,387,1068,36.2359550561798,0.302559900621916
+"Araneae","Alpes","Documented","National pool","Microhabitat","Ant_hill",2.52529761904762,675,1068,63.2022471910112,0.00374118165784832
+"Araneae","Alpes","Documented","National pool","Microhabitat","Anthropic_detritus",20.7700950465656,675,1068,63.2022471910112,0.0307705111800972
+"Araneae","Alpes","Documented","National pool","Microhabitat","Corpse_carcass",0.333333333333333,675,1068,63.2022471910112,0.000493827160493827
+"Araneae","Alpes","Documented","National pool","Microhabitat","Corticolous",9.09452789737878,675,1068,63.2022471910112,0.0134733746627834
+"Araneae","Alpes","Documented","National pool","Microhabitat","Decaying_trunk",3.94858865671366,675,1068,63.2022471910112,0.00584976097290912
+"Araneae","Alpes","Documented","National pool","Microhabitat","Decaying_wood",4.74874425120039,675,1068,63.2022471910112,0.00703517666844502
+"Araneae","Alpes","Documented","National pool","Microhabitat","Epiphytous",190.797302751715,675,1068,63.2022471910112,0.282662670743281
+"Araneae","Alpes","Documented","National pool","Microhabitat","Faeces",0.15530303030303,675,1068,63.2022471910112,0.000230078563411897
+"Araneae","Alpes","Documented","National pool","Microhabitat","Herb",53.0825308270161,675,1068,63.2022471910112,0.0786407864103943
+"Araneae","Alpes","Documented","National pool","Microhabitat","Holes",2.40749158249158,675,1068,63.2022471910112,0.00356665419628383
+"Araneae","Alpes","Documented","National pool","Microhabitat","Litter",60.5579411676645,675,1068,63.2022471910112,0.0897154683965399
+"Araneae","Alpes","Documented","National pool","Microhabitat","Living_tree",11.0028291153291,675,1068,63.2022471910112,0.0163004875782654
+"Araneae","Alpes","Documented","National pool","Microhabitat","Moss",64.9517129359718,675,1068,63.2022471910112,0.0962247599051435
+"Araneae","Alpes","Documented","National pool","Microhabitat","On_mineral_surfaces_natural_anthropic",79.7254648401707,675,1068,63.2022471910112,0.118111799763216
+"Araneae","Alpes","Documented","National pool","Microhabitat","Root",0.125,675,1068,63.2022471910112,0.000185185185185185
+"Araneae","Alpes","Documented","National pool","Microhabitat","Soil",28.7509871936343,675,1068,63.2022471910112,0.0425940551016804
+"Araneae","Alpes","Documented","National pool","Microhabitat","Under_rock",140.292294195909,675,1068,63.2022471910112,0.207840435845792
+"Araneae","Alpes","Documented","National pool","Microhabitat","Wood",1.73055555555556,675,1068,63.2022471910112,0.00256378600823045
+"Araneae","Alpes","Documented","National pool","Motion_strategies","Diggingburrowing_strategies",5.29166666666667,389,1068,36.4232209737828,0.0136032562125107
+"Araneae","Alpes","Documented","National pool","Motion_strategies","Jumping_strategy",28.2916666666667,389,1068,36.4232209737828,0.0727292202227935
+"Araneae","Alpes","Documented","National pool","Motion_strategies","Passive_flight_strategy",195.083333333333,389,1068,36.4232209737828,0.501499571550985
+"Araneae","Alpes","Documented","National pool","Motion_strategies","Walking_strategy",160.333333333333,389,1068,36.4232209737828,0.41216795201371
+"Araneae","Alpes","Documented","National pool","Overwintering_life_cycle_stadium","Overwintering_adult",1,1,1068,0.0936329588014981,1
+"Araneae","Alpes","Documented","National pool","Reproduction_type","Sexual_reproduction",37,37,1068,3.46441947565543,1
+"Araneae","Alpes","Not documented","GBIF documented pool","Diet","Zoophage",316,316,324,97.5308641975309,1
+"Araneae","Alpes","Not documented","GBIF documented pool","Foraging","Hunting_strategy",3.5,27,324,8.33333333333333,0.12962962962963
+"Araneae","Alpes","Not documented","GBIF documented pool","Foraging","Run_and_kill",9.5,27,324,8.33333333333333,0.351851851851852
+"Araneae","Alpes","Not documented","GBIF documented pool","Foraging","Trap_strategy",14,27,324,8.33333333333333,0.518518518518518
+"Araneae","Alpes","Not documented","GBIF documented pool","Humidity_preference","Dry",4,43,324,13.2716049382716,0.0930232558139535
+"Araneae","Alpes","Not documented","GBIF documented pool","Humidity_preference","Very_wet",28.3619047619048,43,324,13.2716049382716,0.659579180509413
+"Araneae","Alpes","Not documented","GBIF documented pool","Humidity_preference","Wet",10.6380952380952,43,324,13.2716049382716,0.247397563676633
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Ant_hill",1.35714285714286,107,324,33.0246913580247,0.0126835781041389
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Anthropic_detritus",5.56666666666667,107,324,33.0246913580247,0.0520249221183801
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Corticolous",2.7125,107,324,33.0246913580247,0.0253504672897196
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Decaying_trunk",0.333333333333333,107,324,33.0246913580247,0.00311526479750779
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Decaying_wood",0.583333333333333,107,324,33.0246913580247,0.00545171339563863
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Epiphytous",24.8132575757576,107,324,33.0246913580247,0.231899603511753
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Faeces",0.0303030303030303,107,324,33.0246913580247,0.000283205890682526
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Herb",6.34280303030303,107,324,33.0246913580247,0.0592785329934863
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Holes",0.0303030303030303,107,324,33.0246913580247,0.000283205890682526
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Litter",12.2215909090909,107,324,33.0246913580247,0.114220475785896
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Moss",16.6780303030303,107,324,33.0246913580247,0.155869442084395
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","On_mineral_surfaces_natural_anthropic",5.42121212121212,107,324,33.0246913580247,0.0506655338431039
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Soil",2.17045454545455,107,324,33.0246913580247,0.0202846219201359
+"Araneae","Alpes","Not documented","GBIF documented pool","Microhabitat","Under_rock",28.7390692640693,107,324,33.0246913580247,0.268589432374479
+"Araneae","Alpes","Not documented","GBIF documented pool","Motion_strategies","Jumping_strategy",0.5,18,324,5.55555555555556,0.0277777777777778
+"Araneae","Alpes","Not documented","GBIF documented pool","Motion_strategies","Passive_flight_strategy",10.2083333333333,18,324,5.55555555555556,0.56712962962963
+"Araneae","Alpes","Not documented","GBIF documented pool","Motion_strategies","Walking_strategy",7.29166666666667,18,324,5.55555555555556,0.405092592592593
+"Araneae","Alpes","Not documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",4,4,324,1.23456790123457,1
+"Araneae","Alpes","Not documented","National pool","Diet","Zoophage",547,547,595,91.9327731092437,1
+"Araneae","Alpes","Not documented","National pool","Foraging","Hunting_strategy",4.5,65,595,10.9243697478992,0.0692307692307692
+"Araneae","Alpes","Not documented","National pool","Foraging","Run_and_kill",29.75,65,595,10.9243697478992,0.457692307692308
+"Araneae","Alpes","Not documented","National pool","Foraging","Sit_and_wait",4,65,595,10.9243697478992,0.0615384615384615
+"Araneae","Alpes","Not documented","National pool","Foraging","Trap_strategy",26.75,65,595,10.9243697478992,0.411538461538462
+"Araneae","Alpes","Not documented","National pool","Humidity_preference","Dry",7.16666666666667,66,595,11.0924369747899,0.108585858585859
+"Araneae","Alpes","Not documented","National pool","Humidity_preference","Very_wet",39.3563492063492,66,595,11.0924369747899,0.596308321308321
+"Araneae","Alpes","Not documented","National pool","Humidity_preference","Wet",19.4769841269841,66,595,11.0924369747899,0.29510582010582
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Ant_hill",1.35714285714286,179,595,30.0840336134454,0.00758180367118915
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Anthropic_detritus",7.95,179,595,30.0840336134454,0.0444134078212291
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Corticolous",2.7625,179,595,30.0840336134454,0.0154329608938547
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Decaying_trunk",0.37037037037037,179,595,30.0840336134454,0.00206910821435961
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Decaying_wood",1.78333333333333,179,595,30.0840336134454,0.00996275605214153
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Epiphytous",43.2604797979798,179,595,30.0840336134454,0.241678658089273
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Faeces",0.0303030303030303,179,595,30.0840336134454,0.000169290672083968
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Herb",13.2876443001443,179,595,30.0840336134454,0.0742326497214765
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Holes",0.0303030303030303,179,595,30.0840336134454,0.000169290672083968
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Litter",20.8086279461279,179,595,30.0840336134454,0.116249318134793
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Moss",21.894696969697,179,595,30.0840336134454,0.122316742847469
+"Araneae","Alpes","Not documented","National pool","Microhabitat","On_mineral_surfaces_natural_anthropic",13.7872174122174,179,595,30.0840336134454,0.0770235609621085
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Soil",5.62045454545455,179,595,30.0840336134454,0.031399187404774
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Under_rock",44.0569264069264,179,595,30.0840336134454,0.246128080485622
+"Araneae","Alpes","Not documented","National pool","Microhabitat","Wood",2,179,595,30.0840336134454,0.0111731843575419
+"Araneae","Alpes","Not documented","National pool","Motion_strategies","Diggingburrowing_strategies",0.5,45,595,7.56302521008403,0.0111111111111111
+"Araneae","Alpes","Not documented","National pool","Motion_strategies","Jumping_strategy",5.25,45,595,7.56302521008403,0.116666666666667
+"Araneae","Alpes","Not documented","National pool","Motion_strategies","Passive_flight_strategy",18.8333333333333,45,595,7.56302521008403,0.418518518518519
+"Araneae","Alpes","Not documented","National pool","Motion_strategies","Walking_strategy",20.4166666666667,45,595,7.56302521008403,0.453703703703704
+"Araneae","Alpes","Not documented","National pool","Reproduction_type","Sexual_reproduction",6,6,595,1.00840336134454,1
+"Araneae","MC","Documented","GBIF documented pool","Diet","Zoophage",995,995,1012,98.3201581027668,1
+"Araneae","MC","Documented","GBIF documented pool","Foraging","Hunting_strategy",58.2916666666667,576,1012,56.9169960474308,0.101200810185185
+"Araneae","MC","Documented","GBIF documented pool","Foraging","Run_and_kill",216.775,576,1012,56.9169960474308,0.376345486111111
+"Araneae","MC","Documented","GBIF documented pool","Foraging","Sit_and_wait",32.4166666666667,576,1012,56.9169960474308,0.0562789351851852
+"Araneae","MC","Documented","GBIF documented pool","Foraging","Trap_strategy",268.516666666667,576,1012,56.9169960474308,0.466174768518518
+"Araneae","MC","Documented","GBIF documented pool","Humidity_preference","Dry",50.8184884559885,411,1012,40.6126482213439,0.123645957313841
+"Araneae","MC","Documented","GBIF documented pool","Humidity_preference","Very_dry",5.16666666666667,411,1012,40.6126482213439,0.0125709651257097
+"Araneae","MC","Documented","GBIF documented pool","Humidity_preference","Very_wet",234.886068098568,411,1012,40.6126482213439,0.571498949144935
+"Araneae","MC","Documented","GBIF documented pool","Humidity_preference","Wet",120.128776778777,411,1012,40.6126482213439,0.292284128415515
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Ant_hill",2.88244047619048,669,1012,66.1067193675889,0.00430858068189907
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Anthropic_detritus",20.1617617132323,669,1012,66.1067193675889,0.0301371625010946
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Corpse_carcass",0.333333333333333,669,1012,66.1067193675889,0.00049825610363727
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Corticolous",10.5570278973788,669,1012,66.1067193675889,0.0157803107584137
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Decaying_trunk",4.03192199004699,669,1012,66.1067193675889,0.00602678922279072
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Decaying_wood",5.08207758453372,669,1012,66.1067193675889,0.00759652852695624
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Epiphytous",198.402226994139,669,1012,66.1067193675889,0.29656536172517
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Faeces",0.185606060606061,669,1012,66.1067193675889,0.000277438057707116
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Herb",53.1253338573191,669,1012,66.1067193675889,0.0794100655565309
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Holes",2.43779461279461,669,1012,66.1067193675889,0.00364393813571691
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Litter",63.1545320767554,669,1012,66.1067193675889,0.0944013932387973
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Living_tree",11.0028291153291,669,1012,66.1067193675889,0.0164466802919718
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Moss",61.7714099056688,669,1012,66.1067193675889,0.0923339460473375
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","On_mineral_surfaces_natural_anthropic",76.5050102947162,669,1012,66.1067193675889,0.114357265014523
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Root",0.125,669,1012,66.1067193675889,0.000186846038863976
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Soil",27.1714417390888,669,1012,66.1067193675889,0.0406150100733764
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Under_rock",130.339696793312,669,1012,66.1067193675889,0.194827648420496
+"Araneae","MC","Documented","GBIF documented pool","Microhabitat","Wood",1.73055555555556,669,1012,66.1067193675889,0.00258677960471682
+"Araneae","MC","Documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",5.29166666666667,398,1012,39.3280632411067,0.0132956448911223
+"Araneae","MC","Documented","GBIF documented pool","Motion_strategies","Jumping_strategy",27.7916666666667,398,1012,39.3280632411067,0.0698283082077052
+"Araneae","MC","Documented","GBIF documented pool","Motion_strategies","Passive_flight_strategy",199.291666666667,398,1012,39.3280632411067,0.50073283082077
+"Araneae","MC","Documented","GBIF documented pool","Motion_strategies","Walking_strategy",165.625,398,1012,39.3280632411067,0.416143216080402
+"Araneae","MC","Documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_adult",1,1,1012,0.0988142292490119,1
+"Araneae","MC","Documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",39,39,1012,3.85375494071146,1
+"Araneae","MC","Documented","National pool","Diet","Zoophage",995,995,1012,98.3201581027668,1
+"Araneae","MC","Documented","National pool","Foraging","Hunting_strategy",58.2916666666667,576,1012,56.9169960474308,0.101200810185185
+"Araneae","MC","Documented","National pool","Foraging","Run_and_kill",216.775,576,1012,56.9169960474308,0.376345486111111
+"Araneae","MC","Documented","National pool","Foraging","Sit_and_wait",32.4166666666667,576,1012,56.9169960474308,0.0562789351851852
+"Araneae","MC","Documented","National pool","Foraging","Trap_strategy",268.516666666667,576,1012,56.9169960474308,0.466174768518518
+"Araneae","MC","Documented","National pool","Humidity_preference","Dry",50.8184884559885,411,1012,40.6126482213439,0.123645957313841
+"Araneae","MC","Documented","National pool","Humidity_preference","Very_dry",5.16666666666667,411,1012,40.6126482213439,0.0125709651257097
+"Araneae","MC","Documented","National pool","Humidity_preference","Very_wet",234.886068098568,411,1012,40.6126482213439,0.571498949144935
+"Araneae","MC","Documented","National pool","Humidity_preference","Wet",120.128776778777,411,1012,40.6126482213439,0.292284128415515
+"Araneae","MC","Documented","National pool","Microhabitat","Ant_hill",2.88244047619048,669,1012,66.1067193675889,0.00430858068189907
+"Araneae","MC","Documented","National pool","Microhabitat","Anthropic_detritus",20.1617617132323,669,1012,66.1067193675889,0.0301371625010946
+"Araneae","MC","Documented","National pool","Microhabitat","Corpse_carcass",0.333333333333333,669,1012,66.1067193675889,0.00049825610363727
+"Araneae","MC","Documented","National pool","Microhabitat","Corticolous",10.5570278973788,669,1012,66.1067193675889,0.0157803107584137
+"Araneae","MC","Documented","National pool","Microhabitat","Decaying_trunk",4.03192199004699,669,1012,66.1067193675889,0.00602678922279072
+"Araneae","MC","Documented","National pool","Microhabitat","Decaying_wood",5.08207758453372,669,1012,66.1067193675889,0.00759652852695624
+"Araneae","MC","Documented","National pool","Microhabitat","Epiphytous",198.402226994139,669,1012,66.1067193675889,0.29656536172517
+"Araneae","MC","Documented","National pool","Microhabitat","Faeces",0.185606060606061,669,1012,66.1067193675889,0.000277438057707116
+"Araneae","MC","Documented","National pool","Microhabitat","Herb",53.1253338573191,669,1012,66.1067193675889,0.0794100655565309
+"Araneae","MC","Documented","National pool","Microhabitat","Holes",2.43779461279461,669,1012,66.1067193675889,0.00364393813571691
+"Araneae","MC","Documented","National pool","Microhabitat","Litter",63.1545320767554,669,1012,66.1067193675889,0.0944013932387973
+"Araneae","MC","Documented","National pool","Microhabitat","Living_tree",11.0028291153291,669,1012,66.1067193675889,0.0164466802919718
+"Araneae","MC","Documented","National pool","Microhabitat","Moss",61.7714099056688,669,1012,66.1067193675889,0.0923339460473375
+"Araneae","MC","Documented","National pool","Microhabitat","On_mineral_surfaces_natural_anthropic",76.5050102947162,669,1012,66.1067193675889,0.114357265014523
+"Araneae","MC","Documented","National pool","Microhabitat","Root",0.125,669,1012,66.1067193675889,0.000186846038863976
+"Araneae","MC","Documented","National pool","Microhabitat","Soil",27.1714417390888,669,1012,66.1067193675889,0.0406150100733764
+"Araneae","MC","Documented","National pool","Microhabitat","Under_rock",130.339696793312,669,1012,66.1067193675889,0.194827648420496
+"Araneae","MC","Documented","National pool","Microhabitat","Wood",1.73055555555556,669,1012,66.1067193675889,0.00258677960471682
+"Araneae","MC","Documented","National pool","Motion_strategies","Diggingburrowing_strategies",5.29166666666667,398,1012,39.3280632411067,0.0132956448911223
+"Araneae","MC","Documented","National pool","Motion_strategies","Jumping_strategy",27.7916666666667,398,1012,39.3280632411067,0.0698283082077052
+"Araneae","MC","Documented","National pool","Motion_strategies","Passive_flight_strategy",199.291666666667,398,1012,39.3280632411067,0.50073283082077
+"Araneae","MC","Documented","National pool","Motion_strategies","Walking_strategy",165.625,398,1012,39.3280632411067,0.416143216080402
+"Araneae","MC","Documented","National pool","Overwintering_life_cycle_stadium","Overwintering_adult",1,1,1012,0.0988142292490119,1
+"Araneae","MC","Documented","National pool","Reproduction_type","Sexual_reproduction",39,39,1012,3.85375494071146,1
+"Araneae","MC","Not documented","GBIF documented pool","Diet","Zoophage",369,369,380,97.1052631578947,1
+"Araneae","MC","Not documented","GBIF documented pool","Foraging","Hunting_strategy",1,25,380,6.57894736842105,0.04
+"Araneae","MC","Not documented","GBIF documented pool","Foraging","Run_and_kill",8.4,25,380,6.57894736842105,0.336
+"Araneae","MC","Not documented","GBIF documented pool","Foraging","Sit_and_wait",0.6,25,380,6.57894736842105,0.024
+"Araneae","MC","Not documented","GBIF documented pool","Foraging","Trap_strategy",15,25,380,6.57894736842105,0.6
+"Araneae","MC","Not documented","GBIF documented pool","Humidity_preference","Dry",4.5,19,380,5,0.236842105263158
+"Araneae","MC","Not documented","GBIF documented pool","Humidity_preference","Very_wet",6.9,19,380,5,0.363157894736842
+"Araneae","MC","Not documented","GBIF documented pool","Humidity_preference","Wet",7.6,19,380,5,0.4
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Ant_hill",1,113,380,29.7368421052632,0.00884955752212389
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Anthropic_detritus",6.175,113,380,29.7368421052632,0.054646017699115
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Corticolous",1.25,113,380,29.7368421052632,0.0110619469026549
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Decaying_trunk",0.25,113,380,29.7368421052632,0.00221238938053097
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Decaying_wood",0.25,113,380,29.7368421052632,0.00221238938053097
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Epiphytous",17.2083333333333,113,380,29.7368421052632,0.152286135693215
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Herb",6.3,113,380,29.7368421052632,0.0557522123893805
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Litter",9.625,113,380,29.7368421052632,0.0851769911504425
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Moss",19.8583333333333,113,380,29.7368421052632,0.175737463126844
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","On_mineral_surfaces_natural_anthropic",8.64166666666667,113,380,29.7368421052632,0.0764749262536873
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Soil",3.75,113,380,29.7368421052632,0.0331858407079646
+"Araneae","MC","Not documented","GBIF documented pool","Microhabitat","Under_rock",38.6916666666667,113,380,29.7368421052632,0.34240412979351
+"Araneae","MC","Not documented","GBIF documented pool","Motion_strategies","Jumping_strategy",1,9,380,2.36842105263158,0.111111111111111
+"Araneae","MC","Not documented","GBIF documented pool","Motion_strategies","Passive_flight_strategy",6,9,380,2.36842105263158,0.666666666666667
+"Araneae","MC","Not documented","GBIF documented pool","Motion_strategies","Walking_strategy",2,9,380,2.36842105263158,0.222222222222222
+"Araneae","MC","Not documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",2,2,380,0.526315789473684,1
+"Araneae","MC","Not documented","National pool","Diet","Zoophage",600,600,651,92.1658986175115,1
+"Araneae","MC","Not documented","National pool","Foraging","Hunting_strategy",2,63,651,9.67741935483871,0.0317460317460317
+"Araneae","MC","Not documented","National pool","Foraging","Run_and_kill",28.65,63,651,9.67741935483871,0.454761904761905
+"Araneae","MC","Not documented","National pool","Foraging","Sit_and_wait",4.6,63,651,9.67741935483871,0.073015873015873
+"Araneae","MC","Not documented","National pool","Foraging","Trap_strategy",27.75,63,651,9.67741935483871,0.44047619047619
+"Araneae","MC","Not documented","National pool","Humidity_preference","Dry",7.66666666666667,42,651,6.45161290322581,0.182539682539683
+"Araneae","MC","Not documented","National pool","Humidity_preference","Very_wet",17.8944444444444,42,651,6.45161290322581,0.426058201058201
+"Araneae","MC","Not documented","National pool","Humidity_preference","Wet",16.4388888888889,42,651,6.45161290322581,0.391402116402116
+"Araneae","MC","Not documented","National pool","Microhabitat","Ant_hill",1,185,651,28.4178187403994,0.00540540540540541
+"Araneae","MC","Not documented","National pool","Microhabitat","Anthropic_detritus",8.55833333333333,185,651,28.4178187403994,0.0462612612612613
+"Araneae","MC","Not documented","National pool","Microhabitat","Corticolous",1.3,185,651,28.4178187403994,0.00702702702702703
+"Araneae","MC","Not documented","National pool","Microhabitat","Decaying_trunk",0.287037037037037,185,651,28.4178187403994,0.00155155155155155
+"Araneae","MC","Not documented","National pool","Microhabitat","Decaying_wood",1.45,185,651,28.4178187403994,0.00783783783783784
+"Araneae","MC","Not documented","National pool","Microhabitat","Epiphytous",35.6555555555556,185,651,28.4178187403994,0.192732732732733
+"Araneae","MC","Not documented","National pool","Microhabitat","Herb",13.2448412698413,185,651,28.4178187403994,0.0715937365937366
+"Araneae","MC","Not documented","National pool","Microhabitat","Litter",18.212037037037,185,651,28.4178187403994,0.0984434434434435
+"Araneae","MC","Not documented","National pool","Microhabitat","Moss",25.075,185,651,28.4178187403994,0.135540540540541
+"Araneae","MC","Not documented","National pool","Microhabitat","On_mineral_surfaces_natural_anthropic",17.007671957672,185,651,28.4178187403994,0.0919333619333619
+"Araneae","MC","Not documented","National pool","Microhabitat","Soil",7.2,185,651,28.4178187403994,0.0389189189189189
+"Araneae","MC","Not documented","National pool","Microhabitat","Under_rock",54.0095238095238,185,651,28.4178187403994,0.291943371943372
+"Araneae","MC","Not documented","National pool","Microhabitat","Wood",2,185,651,28.4178187403994,0.0108108108108108
+"Araneae","MC","Not documented","National pool","Motion_strategies","Diggingburrowing_strategies",0.5,36,651,5.52995391705069,0.0138888888888889
+"Araneae","MC","Not documented","National pool","Motion_strategies","Jumping_strategy",5.75,36,651,5.52995391705069,0.159722222222222
+"Araneae","MC","Not documented","National pool","Motion_strategies","Passive_flight_strategy",14.625,36,651,5.52995391705069,0.40625
+"Araneae","MC","Not documented","National pool","Motion_strategies","Walking_strategy",15.125,36,651,5.52995391705069,0.420138888888889
+"Araneae","MC","Not documented","National pool","Reproduction_type","Sexual_reproduction",4,4,651,0.614439324116744,1
+"Carabidae","Alpes","Documented","GBIF documented pool","Diet","Fructivore_carpophagous",9.25348743848744,190,570,33.3333333333333,0.0487025654657234
+"Carabidae","Alpes","Documented","GBIF documented pool","Diet","Granivorous",23.996293983794,190,570,33.3333333333333,0.126296284125232
+"Carabidae","Alpes","Documented","GBIF documented pool","Diet","Necrophagous",5.55825378325378,190,570,33.3333333333333,0.0292539672802831
+"Carabidae","Alpes","Documented","GBIF documented pool","Diet","Phloem_sap_feeders",0.2,190,570,33.3333333333333,0.00105263157894737
+"Carabidae","Alpes","Documented","GBIF documented pool","Diet","Phytophage",28.3713694638695,190,570,33.3333333333333,0.14932299717826
+"Carabidae","Alpes","Documented","GBIF documented pool","Diet","Pollen_feeders",3.81610902985903,190,570,33.3333333333333,0.0200847843676791
+"Carabidae","Alpes","Documented","GBIF documented pool","Diet","Rhizophagous",0.346089743589744,190,570,33.3333333333333,0.00182152496626181
+"Carabidae","Alpes","Documented","GBIF documented pool","Diet","Zoophage",118.458396557147,190,570,33.3333333333333,0.623465245037613
+"Carabidae","Alpes","Documented","GBIF documented pool","Foraging","Hunting_strategy",10,13,570,2.28070175438596,0.769230769230769
+"Carabidae","Alpes","Documented","GBIF documented pool","Foraging","Run_and_kill",3,13,570,2.28070175438596,0.230769230769231
+"Carabidae","Alpes","Documented","GBIF documented pool","Humidity_preference","Dry",18.5654761904762,77,570,13.5087719298246,0.241110080395795
+"Carabidae","Alpes","Documented","GBIF documented pool","Humidity_preference","Very_dry",0.708333333333333,77,570,13.5087719298246,0.0091991341991342
+"Carabidae","Alpes","Documented","GBIF documented pool","Humidity_preference","Very_wet",16.5,77,570,13.5087719298246,0.214285714285714
+"Carabidae","Alpes","Documented","GBIF documented pool","Humidity_preference","Wet",41.2261904761905,77,570,13.5087719298246,0.535405071119357
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Anthropic_detritus",0.333333333333333,77,570,13.5087719298246,0.00432900432900433
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Corticolous",0.85,77,570,13.5087719298246,0.011038961038961
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Decaying_trunk",3.75,77,570,13.5087719298246,0.0487012987012987
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Decaying_wood",3.90555555555556,77,570,13.5087719298246,0.0507215007215007
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Epiphytous",1.5,77,570,13.5087719298246,0.0194805194805195
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Herb",4,77,570,13.5087719298246,0.051948051948052
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Holes",0.25,77,570,13.5087719298246,0.00324675324675325
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Litter",18.3888888888889,77,570,13.5087719298246,0.238816738816739
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Living_tree",3,77,570,13.5087719298246,0.038961038961039
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Moss",9.48888888888889,77,570,13.5087719298246,0.123232323232323
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Phloeophilous",0.5,77,570,13.5087719298246,0.00649350649350649
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Root",0.333333333333333,77,570,13.5087719298246,0.00432900432900433
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Sediment",0.5,77,570,13.5087719298246,0.00649350649350649
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Soil",9.66666666666667,77,570,13.5087719298246,0.125541125541126
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Under_rock",20.2,77,570,13.5087719298246,0.262337662337662
+"Carabidae","Alpes","Documented","GBIF documented pool","Microhabitat","Wood",0.333333333333333,77,570,13.5087719298246,0.00432900432900433
+"Carabidae","Alpes","Documented","GBIF documented pool","Motion_strategies","Active_flight_strategy",113.682503607504,299,570,52.4561403508772,0.380209042165564
+"Carabidae","Alpes","Documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",0.666666666666667,299,570,52.4561403508772,0.00222965440356745
+"Carabidae","Alpes","Documented","GBIF documented pool","Motion_strategies","Walking_strategy",184.65082972583,299,570,52.4561403508772,0.617561303430869
+"Carabidae","Alpes","Documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_adult",46.4166666666667,68,570,11.9298245614035,0.682598039215686
+"Carabidae","Alpes","Documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_larvae",21.5833333333333,68,570,11.9298245614035,0.317401960784314
+"Carabidae","Alpes","Documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",17,17,570,2.98245614035088,1
+"Carabidae","Alpes","Documented","GBIF documented pool","Wing_development","Apterous",23.306746031746,217,570,38.0701754385965,0.1074043595933
+"Carabidae","Alpes","Documented","GBIF documented pool","Wing_development","Brachypterous",33.1572420634921,217,570,38.0701754385965,0.152798350523005
+"Carabidae","Alpes","Documented","GBIF documented pool","Wing_development","Macropterous",160.536011904762,217,570,38.0701754385965,0.739797289883695
+"Carabidae","Alpes","Documented","National pool","Diet","Fructivore_carpophagous",9.25348743848744,190,570,33.3333333333333,0.0487025654657234
+"Carabidae","Alpes","Documented","National pool","Diet","Granivorous",23.996293983794,190,570,33.3333333333333,0.126296284125232
+"Carabidae","Alpes","Documented","National pool","Diet","Necrophagous",5.55825378325378,190,570,33.3333333333333,0.0292539672802831
+"Carabidae","Alpes","Documented","National pool","Diet","Phloem_sap_feeders",0.2,190,570,33.3333333333333,0.00105263157894737
+"Carabidae","Alpes","Documented","National pool","Diet","Phytophage",28.3713694638695,190,570,33.3333333333333,0.14932299717826
+"Carabidae","Alpes","Documented","National pool","Diet","Pollen_feeders",3.81610902985903,190,570,33.3333333333333,0.0200847843676791
+"Carabidae","Alpes","Documented","National pool","Diet","Rhizophagous",0.346089743589744,190,570,33.3333333333333,0.00182152496626181
+"Carabidae","Alpes","Documented","National pool","Diet","Zoophage",118.458396557147,190,570,33.3333333333333,0.623465245037613
+"Carabidae","Alpes","Documented","National pool","Foraging","Hunting_strategy",10,13,570,2.28070175438596,0.769230769230769
+"Carabidae","Alpes","Documented","National pool","Foraging","Run_and_kill",3,13,570,2.28070175438596,0.230769230769231
+"Carabidae","Alpes","Documented","National pool","Humidity_preference","Dry",18.5654761904762,77,570,13.5087719298246,0.241110080395795
+"Carabidae","Alpes","Documented","National pool","Humidity_preference","Very_dry",0.708333333333333,77,570,13.5087719298246,0.0091991341991342
+"Carabidae","Alpes","Documented","National pool","Humidity_preference","Very_wet",16.5,77,570,13.5087719298246,0.214285714285714
+"Carabidae","Alpes","Documented","National pool","Humidity_preference","Wet",41.2261904761905,77,570,13.5087719298246,0.535405071119357
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Anthropic_detritus",0.333333333333333,77,570,13.5087719298246,0.00432900432900433
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Corticolous",0.85,77,570,13.5087719298246,0.011038961038961
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Decaying_trunk",3.75,77,570,13.5087719298246,0.0487012987012987
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Decaying_wood",3.90555555555556,77,570,13.5087719298246,0.0507215007215007
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Epiphytous",1.5,77,570,13.5087719298246,0.0194805194805195
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Herb",4,77,570,13.5087719298246,0.051948051948052
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Holes",0.25,77,570,13.5087719298246,0.00324675324675325
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Litter",18.3888888888889,77,570,13.5087719298246,0.238816738816739
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Living_tree",3,77,570,13.5087719298246,0.038961038961039
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Moss",9.48888888888889,77,570,13.5087719298246,0.123232323232323
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Phloeophilous",0.5,77,570,13.5087719298246,0.00649350649350649
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Root",0.333333333333333,77,570,13.5087719298246,0.00432900432900433
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Sediment",0.5,77,570,13.5087719298246,0.00649350649350649
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Soil",9.66666666666667,77,570,13.5087719298246,0.125541125541126
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Under_rock",20.2,77,570,13.5087719298246,0.262337662337662
+"Carabidae","Alpes","Documented","National pool","Microhabitat","Wood",0.333333333333333,77,570,13.5087719298246,0.00432900432900433
+"Carabidae","Alpes","Documented","National pool","Motion_strategies","Active_flight_strategy",113.682503607504,299,570,52.4561403508772,0.380209042165564
+"Carabidae","Alpes","Documented","National pool","Motion_strategies","Diggingburrowing_strategies",0.666666666666667,299,570,52.4561403508772,0.00222965440356745
+"Carabidae","Alpes","Documented","National pool","Motion_strategies","Walking_strategy",184.65082972583,299,570,52.4561403508772,0.617561303430869
+"Carabidae","Alpes","Documented","National pool","Overwintering_life_cycle_stadium","Overwintering_adult",46.4166666666667,68,570,11.9298245614035,0.682598039215686
+"Carabidae","Alpes","Documented","National pool","Overwintering_life_cycle_stadium","Overwintering_larvae",21.5833333333333,68,570,11.9298245614035,0.317401960784314
+"Carabidae","Alpes","Documented","National pool","Reproduction_type","Sexual_reproduction",17,17,570,2.98245614035088,1
+"Carabidae","Alpes","Documented","National pool","Wing_development","Apterous",23.306746031746,217,570,38.0701754385965,0.1074043595933
+"Carabidae","Alpes","Documented","National pool","Wing_development","Brachypterous",33.1572420634921,217,570,38.0701754385965,0.152798350523005
+"Carabidae","Alpes","Documented","National pool","Wing_development","Macropterous",160.536011904762,217,570,38.0701754385965,0.739797289883695
+"Carabidae","Alpes","Not documented","GBIF documented pool","Diet","Fructivore_carpophagous",0.663492063492063,34,191,17.8010471204188,0.0195144724556489
+"Carabidae","Alpes","Not documented","GBIF documented pool","Diet","Granivorous",4.06111111111111,34,191,17.8010471204188,0.119444444444444
+"Carabidae","Alpes","Not documented","GBIF documented pool","Diet","Necrophagous",0.0285714285714286,34,191,17.8010471204188,0.000840336134453782
+"Carabidae","Alpes","Not documented","GBIF documented pool","Diet","Phytophage",5.81944444444444,34,191,17.8010471204188,0.171160130718954
+"Carabidae","Alpes","Not documented","GBIF documented pool","Diet","Pollen_feeders",0.333333333333333,34,191,17.8010471204188,0.00980392156862745
+"Carabidae","Alpes","Not documented","GBIF documented pool","Diet","Rhizophagous",0.444444444444444,34,191,17.8010471204188,0.0130718954248366
+"Carabidae","Alpes","Not documented","GBIF documented pool","Diet","Zoophage",22.6496031746032,34,191,17.8010471204188,0.666164799253035
+"Carabidae","Alpes","Not documented","GBIF documented pool","Foraging","Hunting_strategy",1,2,191,1.04712041884817,0.5
+"Carabidae","Alpes","Not documented","GBIF documented pool","Foraging","Run_and_kill",1,2,191,1.04712041884817,0.5
+"Carabidae","Alpes","Not documented","GBIF documented pool","Humidity_preference","Dry",1,3,191,1.57068062827225,0.333333333333333
+"Carabidae","Alpes","Not documented","GBIF documented pool","Humidity_preference","Very_wet",1,3,191,1.57068062827225,0.333333333333333
+"Carabidae","Alpes","Not documented","GBIF documented pool","Humidity_preference","Wet",1,3,191,1.57068062827225,0.333333333333333
+"Carabidae","Alpes","Not documented","GBIF documented pool","Microhabitat","Decaying_wood",1,5,191,2.61780104712042,0.2
+"Carabidae","Alpes","Not documented","GBIF documented pool","Microhabitat","Soil",2,5,191,2.61780104712042,0.4
+"Carabidae","Alpes","Not documented","GBIF documented pool","Microhabitat","Under_rock",2,5,191,2.61780104712042,0.4
+"Carabidae","Alpes","Not documented","GBIF documented pool","Motion_strategies","Active_flight_strategy",12.1571428571429,55,191,28.7958115183246,0.221038961038961
+"Carabidae","Alpes","Not documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",0.5,55,191,28.7958115183246,0.00909090909090909
+"Carabidae","Alpes","Not documented","GBIF documented pool","Motion_strategies","Walking_strategy",42.3428571428571,55,191,28.7958115183246,0.76987012987013
+"Carabidae","Alpes","Not documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_adult",0.5,1,191,0.523560209424084,0.5
+"Carabidae","Alpes","Not documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_larvae",0.5,1,191,0.523560209424084,0.5
+"Carabidae","Alpes","Not documented","GBIF documented pool","Wing_development","Apterous",0.5,20,191,10.4712041884817,0.025
+"Carabidae","Alpes","Not documented","GBIF documented pool","Wing_development","Brachypterous",2.25,20,191,10.4712041884817,0.1125
+"Carabidae","Alpes","Not documented","GBIF documented pool","Wing_development","Macropterous",17.25,20,191,10.4712041884817,0.8625
+"Carabidae","Alpes","Not documented","National pool","Diet","Fructivore_carpophagous",2.470115995116,66,478,13.8075313807531,0.0374259999259999
+"Carabidae","Alpes","Not documented","National pool","Diet","Granivorous",7.46673789173789,66,478,13.8075313807531,0.113132392299059
+"Carabidae","Alpes","Not documented","National pool","Diet","Necrophagous",0.63968253968254,66,478,13.8075313807531,0.00969215969215969
+"Carabidae","Alpes","Not documented","National pool","Diet","Phytophage",7.56277981277981,66,478,13.8075313807531,0.114587572920906
+"Carabidae","Alpes","Not documented","National pool","Diet","Pollen_feeders",2.98247354497355,66,478,13.8075313807531,0.0451889931056598
+"Carabidae","Alpes","Not documented","National pool","Diet","Rhizophagous",0.496794871794872,66,478,13.8075313807531,0.00752719502719503
+"Carabidae","Alpes","Not documented","National pool","Diet","Zoophage",44.3814153439153,66,478,13.8075313807531,0.67244568702902
+"Carabidae","Alpes","Not documented","National pool","Foraging","Hunting_strategy",1,2,478,0.418410041841004,0.5
+"Carabidae","Alpes","Not documented","National pool","Foraging","Run_and_kill",1,2,478,0.418410041841004,0.5
+"Carabidae","Alpes","Not documented","National pool","Humidity_preference","Dry",1,5,478,1.04602510460251,0.2
+"Carabidae","Alpes","Not documented","National pool","Humidity_preference","Very_wet",2,5,478,1.04602510460251,0.4
+"Carabidae","Alpes","Not documented","National pool","Humidity_preference","Wet",2,5,478,1.04602510460251,0.4
+"Carabidae","Alpes","Not documented","National pool","Microhabitat","Decaying_wood",1,10,478,2.09205020920502,0.1
+"Carabidae","Alpes","Not documented","National pool","Microhabitat","Moss",1,10,478,2.09205020920502,0.1
+"Carabidae","Alpes","Not documented","National pool","Microhabitat","Soil",3.5,10,478,2.09205020920502,0.35
+"Carabidae","Alpes","Not documented","National pool","Microhabitat","Under_rock",4.5,10,478,2.09205020920502,0.45
+"Carabidae","Alpes","Not documented","National pool","Motion_strategies","Active_flight_strategy",25.2071428571429,106,478,22.1757322175732,0.237803234501348
+"Carabidae","Alpes","Not documented","National pool","Motion_strategies","Diggingburrowing_strategies",0.5,106,478,22.1757322175732,0.00471698113207547
+"Carabidae","Alpes","Not documented","National pool","Motion_strategies","Walking_strategy",80.2928571428571,106,478,22.1757322175732,0.757479784366577
+"Carabidae","Alpes","Not documented","National pool","Overwintering_life_cycle_stadium","Overwintering_adult",2.5,3,478,0.627615062761506,0.833333333333333
+"Carabidae","Alpes","Not documented","National pool","Overwintering_life_cycle_stadium","Overwintering_larvae",0.5,3,478,0.627615062761506,0.166666666666667
+"Carabidae","Alpes","Not documented","National pool","Wing_development","Apterous",1,42,478,8.78661087866109,0.0238095238095238
+"Carabidae","Alpes","Not documented","National pool","Wing_development","Brachypterous",4.85,42,478,8.78661087866109,0.11547619047619
+"Carabidae","Alpes","Not documented","National pool","Wing_development","Macropterous",36.15,42,478,8.78661087866109,0.860714285714286
+"Carabidae","MC","Documented","GBIF documented pool","Diet","Fructivore_carpophagous",8.16598743848744,185,457,40.4814004376368,0.0441404726404726
+"Carabidae","MC","Documented","GBIF documented pool","Diet","Granivorous",24.6351828726829,185,457,40.4814004376368,0.133163150663151
+"Carabidae","MC","Documented","GBIF documented pool","Diet","Necrophagous",5.02849187849188,185,457,40.4814004376368,0.0271810371810372
+"Carabidae","MC","Documented","GBIF documented pool","Diet","Phloem_sap_feeders",0.2,185,457,40.4814004376368,0.00108108108108108
+"Carabidae","MC","Documented","GBIF documented pool","Diet","Phytophage",27.8300996225996,185,457,40.4814004376368,0.150432970932971
+"Carabidae","MC","Documented","GBIF documented pool","Diet","Pollen_feeders",3.81610902985903,185,457,40.4814004376368,0.0206276163776164
+"Carabidae","MC","Documented","GBIF documented pool","Diet","Rhizophagous",0.623867521367521,185,457,40.4814004376368,0.00337225687225687
+"Carabidae","MC","Documented","GBIF documented pool","Diet","Zoophage",114.700261636512,185,457,40.4814004376368,0.620001414251414
+"Carabidae","MC","Documented","GBIF documented pool","Foraging","Hunting_strategy",10,14,457,3.06345733041575,0.714285714285714
+"Carabidae","MC","Documented","GBIF documented pool","Foraging","Run_and_kill",4,14,457,3.06345733041575,0.285714285714286
+"Carabidae","MC","Documented","GBIF documented pool","Humidity_preference","Dry",17.7321428571429,65,457,14.2231947483589,0.272802197802198
+"Carabidae","MC","Documented","GBIF documented pool","Humidity_preference","Very_dry",0.708333333333333,65,457,14.2231947483589,0.0108974358974359
+"Carabidae","MC","Documented","GBIF documented pool","Humidity_preference","Very_wet",14.5,65,457,14.2231947483589,0.223076923076923
+"Carabidae","MC","Documented","GBIF documented pool","Humidity_preference","Wet",32.0595238095238,65,457,14.2231947483589,0.493223443223443
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Anthropic_detritus",0.333333333333333,70,457,15.3172866520788,0.00476190476190476
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Corticolous",0.85,70,457,15.3172866520788,0.0121428571428571
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Decaying_trunk",3.75,70,457,15.3172866520788,0.0535714285714286
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Decaying_wood",3.65555555555556,70,457,15.3172866520788,0.0522222222222222
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Epiphytous",1.5,70,457,15.3172866520788,0.0214285714285714
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Herb",3,70,457,15.3172866520788,0.0428571428571429
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Holes",0.25,70,457,15.3172866520788,0.00357142857142857
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Litter",17.0555555555556,70,457,15.3172866520788,0.243650793650794
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Living_tree",3,70,457,15.3172866520788,0.0428571428571429
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Moss",8.32222222222222,70,457,15.3172866520788,0.118888888888889
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Phloeophilous",0.5,70,457,15.3172866520788,0.00714285714285714
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Root",0.333333333333333,70,457,15.3172866520788,0.00476190476190476
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Sediment",0.5,70,457,15.3172866520788,0.00714285714285714
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Soil",8.66666666666667,70,457,15.3172866520788,0.123809523809524
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Under_rock",17.95,70,457,15.3172866520788,0.256428571428571
+"Carabidae","MC","Documented","GBIF documented pool","Microhabitat","Wood",0.333333333333333,70,457,15.3172866520788,0.00476190476190476
+"Carabidae","MC","Documented","GBIF documented pool","Motion_strategies","Active_flight_strategy",112.956313131313,280,457,61.2691466083151,0.403415404040404
+"Carabidae","MC","Documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",0.666666666666667,280,457,61.2691466083151,0.00238095238095238
+"Carabidae","MC","Documented","GBIF documented pool","Motion_strategies","Walking_strategy",166.37702020202,280,457,61.2691466083151,0.594203643578644
+"Carabidae","MC","Documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_adult",40.4166666666667,60,457,13.129102844639,0.673611111111111
+"Carabidae","MC","Documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_larvae",19.5833333333333,60,457,13.129102844639,0.326388888888889
+"Carabidae","MC","Documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",16,16,457,3.50109409190372,1
+"Carabidae","MC","Documented","GBIF documented pool","Wing_development","Apterous",16.806746031746,206,457,45.0765864332604,0.0815861457851749
+"Carabidae","MC","Documented","GBIF documented pool","Wing_development","Brachypterous",30.2072420634921,206,457,45.0765864332604,0.146637097395593
+"Carabidae","MC","Documented","GBIF documented pool","Wing_development","Macropterous",158.986011904762,206,457,45.0765864332604,0.771776756819233
+"Carabidae","MC","Documented","National pool","Diet","Fructivore_carpophagous",8.16598743848744,185,457,40.4814004376368,0.0441404726404726
+"Carabidae","MC","Documented","National pool","Diet","Granivorous",24.6351828726829,185,457,40.4814004376368,0.133163150663151
+"Carabidae","MC","Documented","National pool","Diet","Necrophagous",5.02849187849188,185,457,40.4814004376368,0.0271810371810372
+"Carabidae","MC","Documented","National pool","Diet","Phloem_sap_feeders",0.2,185,457,40.4814004376368,0.00108108108108108
+"Carabidae","MC","Documented","National pool","Diet","Phytophage",27.8300996225996,185,457,40.4814004376368,0.150432970932971
+"Carabidae","MC","Documented","National pool","Diet","Pollen_feeders",3.81610902985903,185,457,40.4814004376368,0.0206276163776164
+"Carabidae","MC","Documented","National pool","Diet","Rhizophagous",0.623867521367521,185,457,40.4814004376368,0.00337225687225687
+"Carabidae","MC","Documented","National pool","Diet","Zoophage",114.700261636512,185,457,40.4814004376368,0.620001414251414
+"Carabidae","MC","Documented","National pool","Foraging","Hunting_strategy",10,14,457,3.06345733041575,0.714285714285714
+"Carabidae","MC","Documented","National pool","Foraging","Run_and_kill",4,14,457,3.06345733041575,0.285714285714286
+"Carabidae","MC","Documented","National pool","Humidity_preference","Dry",17.7321428571429,65,457,14.2231947483589,0.272802197802198
+"Carabidae","MC","Documented","National pool","Humidity_preference","Very_dry",0.708333333333333,65,457,14.2231947483589,0.0108974358974359
+"Carabidae","MC","Documented","National pool","Humidity_preference","Very_wet",14.5,65,457,14.2231947483589,0.223076923076923
+"Carabidae","MC","Documented","National pool","Humidity_preference","Wet",32.0595238095238,65,457,14.2231947483589,0.493223443223443
+"Carabidae","MC","Documented","National pool","Microhabitat","Anthropic_detritus",0.333333333333333,70,457,15.3172866520788,0.00476190476190476
+"Carabidae","MC","Documented","National pool","Microhabitat","Corticolous",0.85,70,457,15.3172866520788,0.0121428571428571
+"Carabidae","MC","Documented","National pool","Microhabitat","Decaying_trunk",3.75,70,457,15.3172866520788,0.0535714285714286
+"Carabidae","MC","Documented","National pool","Microhabitat","Decaying_wood",3.65555555555556,70,457,15.3172866520788,0.0522222222222222
+"Carabidae","MC","Documented","National pool","Microhabitat","Epiphytous",1.5,70,457,15.3172866520788,0.0214285714285714
+"Carabidae","MC","Documented","National pool","Microhabitat","Herb",3,70,457,15.3172866520788,0.0428571428571429
+"Carabidae","MC","Documented","National pool","Microhabitat","Holes",0.25,70,457,15.3172866520788,0.00357142857142857
+"Carabidae","MC","Documented","National pool","Microhabitat","Litter",17.0555555555556,70,457,15.3172866520788,0.243650793650794
+"Carabidae","MC","Documented","National pool","Microhabitat","Living_tree",3,70,457,15.3172866520788,0.0428571428571429
+"Carabidae","MC","Documented","National pool","Microhabitat","Moss",8.32222222222222,70,457,15.3172866520788,0.118888888888889
+"Carabidae","MC","Documented","National pool","Microhabitat","Phloeophilous",0.5,70,457,15.3172866520788,0.00714285714285714
+"Carabidae","MC","Documented","National pool","Microhabitat","Root",0.333333333333333,70,457,15.3172866520788,0.00476190476190476
+"Carabidae","MC","Documented","National pool","Microhabitat","Sediment",0.5,70,457,15.3172866520788,0.00714285714285714
+"Carabidae","MC","Documented","National pool","Microhabitat","Soil",8.66666666666667,70,457,15.3172866520788,0.123809523809524
+"Carabidae","MC","Documented","National pool","Microhabitat","Under_rock",17.95,70,457,15.3172866520788,0.256428571428571
+"Carabidae","MC","Documented","National pool","Microhabitat","Wood",0.333333333333333,70,457,15.3172866520788,0.00476190476190476
+"Carabidae","MC","Documented","National pool","Motion_strategies","Active_flight_strategy",112.956313131313,280,457,61.2691466083151,0.403415404040404
+"Carabidae","MC","Documented","National pool","Motion_strategies","Diggingburrowing_strategies",0.666666666666667,280,457,61.2691466083151,0.00238095238095238
+"Carabidae","MC","Documented","National pool","Motion_strategies","Walking_strategy",166.37702020202,280,457,61.2691466083151,0.594203643578644
+"Carabidae","MC","Documented","National pool","Overwintering_life_cycle_stadium","Overwintering_adult",40.4166666666667,60,457,13.129102844639,0.673611111111111
+"Carabidae","MC","Documented","National pool","Overwintering_life_cycle_stadium","Overwintering_larvae",19.5833333333333,60,457,13.129102844639,0.326388888888889
+"Carabidae","MC","Documented","National pool","Reproduction_type","Sexual_reproduction",16,16,457,3.50109409190372,1
+"Carabidae","MC","Documented","National pool","Wing_development","Apterous",16.806746031746,206,457,45.0765864332604,0.0815861457851749
+"Carabidae","MC","Documented","National pool","Wing_development","Brachypterous",30.2072420634921,206,457,45.0765864332604,0.146637097395593
+"Carabidae","MC","Documented","National pool","Wing_development","Macropterous",158.986011904762,206,457,45.0765864332604,0.771776756819233
+"Carabidae","MC","Not documented","GBIF documented pool","Diet","Fructivore_carpophagous",1.75099206349206,39,304,12.8289473684211,0.0448972323972324
+"Carabidae","MC","Not documented","GBIF documented pool","Diet","Granivorous",3.42222222222222,39,304,12.8289473684211,0.0877492877492877
+"Carabidae","MC","Not documented","GBIF documented pool","Diet","Necrophagous",0.558333333333333,39,304,12.8289473684211,0.0143162393162393
+"Carabidae","MC","Not documented","GBIF documented pool","Diet","Phytophage",6.36071428571429,39,304,12.8289473684211,0.163095238095238
+"Carabidae","MC","Not documented","GBIF documented pool","Diet","Pollen_feeders",0.333333333333333,39,304,12.8289473684211,0.00854700854700855
+"Carabidae","MC","Not documented","GBIF documented pool","Diet","Rhizophagous",0.166666666666667,39,304,12.8289473684211,0.00427350427350427
+"Carabidae","MC","Not documented","GBIF documented pool","Diet","Zoophage",26.4077380952381,39,304,12.8289473684211,0.67712148962149
+"Carabidae","MC","Not documented","GBIF documented pool","Foraging","Hunting_strategy",1,1,304,0.328947368421053,1
+"Carabidae","MC","Not documented","GBIF documented pool","Humidity_preference","Dry",1.83333333333333,15,304,4.93421052631579,0.122222222222222
+"Carabidae","MC","Not documented","GBIF documented pool","Humidity_preference","Very_wet",3,15,304,4.93421052631579,0.2
+"Carabidae","MC","Not documented","GBIF documented pool","Humidity_preference","Wet",10.1666666666667,15,304,4.93421052631579,0.677777777777778
+"Carabidae","MC","Not documented","GBIF documented pool","Microhabitat","Decaying_wood",1.25,12,304,3.94736842105263,0.104166666666667
+"Carabidae","MC","Not documented","GBIF documented pool","Microhabitat","Herb",1,12,304,3.94736842105263,0.0833333333333333
+"Carabidae","MC","Not documented","GBIF documented pool","Microhabitat","Litter",1.33333333333333,12,304,3.94736842105263,0.111111111111111
+"Carabidae","MC","Not documented","GBIF documented pool","Microhabitat","Moss",1.16666666666667,12,304,3.94736842105263,0.0972222222222222
+"Carabidae","MC","Not documented","GBIF documented pool","Microhabitat","Soil",3,12,304,3.94736842105263,0.25
+"Carabidae","MC","Not documented","GBIF documented pool","Microhabitat","Under_rock",4.25,12,304,3.94736842105263,0.354166666666667
+"Carabidae","MC","Not documented","GBIF documented pool","Motion_strategies","Active_flight_strategy",12.8833333333333,74,304,24.3421052631579,0.174099099099099
+"Carabidae","MC","Not documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",0.5,74,304,24.3421052631579,0.00675675675675676
+"Carabidae","MC","Not documented","GBIF documented pool","Motion_strategies","Walking_strategy",60.6166666666667,74,304,24.3421052631579,0.819144144144144
+"Carabidae","MC","Not documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_adult",6.5,9,304,2.96052631578947,0.722222222222222
+"Carabidae","MC","Not documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_larvae",2.5,9,304,2.96052631578947,0.277777777777778
+"Carabidae","MC","Not documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",1,1,304,0.328947368421053,1
+"Carabidae","MC","Not documented","GBIF documented pool","Wing_development","Apterous",7,31,304,10.1973684210526,0.225806451612903
+"Carabidae","MC","Not documented","GBIF documented pool","Wing_development","Brachypterous",5.2,31,304,10.1973684210526,0.167741935483871
+"Carabidae","MC","Not documented","GBIF documented pool","Wing_development","Macropterous",18.8,31,304,10.1973684210526,0.606451612903226
+"Carabidae","MC","Not documented","National pool","Diet","Fructivore_carpophagous",3.557615995116,71,591,12.0135363790186,0.050107267536845
+"Carabidae","MC","Not documented","National pool","Diet","Granivorous",6.827849002849,71,591,12.0135363790186,0.0961668873640705
+"Carabidae","MC","Not documented","National pool","Diet","Necrophagous",1.16944444444444,71,591,12.0135363790186,0.016471048513302
+"Carabidae","MC","Not documented","National pool","Diet","Phytophage",8.10404965404965,71,591,12.0135363790186,0.114141544423235
+"Carabidae","MC","Not documented","National pool","Diet","Pollen_feeders",2.98247354497355,71,591,12.0135363790186,0.0420066696475147
+"Carabidae","MC","Not documented","National pool","Diet","Rhizophagous",0.219017094017094,71,591,12.0135363790186,0.00308474780305766
+"Carabidae","MC","Not documented","National pool","Diet","Zoophage",48.1395502645503,71,591,12.0135363790186,0.678021834711976
+"Carabidae","MC","Not documented","National pool","Foraging","Hunting_strategy",1,1,591,0.169204737732657,1
+"Carabidae","MC","Not documented","National pool","Humidity_preference","Dry",1.83333333333333,17,591,2.87648054145516,0.107843137254902
+"Carabidae","MC","Not documented","National pool","Humidity_preference","Very_wet",4,17,591,2.87648054145516,0.235294117647059
+"Carabidae","MC","Not documented","National pool","Humidity_preference","Wet",11.1666666666667,17,591,2.87648054145516,0.656862745098039
+"Carabidae","MC","Not documented","National pool","Microhabitat","Decaying_wood",1.25,17,591,2.87648054145516,0.0735294117647059
+"Carabidae","MC","Not documented","National pool","Microhabitat","Herb",1,17,591,2.87648054145516,0.0588235294117647
+"Carabidae","MC","Not documented","National pool","Microhabitat","Litter",1.33333333333333,17,591,2.87648054145516,0.0784313725490196
+"Carabidae","MC","Not documented","National pool","Microhabitat","Moss",2.16666666666667,17,591,2.87648054145516,0.127450980392157
+"Carabidae","MC","Not documented","National pool","Microhabitat","Soil",4.5,17,591,2.87648054145516,0.264705882352941
+"Carabidae","MC","Not documented","National pool","Microhabitat","Under_rock",6.75,17,591,2.87648054145516,0.397058823529412
+"Carabidae","MC","Not documented","National pool","Motion_strategies","Active_flight_strategy",25.9333333333333,125,591,21.1505922165821,0.207466666666667
+"Carabidae","MC","Not documented","National pool","Motion_strategies","Diggingburrowing_strategies",0.5,125,591,21.1505922165821,0.004
+"Carabidae","MC","Not documented","National pool","Motion_strategies","Walking_strategy",98.5666666666667,125,591,21.1505922165821,0.788533333333333
+"Carabidae","MC","Not documented","National pool","Overwintering_life_cycle_stadium","Overwintering_adult",8.5,11,591,1.86125211505922,0.772727272727273
+"Carabidae","MC","Not documented","National pool","Overwintering_life_cycle_stadium","Overwintering_larvae",2.5,11,591,1.86125211505922,0.227272727272727
+"Carabidae","MC","Not documented","National pool","Reproduction_type","Sexual_reproduction",1,1,591,0.169204737732657,1
+"Carabidae","MC","Not documented","National pool","Wing_development","Apterous",7.5,53,591,8.9678510998308,0.141509433962264
+"Carabidae","MC","Not documented","National pool","Wing_development","Brachypterous",7.8,53,591,8.9678510998308,0.147169811320755
+"Carabidae","MC","Not documented","National pool","Wing_development","Macropterous",37.7,53,591,8.9678510998308,0.711320754716981
+"Collembola","Alpes","Documented","GBIF documented pool","Body_shape","Cylindrical-body",45.8833333333333,85,122,69.672131147541,0.539803921568627
+"Collembola","Alpes","Documented","GBIF documented pool","Body_shape","Slender_cylindrical",15.5333333333333,85,122,69.672131147541,0.182745098039216
+"Collembola","Alpes","Documented","GBIF documented pool","Body_shape","Spherical-body",16,85,122,69.672131147541,0.188235294117647
+"Collembola","Alpes","Documented","GBIF documented pool","Body_shape","Wide_cylindrical",7.58333333333333,85,122,69.672131147541,0.0892156862745098
+"Collembola","Alpes","Documented","GBIF documented pool","Ecomorphosis","Ecomorphosis_presence",8,8,122,6.55737704918033,1
+"Collembola","Alpes","Documented","GBIF documented pool","Humidity_preference","Dry",7,18,122,14.7540983606557,0.388888888888889
+"Collembola","Alpes","Documented","GBIF documented pool","Humidity_preference","Very_wet",1,18,122,14.7540983606557,0.0555555555555556
+"Collembola","Alpes","Documented","GBIF documented pool","Humidity_preference","Wet",10,18,122,14.7540983606557,0.555555555555556
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Ant_hill",0.907142857142857,46,122,37.7049180327869,0.0197204968944099
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Anthropic_detritus",4.35898078529657,46,122,37.7049180327869,0.0947604518542734
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Decaying_trunk",7.28717948717949,46,122,37.7049180327869,0.158416945373467
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Faeces",0.842314118629908,46,122,37.7049180327869,0.0183111764919545
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Herb",5.08333333333333,46,122,37.7049180327869,0.110507246376812
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Litter",8.72690058479532,46,122,37.7049180327869,0.189715230104246
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Living_tree",1.125,46,122,37.7049180327869,0.0244565217391304
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Moss",3.95064102564103,46,122,37.7049180327869,0.0858835005574136
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Mushroom",1.58333333333333,46,122,37.7049180327869,0.0344202898550725
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","On_mineral_surfaces_natural_anthropic",1.03333333333333,46,122,37.7049180327869,0.022463768115942
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Soil",8.25513784461153,46,122,37.7049180327869,0.17945951836112
+"Collembola","Alpes","Documented","GBIF documented pool","Microhabitat","Under_rock",2.8467032967033,46,122,37.7049180327869,0.0618848542761586
+"Collembola","Alpes","Documented","GBIF documented pool","Reproduction_type","Asexual_reproduction",5.95833333333333,31,122,25.4098360655738,0.192204301075269
+"Collembola","Alpes","Documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",25.0416666666667,31,122,25.4098360655738,0.807795698924731
+"Collembola","Alpes","Documented","National pool","Body_shape","Cylindrical-body",45.8833333333333,85,122,69.672131147541,0.539803921568627
+"Collembola","Alpes","Documented","National pool","Body_shape","Slender_cylindrical",15.5333333333333,85,122,69.672131147541,0.182745098039216
+"Collembola","Alpes","Documented","National pool","Body_shape","Spherical-body",16,85,122,69.672131147541,0.188235294117647
+"Collembola","Alpes","Documented","National pool","Body_shape","Wide_cylindrical",7.58333333333333,85,122,69.672131147541,0.0892156862745098
+"Collembola","Alpes","Documented","National pool","Ecomorphosis","Ecomorphosis_presence",8,8,122,6.55737704918033,1
+"Collembola","Alpes","Documented","National pool","Humidity_preference","Dry",7,18,122,14.7540983606557,0.388888888888889
+"Collembola","Alpes","Documented","National pool","Humidity_preference","Very_wet",1,18,122,14.7540983606557,0.0555555555555556
+"Collembola","Alpes","Documented","National pool","Humidity_preference","Wet",10,18,122,14.7540983606557,0.555555555555556
+"Collembola","Alpes","Documented","National pool","Microhabitat","Ant_hill",0.907142857142857,46,122,37.7049180327869,0.0197204968944099
+"Collembola","Alpes","Documented","National pool","Microhabitat","Anthropic_detritus",4.35898078529657,46,122,37.7049180327869,0.0947604518542734
+"Collembola","Alpes","Documented","National pool","Microhabitat","Decaying_trunk",7.28717948717949,46,122,37.7049180327869,0.158416945373467
+"Collembola","Alpes","Documented","National pool","Microhabitat","Faeces",0.842314118629908,46,122,37.7049180327869,0.0183111764919545
+"Collembola","Alpes","Documented","National pool","Microhabitat","Herb",5.08333333333333,46,122,37.7049180327869,0.110507246376812
+"Collembola","Alpes","Documented","National pool","Microhabitat","Litter",8.72690058479532,46,122,37.7049180327869,0.189715230104246
+"Collembola","Alpes","Documented","National pool","Microhabitat","Living_tree",1.125,46,122,37.7049180327869,0.0244565217391304
+"Collembola","Alpes","Documented","National pool","Microhabitat","Moss",3.95064102564103,46,122,37.7049180327869,0.0858835005574136
+"Collembola","Alpes","Documented","National pool","Microhabitat","Mushroom",1.58333333333333,46,122,37.7049180327869,0.0344202898550725
+"Collembola","Alpes","Documented","National pool","Microhabitat","On_mineral_surfaces_natural_anthropic",1.03333333333333,46,122,37.7049180327869,0.022463768115942
+"Collembola","Alpes","Documented","National pool","Microhabitat","Soil",8.25513784461153,46,122,37.7049180327869,0.17945951836112
+"Collembola","Alpes","Documented","National pool","Microhabitat","Under_rock",2.8467032967033,46,122,37.7049180327869,0.0618848542761586
+"Collembola","Alpes","Documented","National pool","Reproduction_type","Asexual_reproduction",5.95833333333333,31,122,25.4098360655738,0.192204301075269
+"Collembola","Alpes","Documented","National pool","Reproduction_type","Sexual_reproduction",25.0416666666667,31,122,25.4098360655738,0.807795698924731
+"Collembola","Alpes","Not documented","GBIF documented pool","Body_shape","Cylindrical-body",55.4,102,200,51,0.543137254901961
+"Collembola","Alpes","Not documented","GBIF documented pool","Body_shape","Slender_cylindrical",22.6,102,200,51,0.22156862745098
+"Collembola","Alpes","Not documented","GBIF documented pool","Body_shape","Spherical-body",19,102,200,51,0.186274509803922
+"Collembola","Alpes","Not documented","GBIF documented pool","Body_shape","Wide_cylindrical",5,102,200,51,0.0490196078431373
+"Collembola","Alpes","Not documented","GBIF documented pool","Ecomorphosis","Ecomorphosis_presence",6,6,200,3,1
+"Collembola","Alpes","Not documented","GBIF documented pool","Humidity_preference","Dry",5,8,200,4,0.625
+"Collembola","Alpes","Not documented","GBIF documented pool","Humidity_preference","Very_wet",0.5,8,200,4,0.0625
+"Collembola","Alpes","Not documented","GBIF documented pool","Humidity_preference","Wet",2.5,8,200,4,0.3125
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Anthropic_detritus",4.93333333333333,44,200,22,0.112121212121212
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Decaying_trunk",7.26190476190476,44,200,22,0.16504329004329
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Faeces",0.0833333333333333,44,200,22,0.00189393939393939
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Herb",1.47142857142857,44,200,22,0.0334415584415584
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Litter",9.75,44,200,22,0.221590909090909
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Living_tree",0.958333333333333,44,200,22,0.021780303030303
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Moss",2.625,44,200,22,0.0596590909090909
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Mushroom",1,44,200,22,0.0227272727272727
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Root",0.333333333333333,44,200,22,0.00757575757575758
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Soil",14.8333333333333,44,200,22,0.337121212121212
+"Collembola","Alpes","Not documented","GBIF documented pool","Microhabitat","Under_rock",0.75,44,200,22,0.0170454545454545
+"Collembola","Alpes","Not documented","GBIF documented pool","Reproduction_type","Asexual_reproduction",5.16666666666667,24,200,12,0.215277777777778
+"Collembola","Alpes","Not documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",18.8333333333333,24,200,12,0.784722222222222
+"Collembola","Alpes","Not documented","National pool","Body_shape","Cylindrical-body",108.9,191,517,36.9439071566731,0.570157068062827
+"Collembola","Alpes","Not documented","National pool","Body_shape","Slender_cylindrical",42.1,191,517,36.9439071566731,0.220418848167539
+"Collembola","Alpes","Not documented","National pool","Body_shape","Spherical-body",35,191,517,36.9439071566731,0.183246073298429
+"Collembola","Alpes","Not documented","National pool","Body_shape","Wide_cylindrical",5,191,517,36.9439071566731,0.0261780104712042
+"Collembola","Alpes","Not documented","National pool","Ecomorphosis","Ecomorphosis_presence",13,13,517,2.51450676982592,1
+"Collembola","Alpes","Not documented","National pool","Humidity_preference","Dry",6,11,517,2.12765957446809,0.545454545454545
+"Collembola","Alpes","Not documented","National pool","Humidity_preference","Very_wet",0.5,11,517,2.12765957446809,0.0454545454545455
+"Collembola","Alpes","Not documented","National pool","Humidity_preference","Wet",4.5,11,517,2.12765957446809,0.409090909090909
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Anthropic_detritus",7.18333333333333,56,517,10.8317214700193,0.12827380952381
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Decaying_trunk",9.42857142857143,56,517,10.8317214700193,0.168367346938776
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Faeces",0.0833333333333333,56,517,10.8317214700193,0.00148809523809524
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Herb",1.47142857142857,56,517,10.8317214700193,0.0262755102040816
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Litter",12.0119047619048,56,517,10.8317214700193,0.214498299319728
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Living_tree",0.958333333333333,56,517,10.8317214700193,0.0171130952380952
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Moss",4.22023809523809,56,517,10.8317214700193,0.0753613945578231
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Mushroom",1,56,517,10.8317214700193,0.0178571428571429
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Root",0.333333333333333,56,517,10.8317214700193,0.00595238095238095
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Soil",17.0595238095238,56,517,10.8317214700193,0.304634353741497
+"Collembola","Alpes","Not documented","National pool","Microhabitat","Under_rock",2.25,56,517,10.8317214700193,0.0401785714285714
+"Collembola","Alpes","Not documented","National pool","Reproduction_type","Asexual_reproduction",9.04166666666667,34,517,6.57640232108317,0.26593137254902
+"Collembola","Alpes","Not documented","National pool","Reproduction_type","Sexual_reproduction",24.9583333333333,34,517,6.57640232108317,0.73406862745098
+"Collembola","MC","Documented","GBIF documented pool","Body_shape","Cylindrical-body",46.1166666666667,86,111,77.4774774774775,0.536240310077519
+"Collembola","MC","Documented","GBIF documented pool","Body_shape","Slender_cylindrical",16.3,86,111,77.4774774774775,0.18953488372093
+"Collembola","MC","Documented","GBIF documented pool","Body_shape","Spherical-body",19,86,111,77.4774774774775,0.22093023255814
+"Collembola","MC","Documented","GBIF documented pool","Body_shape","Wide_cylindrical",4.58333333333333,86,111,77.4774774774775,0.0532945736434109
+"Collembola","MC","Documented","GBIF documented pool","Ecomorphosis","Ecomorphosis_presence",6,6,111,5.40540540540541,1
+"Collembola","MC","Documented","GBIF documented pool","Humidity_preference","Dry",6,19,111,17.1171171171171,0.315789473684211
+"Collembola","MC","Documented","GBIF documented pool","Humidity_preference","Very_wet",1.5,19,111,17.1171171171171,0.0789473684210526
+"Collembola","MC","Documented","GBIF documented pool","Humidity_preference","Wet",11.5,19,111,17.1171171171171,0.605263157894737
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Ant_hill",0.05,54,111,48.6486486486486,0.000925925925925926
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Anthropic_detritus",5.04707602339181,54,111,48.6486486486486,0.0934643708035521
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Decaying_trunk",9.46666666666667,54,111,48.6486486486486,0.175308641975309
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Faeces",0.497076023391813,54,111,48.6486486486486,0.00920511154429283
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Herb",5.08333333333333,54,111,48.6486486486486,0.0941358024691358
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Litter",12.2269005847953,54,111,48.6486486486486,0.226424084903617
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Living_tree",1.41666666666667,54,111,48.6486486486486,0.0262345679012346
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Moss",4.38333333333333,54,111,48.6486486486486,0.0811728395061728
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Mushroom",0.25,54,111,48.6486486486486,0.00462962962962963
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","On_mineral_surfaces_natural_anthropic",0.833333333333333,54,111,48.6486486486486,0.0154320987654321
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Root",0.333333333333333,54,111,48.6486486486486,0.00617283950617284
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Soil",12.4956140350877,54,111,48.6486486486486,0.231400259909032
+"Collembola","MC","Documented","GBIF documented pool","Microhabitat","Under_rock",1.91666666666667,54,111,48.6486486486486,0.0354938271604938
+"Collembola","MC","Documented","GBIF documented pool","Reproduction_type","Asexual_reproduction",8.70833333333333,35,111,31.5315315315315,0.248809523809524
+"Collembola","MC","Documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",26.2916666666667,35,111,31.5315315315315,0.751190476190476
+"Collembola","MC","Documented","National pool","Body_shape","Cylindrical-body",46.1166666666667,86,111,77.4774774774775,0.536240310077519
+"Collembola","MC","Documented","National pool","Body_shape","Slender_cylindrical",16.3,86,111,77.4774774774775,0.18953488372093
+"Collembola","MC","Documented","National pool","Body_shape","Spherical-body",19,86,111,77.4774774774775,0.22093023255814
+"Collembola","MC","Documented","National pool","Body_shape","Wide_cylindrical",4.58333333333333,86,111,77.4774774774775,0.0532945736434109
+"Collembola","MC","Documented","National pool","Ecomorphosis","Ecomorphosis_presence",6,6,111,5.40540540540541,1
+"Collembola","MC","Documented","National pool","Humidity_preference","Dry",6,19,111,17.1171171171171,0.315789473684211
+"Collembola","MC","Documented","National pool","Humidity_preference","Very_wet",1.5,19,111,17.1171171171171,0.0789473684210526
+"Collembola","MC","Documented","National pool","Humidity_preference","Wet",11.5,19,111,17.1171171171171,0.605263157894737
+"Collembola","MC","Documented","National pool","Microhabitat","Ant_hill",0.05,54,111,48.6486486486486,0.000925925925925926
+"Collembola","MC","Documented","National pool","Microhabitat","Anthropic_detritus",5.04707602339181,54,111,48.6486486486486,0.0934643708035521
+"Collembola","MC","Documented","National pool","Microhabitat","Decaying_trunk",9.46666666666667,54,111,48.6486486486486,0.175308641975309
+"Collembola","MC","Documented","National pool","Microhabitat","Faeces",0.497076023391813,54,111,48.6486486486486,0.00920511154429283
+"Collembola","MC","Documented","National pool","Microhabitat","Herb",5.08333333333333,54,111,48.6486486486486,0.0941358024691358
+"Collembola","MC","Documented","National pool","Microhabitat","Litter",12.2269005847953,54,111,48.6486486486486,0.226424084903617
+"Collembola","MC","Documented","National pool","Microhabitat","Living_tree",1.41666666666667,54,111,48.6486486486486,0.0262345679012346
+"Collembola","MC","Documented","National pool","Microhabitat","Moss",4.38333333333333,54,111,48.6486486486486,0.0811728395061728
+"Collembola","MC","Documented","National pool","Microhabitat","Mushroom",0.25,54,111,48.6486486486486,0.00462962962962963
+"Collembola","MC","Documented","National pool","Microhabitat","On_mineral_surfaces_natural_anthropic",0.833333333333333,54,111,48.6486486486486,0.0154320987654321
+"Collembola","MC","Documented","National pool","Microhabitat","Root",0.333333333333333,54,111,48.6486486486486,0.00617283950617284
+"Collembola","MC","Documented","National pool","Microhabitat","Soil",12.4956140350877,54,111,48.6486486486486,0.231400259909032
+"Collembola","MC","Documented","National pool","Microhabitat","Under_rock",1.91666666666667,54,111,48.6486486486486,0.0354938271604938
+"Collembola","MC","Documented","National pool","Reproduction_type","Asexual_reproduction",8.70833333333333,35,111,31.5315315315315,0.248809523809524
+"Collembola","MC","Documented","National pool","Reproduction_type","Sexual_reproduction",26.2916666666667,35,111,31.5315315315315,0.751190476190476
+"Collembola","MC","Not documented","GBIF documented pool","Body_shape","Cylindrical-body",55.1666666666667,101,211,47.8672985781991,0.546204620462046
+"Collembola","MC","Not documented","GBIF documented pool","Body_shape","Slender_cylindrical",21.8333333333333,101,211,47.8672985781991,0.216171617161716
+"Collembola","MC","Not documented","GBIF documented pool","Body_shape","Spherical-body",16,101,211,47.8672985781991,0.158415841584158
+"Collembola","MC","Not documented","GBIF documented pool","Body_shape","Wide_cylindrical",8,101,211,47.8672985781991,0.0792079207920792
+"Collembola","MC","Not documented","GBIF documented pool","Ecomorphosis","Ecomorphosis_presence",8,8,211,3.7914691943128,1
+"Collembola","MC","Not documented","GBIF documented pool","Humidity_preference","Dry",6,7,211,3.3175355450237,0.857142857142857
+"Collembola","MC","Not documented","GBIF documented pool","Humidity_preference","Wet",1,7,211,3.3175355450237,0.142857142857143
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Ant_hill",0.857142857142857,36,211,17.0616113744076,0.0238095238095238
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Anthropic_detritus",4.2452380952381,36,211,17.0616113744076,0.11792328042328
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Decaying_trunk",5.08241758241758,36,211,17.0616113744076,0.141178266178266
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Faeces",0.428571428571429,36,211,17.0616113744076,0.0119047619047619
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Herb",1.47142857142857,36,211,17.0616113744076,0.0408730158730159
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Litter",6.25,36,211,17.0616113744076,0.173611111111111
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Living_tree",0.666666666666667,36,211,17.0616113744076,0.0185185185185185
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Moss",2.19230769230769,36,211,17.0616113744076,0.0608974358974359
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Mushroom",2.33333333333333,36,211,17.0616113744076,0.0648148148148148
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","On_mineral_surfaces_natural_anthropic",0.2,36,211,17.0616113744076,0.00555555555555556
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Soil",10.5928571428571,36,211,17.0616113744076,0.294246031746032
+"Collembola","MC","Not documented","GBIF documented pool","Microhabitat","Under_rock",1.68003663003663,36,211,17.0616113744076,0.0466676841676842
+"Collembola","MC","Not documented","GBIF documented pool","Reproduction_type","Asexual_reproduction",2.41666666666667,20,211,9.47867298578199,0.120833333333333
+"Collembola","MC","Not documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",17.5833333333333,20,211,9.47867298578199,0.879166666666667
+"Collembola","MC","Not documented","National pool","Body_shape","Cylindrical-body",108.666666666667,190,528,35.9848484848485,0.571929824561404
+"Collembola","MC","Not documented","National pool","Body_shape","Slender_cylindrical",41.3333333333333,190,528,35.9848484848485,0.217543859649123
+"Collembola","MC","Not documented","National pool","Body_shape","Spherical-body",32,190,528,35.9848484848485,0.168421052631579
+"Collembola","MC","Not documented","National pool","Body_shape","Wide_cylindrical",8,190,528,35.9848484848485,0.0421052631578947
+"Collembola","MC","Not documented","National pool","Ecomorphosis","Ecomorphosis_presence",15,15,528,2.84090909090909,1
+"Collembola","MC","Not documented","National pool","Humidity_preference","Dry",7,10,528,1.89393939393939,0.7
+"Collembola","MC","Not documented","National pool","Humidity_preference","Wet",3,10,528,1.89393939393939,0.3
+"Collembola","MC","Not documented","National pool","Microhabitat","Ant_hill",0.857142857142857,48,528,9.09090909090909,0.0178571428571429
+"Collembola","MC","Not documented","National pool","Microhabitat","Anthropic_detritus",6.4952380952381,48,528,9.09090909090909,0.13531746031746
+"Collembola","MC","Not documented","National pool","Microhabitat","Decaying_trunk",7.24908424908425,48,528,9.09090909090909,0.151022588522589
+"Collembola","MC","Not documented","National pool","Microhabitat","Faeces",0.428571428571429,48,528,9.09090909090909,0.00892857142857143
+"Collembola","MC","Not documented","National pool","Microhabitat","Herb",1.47142857142857,48,528,9.09090909090909,0.0306547619047619
+"Collembola","MC","Not documented","National pool","Microhabitat","Litter",8.51190476190476,48,528,9.09090909090909,0.177331349206349
+"Collembola","MC","Not documented","National pool","Microhabitat","Living_tree",0.666666666666667,48,528,9.09090909090909,0.0138888888888889
+"Collembola","MC","Not documented","National pool","Microhabitat","Moss",3.78754578754579,48,528,9.09090909090909,0.0789072039072039
+"Collembola","MC","Not documented","National pool","Microhabitat","Mushroom",2.33333333333333,48,528,9.09090909090909,0.0486111111111111
+"Collembola","MC","Not documented","National pool","Microhabitat","On_mineral_surfaces_natural_anthropic",0.2,48,528,9.09090909090909,0.00416666666666667
+"Collembola","MC","Not documented","National pool","Microhabitat","Soil",12.8190476190476,48,528,9.09090909090909,0.267063492063492
+"Collembola","MC","Not documented","National pool","Microhabitat","Under_rock",3.18003663003663,48,528,9.09090909090909,0.0662507631257631
+"Collembola","MC","Not documented","National pool","Reproduction_type","Asexual_reproduction",6.29166666666667,30,528,5.68181818181818,0.209722222222222
+"Collembola","MC","Not documented","National pool","Reproduction_type","Sexual_reproduction",23.7083333333333,30,528,5.68181818181818,0.790277777777778
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Diet","Detritivorous",0.625,2,34,5.88235294117647,0.3125
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Diet","Geophagous",0.125,2,34,5.88235294117647,0.0625
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Diet","Granivorous",0.125,2,34,5.88235294117647,0.0625
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Diet","Phytophage",0.125,2,34,5.88235294117647,0.0625
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Diet","Saprophagous",1,2,34,5.88235294117647,0.5
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Humidity_preference","Wet",2,2,34,5.88235294117647,1
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Microhabitat","Faeces",0.125,1,34,2.94117647058824,0.125
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Microhabitat","Litter",0.375,1,34,2.94117647058824,0.375
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Microhabitat","Soil",0.375,1,34,2.94117647058824,0.375
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Microhabitat","Under_rock",0.125,1,34,2.94117647058824,0.125
+"Crassiclitellata","Alpes","Documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",24,24,34,70.5882352941177,1
+"Crassiclitellata","Alpes","Documented","National pool","Diet","Detritivorous",0.625,2,34,5.88235294117647,0.3125
+"Crassiclitellata","Alpes","Documented","National pool","Diet","Geophagous",0.125,2,34,5.88235294117647,0.0625
+"Crassiclitellata","Alpes","Documented","National pool","Diet","Granivorous",0.125,2,34,5.88235294117647,0.0625
+"Crassiclitellata","Alpes","Documented","National pool","Diet","Phytophage",0.125,2,34,5.88235294117647,0.0625
+"Crassiclitellata","Alpes","Documented","National pool","Diet","Saprophagous",1,2,34,5.88235294117647,0.5
+"Crassiclitellata","Alpes","Documented","National pool","Humidity_preference","Wet",2,2,34,5.88235294117647,1
+"Crassiclitellata","Alpes","Documented","National pool","Microhabitat","Faeces",0.125,1,34,2.94117647058824,0.125
+"Crassiclitellata","Alpes","Documented","National pool","Microhabitat","Litter",0.375,1,34,2.94117647058824,0.375
+"Crassiclitellata","Alpes","Documented","National pool","Microhabitat","Soil",0.375,1,34,2.94117647058824,0.375
+"Crassiclitellata","Alpes","Documented","National pool","Microhabitat","Under_rock",0.125,1,34,2.94117647058824,0.125
+"Crassiclitellata","Alpes","Documented","National pool","Motion_strategies","Diggingburrowing_strategies",24,24,34,70.5882352941177,1
+"Crassiclitellata","Alpes","Not documented","GBIF documented pool","Humidity_preference","Wet",1,1,48,2.08333333333333,1
+"Crassiclitellata","Alpes","Not documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",26,26,48,54.1666666666667,1
+"Crassiclitellata","Alpes","Not documented","National pool","Humidity_preference","Wet",1,1,115,0.869565217391304,1
+"Crassiclitellata","Alpes","Not documented","National pool","Motion_strategies","Diggingburrowing_strategies",39,39,115,33.9130434782609,1
+"Crassiclitellata","MC","Documented","GBIF documented pool","Diet","Detritivorous",0.625,2,26,7.69230769230769,0.3125
+"Crassiclitellata","MC","Documented","GBIF documented pool","Diet","Geophagous",0.125,2,26,7.69230769230769,0.0625
+"Crassiclitellata","MC","Documented","GBIF documented pool","Diet","Granivorous",0.125,2,26,7.69230769230769,0.0625
+"Crassiclitellata","MC","Documented","GBIF documented pool","Diet","Phytophage",0.125,2,26,7.69230769230769,0.0625
+"Crassiclitellata","MC","Documented","GBIF documented pool","Diet","Saprophagous",1,2,26,7.69230769230769,0.5
+"Crassiclitellata","MC","Documented","GBIF documented pool","Microhabitat","Faeces",0.125,1,26,3.84615384615385,0.125
+"Crassiclitellata","MC","Documented","GBIF documented pool","Microhabitat","Litter",0.375,1,26,3.84615384615385,0.375
+"Crassiclitellata","MC","Documented","GBIF documented pool","Microhabitat","Soil",0.375,1,26,3.84615384615385,0.375
+"Crassiclitellata","MC","Documented","GBIF documented pool","Microhabitat","Under_rock",0.125,1,26,3.84615384615385,0.125
+"Crassiclitellata","MC","Documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",18,18,26,69.2307692307692,1
+"Crassiclitellata","MC","Documented","National pool","Diet","Detritivorous",0.625,2,26,7.69230769230769,0.3125
+"Crassiclitellata","MC","Documented","National pool","Diet","Geophagous",0.125,2,26,7.69230769230769,0.0625
+"Crassiclitellata","MC","Documented","National pool","Diet","Granivorous",0.125,2,26,7.69230769230769,0.0625
+"Crassiclitellata","MC","Documented","National pool","Diet","Phytophage",0.125,2,26,7.69230769230769,0.0625
+"Crassiclitellata","MC","Documented","National pool","Diet","Saprophagous",1,2,26,7.69230769230769,0.5
+"Crassiclitellata","MC","Documented","National pool","Microhabitat","Faeces",0.125,1,26,3.84615384615385,0.125
+"Crassiclitellata","MC","Documented","National pool","Microhabitat","Litter",0.375,1,26,3.84615384615385,0.375
+"Crassiclitellata","MC","Documented","National pool","Microhabitat","Soil",0.375,1,26,3.84615384615385,0.375
+"Crassiclitellata","MC","Documented","National pool","Microhabitat","Under_rock",0.125,1,26,3.84615384615385,0.125
+"Crassiclitellata","MC","Documented","National pool","Motion_strategies","Diggingburrowing_strategies",18,18,26,69.2307692307692,1
+"Crassiclitellata","MC","Not documented","GBIF documented pool","Humidity_preference","Wet",3,3,56,5.35714285714286,1
+"Crassiclitellata","MC","Not documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",32,32,56,57.1428571428571,1
+"Crassiclitellata","MC","Not documented","National pool","Humidity_preference","Wet",3,3,123,2.4390243902439,1
+"Crassiclitellata","MC","Not documented","National pool","Motion_strategies","Diggingburrowing_strategies",45,45,123,36.5853658536585,1
+"Diplopoda","Alpes","Documented","GBIF documented pool","Diet","Detritivorous",33.3392857142857,38,70,54.2857142857143,0.87734962406015
+"Diplopoda","Alpes","Documented","GBIF documented pool","Diet","Geophagous",0.0357142857142857,38,70,54.2857142857143,0.00093984962406015
+"Diplopoda","Alpes","Documented","GBIF documented pool","Diet","Microbivore-microphytophagous",1.75,38,70,54.2857142857143,0.0460526315789474
+"Diplopoda","Alpes","Documented","GBIF documented pool","Diet","Phytophage",1.875,38,70,54.2857142857143,0.0493421052631579
+"Diplopoda","Alpes","Documented","GBIF documented pool","Diet","Zoophage",1,38,70,54.2857142857143,0.0263157894736842
+"Diplopoda","Alpes","Documented","GBIF documented pool","Humidity_preference","Dry",6.60119047619048,21,70,30,0.314342403628118
+"Diplopoda","Alpes","Documented","GBIF documented pool","Humidity_preference","Very_dry",1.54166666666667,21,70,30,0.0734126984126984
+"Diplopoda","Alpes","Documented","GBIF documented pool","Humidity_preference","Very_wet",4.58333333333333,21,70,30,0.218253968253968
+"Diplopoda","Alpes","Documented","GBIF documented pool","Humidity_preference","Wet",8.27380952380952,21,70,30,0.393990929705215
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Ant_hill",0.761281179138322,37,70,52.8571428571429,0.0205751670037384
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Anthropic_detritus",0.341666666666667,37,70,52.8571428571429,0.00923423423423423
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Corticolous",0.495540438397581,37,70,52.8571428571429,0.0133929848215563
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Decaying_trunk",1.05226423902894,37,70,52.8571428571429,0.0284395740278093
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Decaying_wood",7.66686523094086,37,70,52.8571428571429,0.207212573809212
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Epiphytous",1.18022057307772,37,70,52.8571428571429,0.0318978533264248
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Holes",0.529761904761905,37,70,52.8571428571429,0.0143178893178893
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Litter",9.18349279105582,37,70,52.8571428571429,0.248202507866373
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Living_tree",0.187830687830688,37,70,52.8571428571429,0.00507650507650508
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Moss",0.964460935889507,37,70,52.8571428571429,0.0260665117807975
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Root",0.666666666666667,37,70,52.8571428571429,0.018018018018018
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Soil",4.87623604997555,37,70,52.8571428571429,0.131790163512853
+"Diplopoda","Alpes","Documented","GBIF documented pool","Microhabitat","Under_rock",9.09371263656978,37,70,52.8571428571429,0.245776017204589
+"Diplopoda","Alpes","Documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",9.84761904761905,64,70,91.4285714285714,0.153869047619048
+"Diplopoda","Alpes","Documented","GBIF documented pool","Motion_strategies","Walking_strategy",54.152380952381,64,70,91.4285714285714,0.846130952380952
+"Diplopoda","Alpes","Documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_adult",0.25,2,70,2.85714285714286,0.125
+"Diplopoda","Alpes","Documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_larvae",1.75,2,70,2.85714285714286,0.875
+"Diplopoda","Alpes","Documented","GBIF documented pool","Reproduction_type","Asexual_reproduction",3.64583333333333,7,70,10,0.520833333333333
+"Diplopoda","Alpes","Documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",3.35416666666667,7,70,10,0.479166666666667
+"Diplopoda","Alpes","Documented","National pool","Diet","Detritivorous",33.3392857142857,38,70,54.2857142857143,0.87734962406015
+"Diplopoda","Alpes","Documented","National pool","Diet","Geophagous",0.0357142857142857,38,70,54.2857142857143,0.00093984962406015
+"Diplopoda","Alpes","Documented","National pool","Diet","Microbivore-microphytophagous",1.75,38,70,54.2857142857143,0.0460526315789474
+"Diplopoda","Alpes","Documented","National pool","Diet","Phytophage",1.875,38,70,54.2857142857143,0.0493421052631579
+"Diplopoda","Alpes","Documented","National pool","Diet","Zoophage",1,38,70,54.2857142857143,0.0263157894736842
+"Diplopoda","Alpes","Documented","National pool","Humidity_preference","Dry",6.60119047619048,21,70,30,0.314342403628118
+"Diplopoda","Alpes","Documented","National pool","Humidity_preference","Very_dry",1.54166666666667,21,70,30,0.0734126984126984
+"Diplopoda","Alpes","Documented","National pool","Humidity_preference","Very_wet",4.58333333333333,21,70,30,0.218253968253968
+"Diplopoda","Alpes","Documented","National pool","Humidity_preference","Wet",8.27380952380952,21,70,30,0.393990929705215
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Ant_hill",0.761281179138322,37,70,52.8571428571429,0.0205751670037384
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Anthropic_detritus",0.341666666666667,37,70,52.8571428571429,0.00923423423423423
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Corticolous",0.495540438397581,37,70,52.8571428571429,0.0133929848215563
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Decaying_trunk",1.05226423902894,37,70,52.8571428571429,0.0284395740278093
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Decaying_wood",7.66686523094086,37,70,52.8571428571429,0.207212573809212
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Epiphytous",1.18022057307772,37,70,52.8571428571429,0.0318978533264248
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Holes",0.529761904761905,37,70,52.8571428571429,0.0143178893178893
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Litter",9.18349279105582,37,70,52.8571428571429,0.248202507866373
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Living_tree",0.187830687830688,37,70,52.8571428571429,0.00507650507650508
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Moss",0.964460935889507,37,70,52.8571428571429,0.0260665117807975
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Root",0.666666666666667,37,70,52.8571428571429,0.018018018018018
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Soil",4.87623604997555,37,70,52.8571428571429,0.131790163512853
+"Diplopoda","Alpes","Documented","National pool","Microhabitat","Under_rock",9.09371263656978,37,70,52.8571428571429,0.245776017204589
+"Diplopoda","Alpes","Documented","National pool","Motion_strategies","Diggingburrowing_strategies",9.84761904761905,64,70,91.4285714285714,0.153869047619048
+"Diplopoda","Alpes","Documented","National pool","Motion_strategies","Walking_strategy",54.152380952381,64,70,91.4285714285714,0.846130952380952
+"Diplopoda","Alpes","Documented","National pool","Overwintering_life_cycle_stadium","Overwintering_adult",0.25,2,70,2.85714285714286,0.125
+"Diplopoda","Alpes","Documented","National pool","Overwintering_life_cycle_stadium","Overwintering_larvae",1.75,2,70,2.85714285714286,0.875
+"Diplopoda","Alpes","Documented","National pool","Reproduction_type","Asexual_reproduction",3.64583333333333,7,70,10,0.520833333333333
+"Diplopoda","Alpes","Documented","National pool","Reproduction_type","Sexual_reproduction",3.35416666666667,7,70,10,0.479166666666667
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Diet","Detritivorous",58,58,110,52.7272727272727,1
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Humidity_preference","Dry",2.45833333333333,11,110,10,0.223484848484849
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Humidity_preference","Very_dry",0.625,11,110,10,0.0568181818181818
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Humidity_preference","Very_wet",2.375,11,110,10,0.215909090909091
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Humidity_preference","Wet",5.54166666666667,11,110,10,0.503787878787879
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Ant_hill",0.0714285714285714,42,110,38.1818181818182,0.00170068027210884
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Anthropic_detritus",0.0701754385964912,42,110,38.1818181818182,0.00167084377610693
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Corticolous",0.694444444444444,42,110,38.1818181818182,0.0165343915343915
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Decaying_trunk",1.41333333333333,42,110,38.1818181818182,0.0336507936507937
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Decaying_wood",7.67224310776942,42,110,38.1818181818182,0.182672454946891
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Epiphytous",0.267857142857143,42,110,38.1818181818182,0.00637755102040816
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Herb",0.0666666666666667,42,110,38.1818181818182,0.00158730158730159
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Holes",0.5,42,110,38.1818181818182,0.0119047619047619
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Litter",16.7986025962342,42,110,38.1818181818182,0.399966728481766
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Moss",2.24833333333333,42,110,38.1818181818182,0.053531746031746
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Mushroom",0.153846153846154,42,110,38.1818181818182,0.00366300366300366
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Phloeophilous",0.0701754385964912,42,110,38.1818181818182,0.00167084377610693
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Root",0.244444444444444,42,110,38.1818181818182,0.00582010582010582
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Soil",4.65106837606838,42,110,38.1818181818182,0.110739723239723
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Microhabitat","Under_rock",7.07738095238095,42,110,38.1818181818182,0.168509070294785
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",7.5,102,110,92.7272727272727,0.0735294117647059
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Motion_strategies","Walking_strategy",94.5,102,110,92.7272727272727,0.926470588235294
+"Diplopoda","Alpes","Not documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",2,2,110,1.81818181818182,1
+"Diplopoda","Alpes","Not documented","National pool","Diet","Detritivorous",87.3333333333333,88,210,41.9047619047619,0.992424242424242
+"Diplopoda","Alpes","Not documented","National pool","Diet","Phytophage",0.666666666666667,88,210,41.9047619047619,0.00757575757575758
+"Diplopoda","Alpes","Not documented","National pool","Humidity_preference","Dry",3.50833333333333,14,210,6.66666666666667,0.250595238095238
+"Diplopoda","Alpes","Not documented","National pool","Humidity_preference","Very_dry",0.625,14,210,6.66666666666667,0.0446428571428571
+"Diplopoda","Alpes","Not documented","National pool","Humidity_preference","Very_wet",3.925,14,210,6.66666666666667,0.280357142857143
+"Diplopoda","Alpes","Not documented","National pool","Humidity_preference","Wet",5.94166666666667,14,210,6.66666666666667,0.424404761904762
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Ant_hill",0.0714285714285714,60,210,28.5714285714286,0.00119047619047619
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Anthropic_detritus",0.320175438596491,60,210,28.5714285714286,0.00533625730994152
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Corticolous",1.19444444444444,60,210,28.5714285714286,0.0199074074074074
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Decaying_trunk",1.41333333333333,60,210,28.5714285714286,0.0235555555555556
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Decaying_wood",9.9500208855472,60,210,28.5714285714286,0.165833681425787
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Epiphytous",0.567857142857143,60,210,28.5714285714286,0.00946428571428571
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Herb",0.0666666666666667,60,210,28.5714285714286,0.00111111111111111
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Holes",1.5,60,210,28.5714285714286,0.025
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Litter",22.6819359295675,60,210,28.5714285714286,0.378032265492792
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Moss",3.74833333333333,60,210,28.5714285714286,0.0624722222222222
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Mushroom",0.153846153846154,60,210,28.5714285714286,0.00256410256410256
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Phloeophilous",0.0701754385964912,60,210,28.5714285714286,0.00116959064327485
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Root",0.244444444444444,60,210,28.5714285714286,0.00407407407407407
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Soil",7.73440170940171,60,210,28.5714285714286,0.128906695156695
+"Diplopoda","Alpes","Not documented","National pool","Microhabitat","Under_rock",10.2829365079365,60,210,28.5714285714286,0.171382275132275
+"Diplopoda","Alpes","Not documented","National pool","Motion_strategies","Diggingburrowing_strategies",10.5,197,210,93.8095238095238,0.0532994923857868
+"Diplopoda","Alpes","Not documented","National pool","Motion_strategies","Walking_strategy",186.5,197,210,93.8095238095238,0.946700507614213
+"Diplopoda","Alpes","Not documented","National pool","Reproduction_type","Asexual_reproduction",1.66666666666667,5,210,2.38095238095238,0.333333333333333
+"Diplopoda","Alpes","Not documented","National pool","Reproduction_type","Sexual_reproduction",3.33333333333333,5,210,2.38095238095238,0.666666666666667
+"Diplopoda","MC","Documented","GBIF documented pool","Diet","Detritivorous",33.3392857142857,37,49,75.5102040816327,0.901061776061776
+"Diplopoda","MC","Documented","GBIF documented pool","Diet","Geophagous",0.0357142857142857,37,49,75.5102040816327,0.000965250965250965
+"Diplopoda","MC","Documented","GBIF documented pool","Diet","Microbivore-microphytophagous",1.25,37,49,75.5102040816327,0.0337837837837838
+"Diplopoda","MC","Documented","GBIF documented pool","Diet","Phytophage",1.375,37,49,75.5102040816327,0.0371621621621622
+"Diplopoda","MC","Documented","GBIF documented pool","Diet","Zoophage",1,37,49,75.5102040816327,0.027027027027027
+"Diplopoda","MC","Documented","GBIF documented pool","Humidity_preference","Dry",5.35119047619048,14,49,28.5714285714286,0.382227891156463
+"Diplopoda","MC","Documented","GBIF documented pool","Humidity_preference","Very_dry",1.45833333333333,14,49,28.5714285714286,0.104166666666667
+"Diplopoda","MC","Documented","GBIF documented pool","Humidity_preference","Very_wet",3.5,14,49,28.5714285714286,0.25
+"Diplopoda","MC","Documented","GBIF documented pool","Humidity_preference","Wet",3.69047619047619,14,49,28.5714285714286,0.263605442176871
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Ant_hill",0.582709750566893,28,49,57.1428571428571,0.0208110625202462
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Anthropic_detritus",0.341666666666667,28,49,57.1428571428571,0.012202380952381
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Corticolous",0.773318216175359,28,49,57.1428571428571,0.0276185077205485
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Decaying_trunk",0.885597572362278,28,49,57.1428571428571,0.0316284847272242
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Decaying_wood",5.99435440843004,28,49,57.1428571428571,0.214084086015359
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Epiphytous",1.0124716553288,28,49,57.1428571428571,0.0361597019760285
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Holes",0.125,28,49,57.1428571428571,0.00446428571428571
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Litter",10.0372723448354,28,49,57.1428571428571,0.358474012315549
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Living_tree",0.187830687830688,28,49,57.1428571428571,0.00670823885109599
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Moss",0.542743764172336,28,49,57.1428571428571,0.0193837058632977
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Mushroom",0.153846153846154,28,49,57.1428571428571,0.00549450549450549
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Root",0.166666666666667,28,49,57.1428571428571,0.00595238095238095
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Soil",4.03643141017091,28,49,57.1428571428571,0.144158264648961
+"Diplopoda","MC","Documented","GBIF documented pool","Microhabitat","Under_rock",3.16009070294785,28,49,57.1428571428571,0.112860382248137
+"Diplopoda","MC","Documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",8.15714285714286,45,49,91.8367346938775,0.181269841269841
+"Diplopoda","MC","Documented","GBIF documented pool","Motion_strategies","Walking_strategy",36.8428571428571,45,49,91.8367346938775,0.818730158730159
+"Diplopoda","MC","Documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_larvae",1,1,49,2.04081632653061,1
+"Diplopoda","MC","Documented","GBIF documented pool","Reproduction_type","Asexual_reproduction",2.64583333333333,6,49,12.2448979591837,0.440972222222222
+"Diplopoda","MC","Documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",3.35416666666667,6,49,12.2448979591837,0.559027777777778
+"Diplopoda","MC","Documented","National pool","Diet","Detritivorous",33.3392857142857,37,49,75.5102040816327,0.901061776061776
+"Diplopoda","MC","Documented","National pool","Diet","Geophagous",0.0357142857142857,37,49,75.5102040816327,0.000965250965250965
+"Diplopoda","MC","Documented","National pool","Diet","Microbivore-microphytophagous",1.25,37,49,75.5102040816327,0.0337837837837838
+"Diplopoda","MC","Documented","National pool","Diet","Phytophage",1.375,37,49,75.5102040816327,0.0371621621621622
+"Diplopoda","MC","Documented","National pool","Diet","Zoophage",1,37,49,75.5102040816327,0.027027027027027
+"Diplopoda","MC","Documented","National pool","Humidity_preference","Dry",5.35119047619048,14,49,28.5714285714286,0.382227891156463
+"Diplopoda","MC","Documented","National pool","Humidity_preference","Very_dry",1.45833333333333,14,49,28.5714285714286,0.104166666666667
+"Diplopoda","MC","Documented","National pool","Humidity_preference","Very_wet",3.5,14,49,28.5714285714286,0.25
+"Diplopoda","MC","Documented","National pool","Humidity_preference","Wet",3.69047619047619,14,49,28.5714285714286,0.263605442176871
+"Diplopoda","MC","Documented","National pool","Microhabitat","Ant_hill",0.582709750566893,28,49,57.1428571428571,0.0208110625202462
+"Diplopoda","MC","Documented","National pool","Microhabitat","Anthropic_detritus",0.341666666666667,28,49,57.1428571428571,0.012202380952381
+"Diplopoda","MC","Documented","National pool","Microhabitat","Corticolous",0.773318216175359,28,49,57.1428571428571,0.0276185077205485
+"Diplopoda","MC","Documented","National pool","Microhabitat","Decaying_trunk",0.885597572362278,28,49,57.1428571428571,0.0316284847272242
+"Diplopoda","MC","Documented","National pool","Microhabitat","Decaying_wood",5.99435440843004,28,49,57.1428571428571,0.214084086015359
+"Diplopoda","MC","Documented","National pool","Microhabitat","Epiphytous",1.0124716553288,28,49,57.1428571428571,0.0361597019760285
+"Diplopoda","MC","Documented","National pool","Microhabitat","Holes",0.125,28,49,57.1428571428571,0.00446428571428571
+"Diplopoda","MC","Documented","National pool","Microhabitat","Litter",10.0372723448354,28,49,57.1428571428571,0.358474012315549
+"Diplopoda","MC","Documented","National pool","Microhabitat","Living_tree",0.187830687830688,28,49,57.1428571428571,0.00670823885109599
+"Diplopoda","MC","Documented","National pool","Microhabitat","Moss",0.542743764172336,28,49,57.1428571428571,0.0193837058632977
+"Diplopoda","MC","Documented","National pool","Microhabitat","Mushroom",0.153846153846154,28,49,57.1428571428571,0.00549450549450549
+"Diplopoda","MC","Documented","National pool","Microhabitat","Root",0.166666666666667,28,49,57.1428571428571,0.00595238095238095
+"Diplopoda","MC","Documented","National pool","Microhabitat","Soil",4.03643141017091,28,49,57.1428571428571,0.144158264648961
+"Diplopoda","MC","Documented","National pool","Microhabitat","Under_rock",3.16009070294785,28,49,57.1428571428571,0.112860382248137
+"Diplopoda","MC","Documented","National pool","Motion_strategies","Diggingburrowing_strategies",8.15714285714286,45,49,91.8367346938775,0.181269841269841
+"Diplopoda","MC","Documented","National pool","Motion_strategies","Walking_strategy",36.8428571428571,45,49,91.8367346938775,0.818730158730159
+"Diplopoda","MC","Documented","National pool","Overwintering_life_cycle_stadium","Overwintering_larvae",1,1,49,2.04081632653061,1
+"Diplopoda","MC","Documented","National pool","Reproduction_type","Asexual_reproduction",2.64583333333333,6,49,12.2448979591837,0.440972222222222
+"Diplopoda","MC","Documented","National pool","Reproduction_type","Sexual_reproduction",3.35416666666667,6,49,12.2448979591837,0.559027777777778
+"Diplopoda","MC","Not documented","GBIF documented pool","Diet","Detritivorous",58,59,131,45.0381679389313,0.983050847457627
+"Diplopoda","MC","Not documented","GBIF documented pool","Diet","Microbivore-microphytophagous",0.5,59,131,45.0381679389313,0.00847457627118644
+"Diplopoda","MC","Not documented","GBIF documented pool","Diet","Phytophage",0.5,59,131,45.0381679389313,0.00847457627118644
+"Diplopoda","MC","Not documented","GBIF documented pool","Humidity_preference","Dry",3.70833333333333,18,131,13.7404580152672,0.206018518518519
+"Diplopoda","MC","Not documented","GBIF documented pool","Humidity_preference","Very_dry",0.708333333333333,18,131,13.7404580152672,0.0393518518518519
+"Diplopoda","MC","Not documented","GBIF documented pool","Humidity_preference","Very_wet",3.45833333333333,18,131,13.7404580152672,0.19212962962963
+"Diplopoda","MC","Not documented","GBIF documented pool","Humidity_preference","Wet",10.125,18,131,13.7404580152672,0.5625
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Ant_hill",0.25,51,131,38.9312977099237,0.00490196078431373
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Anthropic_detritus",0.0701754385964912,51,131,38.9312977099237,0.00137598899208806
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Corticolous",0.416666666666667,51,131,38.9312977099237,0.00816993464052287
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Decaying_trunk",1.58,51,131,38.9312977099237,0.0309803921568627
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Decaying_wood",9.34475393028025,51,131,38.9312977099237,0.183230469221181
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Epiphytous",0.435606060606061,51,131,38.9312977099237,0.00854129530600119
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Herb",0.0666666666666667,51,131,38.9312977099237,0.00130718954248366
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Holes",0.904761904761905,51,131,38.9312977099237,0.0177404295051354
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Litter",15.9448230424546,51,131,38.9312977099237,0.312643589067738
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Moss",2.6700505050505,51,131,38.9312977099237,0.0523539314715785
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Phloeophilous",0.0701754385964912,51,131,38.9312977099237,0.00137598899208806
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Root",0.744444444444444,51,131,38.9312977099237,0.0145969498910675
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Soil",5.49087301587302,51,131,38.9312977099237,0.107664176781824
+"Diplopoda","MC","Not documented","GBIF documented pool","Microhabitat","Under_rock",13.0110028860029,51,131,38.9312977099237,0.255117703647115
+"Diplopoda","MC","Not documented","GBIF documented pool","Motion_strategies","Diggingburrowing_strategies",9.19047619047619,121,131,92.3664122137405,0.0759543486816214
+"Diplopoda","MC","Not documented","GBIF documented pool","Motion_strategies","Walking_strategy",111.809523809524,121,131,92.3664122137405,0.924045651318379
+"Diplopoda","MC","Not documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_adult",0.25,1,131,0.763358778625954,0.25
+"Diplopoda","MC","Not documented","GBIF documented pool","Overwintering_life_cycle_stadium","Overwintering_larvae",0.75,1,131,0.763358778625954,0.75
+"Diplopoda","MC","Not documented","GBIF documented pool","Reproduction_type","Asexual_reproduction",1,3,131,2.29007633587786,0.333333333333333
+"Diplopoda","MC","Not documented","GBIF documented pool","Reproduction_type","Sexual_reproduction",2,3,131,2.29007633587786,0.666666666666667
+"Diplopoda","MC","Not documented","National pool","Diet","Detritivorous",87.3333333333333,89,231,38.5281385281385,0.9812734082397
+"Diplopoda","MC","Not documented","National pool","Diet","Microbivore-microphytophagous",0.5,89,231,38.5281385281385,0.00561797752808989
+"Diplopoda","MC","Not documented","National pool","Diet","Phytophage",1.16666666666667,89,231,38.5281385281385,0.0131086142322097
+"Diplopoda","MC","Not documented","National pool","Humidity_preference","Dry",4.75833333333333,21,231,9.09090909090909,0.226587301587302
+"Diplopoda","MC","Not documented","National pool","Humidity_preference","Very_dry",0.708333333333333,21,231,9.09090909090909,0.0337301587301587
+"Diplopoda","MC","Not documented","National pool","Humidity_preference","Very_wet",5.00833333333333,21,231,9.09090909090909,0.238492063492064
+"Diplopoda","MC","Not documented","National pool","Humidity_preference","Wet",10.525,21,231,9.09090909090909,0.501190476190476
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Ant_hill",0.25,69,231,29.8701298701299,0.0036231884057971
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Anthropic_detritus",0.320175438596491,69,231,29.8701298701299,0.00464022374777523
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Corticolous",0.916666666666667,69,231,29.8701298701299,0.0132850241545894
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Decaying_trunk",1.58,69,231,29.8701298701299,0.0228985507246377
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Decaying_wood",11.622531708058,69,231,29.8701298701299,0.16844248852258
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Epiphytous",0.735606060606061,69,231,29.8701298701299,0.0106609574000878
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Herb",0.0666666666666667,69,231,29.8701298701299,0.000966183574879227
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Holes",1.9047619047619,69,231,29.8701298701299,0.0276052449965493
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Litter",21.828156375788,69,231,29.8701298701299,0.316350092402724
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Moss",4.17005050505051,69,231,29.8701298701299,0.0604355145659494
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Phloeophilous",0.0701754385964912,69,231,29.8701298701299,0.00101703534197813
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Root",0.744444444444444,69,231,29.8701298701299,0.0107890499194847
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Soil",8.57420634920635,69,231,29.8701298701299,0.124263860133425
+"Diplopoda","MC","Not documented","National pool","Microhabitat","Under_rock",16.2165584415584,69,231,29.8701298701299,0.235022586109543
+"Diplopoda","MC","Not documented","National pool","Motion_strategies","Diggingburrowing_strategies",12.1904761904762,216,231,93.5064935064935,0.0564373897707231
+"Diplopoda","MC","Not documented","National pool","Motion_strategies","Walking_strategy",203.809523809524,216,231,93.5064935064935,0.943562610229277
+"Diplopoda","MC","Not documented","National pool","Overwintering_life_cycle_stadium","Overwintering_adult",0.25,1,231,0.432900432900433,0.25
+"Diplopoda","MC","Not documented","National pool","Overwintering_life_cycle_stadium","Overwintering_larvae",0.75,1,231,0.432900432900433,0.75
+"Diplopoda","MC","Not documented","National pool","Reproduction_type","Asexual_reproduction",2.66666666666667,6,231,2.5974025974026,0.444444444444444
+"Diplopoda","MC","Not documented","National pool","Reproduction_type","Sexual_reproduction",3.33333333333333,6,231,2.5974025974026,0.555555555555556

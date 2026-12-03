@@ -1,0 +1,2 @@
+"dataset","website","api","extraction_date","extraction_method","betsir_version","exported_rows","exported_columns","file_size_MB","local_file","official_release_doi","sha256"
+"BETSI","https://websie.cefe.cnrs.fr/betsi/","https://websie.cefe.cnrs.fr/betsi-ws/api/","2026-12-02 13:33:10 UTC","REST API via betsir","0.1.0",414441,34,9.13,"data/raw/BETSI/BETSI_snapshot_2026-12-02.rds",NA,"d69576a514853c6eadb22e6f4d2489f4d6c7f194d598e0e430c2026ba8445c85"

@@ -1,0 +1,11 @@
+group,n_FR,matched_v3,matched_v4,gain_matched,documented_v3,documented_v4,gain_documented,other_v3,other_v4,gain_other,species_trait_pairs_v3,species_trait_pairs_v4,gain_species_trait_pairs
+Acari,455,350,435,85,0,0,0,0,0,0,0,0,0
+Araneae,1663,1463,1629,166,1430,1595,165,1430,1595,165,13312,14976,1664
+Carabidae,1048,644,980,336,639,975,336,270,487,217,2142,3736,1594
+Chilopoda,119,47,107,60,47,106,59,47,106,59,478,1150,672
+Collembola,639,464,622,158,463,621,158,463,621,158,1815,2891,1076
+Crassiclitellata,149,66,66,0,63,63,0,63,63,0,614,614,0
+Diplopoda,280,174,261,87,174,261,87,174,261,87,1326,2493,1167
+Enchytraeidae,48,44,48,4,0,0,0,0,0,0,0,0,0
+Formicidae,237,230,236,6,230,236,6,230,236,6,1044,1068,24
+Oniscidea,246,210,240,30,203,233,30,203,233,30,2024,2376,352

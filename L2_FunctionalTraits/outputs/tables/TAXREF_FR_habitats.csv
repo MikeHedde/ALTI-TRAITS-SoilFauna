@@ -1,0 +1,30 @@
+group,HABITAT,habitat_status,retained,n_species
+Acari,1,Excluded aquatic habitat,FALSE,26
+Acari,2,Excluded aquatic habitat,FALSE,2
+Acari,3,Compatible habitat,TRUE,447
+Acari,7,Compatible habitat,TRUE,8
+Araneae,3,Compatible habitat,TRUE,1654
+Araneae,7,Compatible habitat,TRUE,9
+Carabidae,1,Excluded aquatic habitat,FALSE,2
+Carabidae,3,Compatible habitat,TRUE,6
+Carabidae,7,Compatible habitat,TRUE,1042
+Chilopoda,1,Excluded aquatic habitat,FALSE,4
+Chilopoda,3,Compatible habitat,TRUE,9
+Chilopoda,5,Compatible habitat,TRUE,1
+Chilopoda,7,Compatible habitat,TRUE,109
+Collembola,1,Excluded aquatic habitat,FALSE,4
+Collembola,3,Compatible habitat,TRUE,24
+Collembola,6,Excluded aquatic habitat,FALSE,1
+Collembola,7,Compatible habitat,TRUE,615
+Crassiclitellata,1,Excluded aquatic habitat,FALSE,1
+Crassiclitellata,7,Compatible habitat,TRUE,149
+Diplopoda,1,Excluded aquatic habitat,FALSE,1
+Diplopoda,3,Compatible habitat,TRUE,4
+Diplopoda,7,Compatible habitat,TRUE,276
+Enchytraeidae,1,Excluded aquatic habitat,FALSE,20
+Enchytraeidae,6,Excluded aquatic habitat,FALSE,1
+Enchytraeidae,7,Compatible habitat,TRUE,48
+Formicidae,3,Compatible habitat,TRUE,11
+Formicidae,7,Compatible habitat,TRUE,226
+Oniscidea,3,Compatible habitat,TRUE,233
+Oniscidea,7,Compatible habitat,TRUE,13

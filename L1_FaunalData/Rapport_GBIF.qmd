@@ -1,0 +1,122 @@
+---
+title: "Données de faune du sol accessibles via le GBIF"
+subtitle: "France, Massif central et Alpes — Contribution au PEPR SolsVivants"
+author:
+  - name: "Mickaël Hedde"
+    affiliation: "INRAE – UMR Eco&Sols"
+date: today
+lang: fr
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    embed-resources: true
+  docx:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+library(dplyr); library(tidyr); library(ggplot2); library(knitr)
+a <- readRDS("outputs/tables/audit.rds")
+s <- a$syn
+j <- a$jdd
+fmt <- function(x) round(x,1)
+cols <- c('Massif central'='#367D73','Alpes'='#5279A9')
+```
+
+# Objectif et périmètre
+
+Cet audit décrit les ressources documentaires accessibles via le GBIF pour cinq groupes de faune du sol. Il compare les jeux de données (JDD), leur volumétrie et leur couverture taxonomique et temporelle. Il ne mesure ni la richesse réelle ni l'exhaustivité des connaissances nationales.
+
+L'extraction nationale correspond au code pays GBIF `FR` (sans requête spécifique sur les codes ultramarins). Les deux régions sont approchées par des départements entiers, non par les limites écologiques ou administratives exactes des massifs. Les codes retenus sont : Massif central : `r paste(a$dep_MC,collapse=', ')` ; Alpes : `r paste(a$dep_Alpes,collapse=', ')`.
+
+La référence spatiale est constituée des observations avec coordonnées valides, sans les principaux drapeaux bloquants (coordonnées nulles, invalides, hors limites ou incohérence avec le pays), et attribuables sans ambiguïté à un département métropolitain de la couche France GeoJSON. Cette sélection n'est pas strictement équivalente au filtre GBIF `hasGeospatialIssue = FALSE`. Les enregistrements situés hors des polygones ou sur une frontière ambiguë restent dans le total national uniquement. Les codes GBIF sont dédoublonnés au sein de chaque groupe. Les doublons entre producteurs ne sont pas identifiés.
+
+Les détections et non-détections sont conservées ; seules les détections contribuent au nombre d'espèces (clés d'espèces distinctes, y compris le rattachement d'infraspécifiques). Les localités représentent des paires de coordonnées distinctes attribuables à un département, pas des stations indépendantes. L'année correspond à l'année d'observation renseignée.
+
+# Synthèse comparative
+
+```{r}
+kable(s |> select(Groupe,Territoire,N_JDD,N_occ,N_especes,N_loc) |> rename(JDD=N_JDD,Occurrences=N_occ,Espèces=N_especes,Localités=N_loc), caption='Volumétrie par groupe et territoire.')
+```
+
+```{r}
+#| fig-width: 9
+#| fig-height: 5.5
+#| fig-cap: "Parts nationales des ressources documentaires, sur la référence nationale complète. Pour les localités, seules les coordonnées attribuables à un département sont comptées."
+s |> filter(Territoire %in% names(cols)) |>
+  select(Groupe,Territoire,N_JDD_pct_FR,N_occ_pct_FR,N_especes_pct_FR,N_loc_pct_FR) |>
+  pivot_longer(ends_with('pct_FR'),names_to='Indicateur',values_to='Pct') |>
+  mutate(Indicateur=recode(Indicateur,N_JDD_pct_FR='JDD',N_occ_pct_FR='Occurrences',N_especes_pct_FR='Espèces',N_loc_pct_FR='Localités')) |>
+  ggplot(aes(Pct,Groupe,fill=Territoire))+geom_col(position='dodge')+facet_wrap(~Indicateur,ncol=2)+scale_fill_manual(values=cols)+scale_x_continuous(limits=c(0,100))+labs(x='% du total national',y=NULL,fill=NULL)+theme_bw()+theme(legend.position='bottom')
+```
+
+```{r}
+kable(s |> filter(Territoire %in% names(cols)) |> select(Groupe,Territoire,N_JDD_pct_geo,N_occ_pct_geo,N_especes_pct_geo) |> mutate(across(where(is.numeric),fmt)) |> rename(`JDD (%)`=N_JDD_pct_geo,`Occurrences (%)`=N_occ_pct_geo,`Espèces (%)`=N_especes_pct_geo),caption='Parts relatives à la référence nationale géolocalisée.')
+```
+
+```{r}
+kable(a$areas |> mutate(across(where(is.numeric),fmt)),caption='Superficies indicatives des périmètres départementaux ; comparaison avec la métropole uniquement.')
+```
+
+# Concentration des données
+
+```{r}
+#| fig-width: 9
+#| fig-height: 5
+#| fig-cap: "Part des occurrences fournies par les trois JDD les plus volumineux dans chaque territoire."
+s |> filter(Territoire!='France geolocalisee') |> ggplot(aes(Part_top3,Groupe,fill=Territoire))+geom_col(position='dodge')+scale_x_continuous(limits=c(0,100))+labs(x='% des occurrences (top 3 JDD)',y=NULL,fill=NULL)+theme_bw()+theme(legend.position='bottom')
+```
+
+Une concentration élevée indique une dépendance documentaire à quelques sources, et non nécessairement un manque de diversité des protocoles.
+
+# Inventaires par groupe
+
+```{r}
+#| results: asis
+for(g in unique(s$Groupe)) {
+  cat('\n\n## ',g,'\n\n',sep='')
+  z <- filter(s,Groupe==g)
+  print(kable(z |> select(Territoire,N_det,N_non_det,N_indet,Debut,Fin,N_JDD_recents,Part_top1) |> mutate(Part_top1=fmt(Part_top1)),caption=paste('Statuts, période et concentration. JDD récents : au moins une observation depuis',a$annee_recente)))
+  for(t in c('MC','Alpes')) {
+    cat('\n\n### Principaux JDD — ',if(t=='MC') 'Massif central' else 'Alpes','\n\n',sep='')
+    nm <- paste0('N_occ_',t)
+    top <- j |> filter(Groupe==g,.data[[nm]]>0) |> arrange(desc(.data[[nm]])) |> slice_head(n=5) |>
+      select(Titre,Organisation,N_occ_FR,all_of(nm),URL)
+    if(nrow(top)) print(kable(top,caption='Cinq premiers JDD par nombre d’occurrences dans le territoire.')) else cat('Aucun JDD attribué à ce territoire.\n')
+  }
+}
+```
+
+# Couverture temporelle
+
+```{r}
+#| fig-width: 9
+#| fig-height: 7
+#| fig-cap: "Occurrences datées par décennie d'observation ; les années manquantes sont exclues."
+a$temporal |> filter(Territoire %in% names(cols)) |> ggplot(aes(Decennie,N_occ,fill=Territoire))+geom_col(position='dodge')+facet_wrap(~Groupe,scales='free_y')+scale_fill_manual(values=cols)+labs(x='Décennie',y='Occurrences',fill=NULL)+theme_bw()+theme(legend.position='bottom')
+```
+
+# Sources multigroupes
+
+```{r}
+kable(a$multi |> filter(N_groupes_MC>=2 | N_groupes_Alpes>=2) |> slice_head(n=15) |> select(Titre,Organisation,N_groupes_FR,N_groupes_MC,N_groupes_Alpes,N_occ_MC,N_occ_Alpes),caption='Principaux JDD couvrant au moins deux groupes dans un des territoires.')
+```
+
+# Traçabilité et limites
+
+```{r}
+kable(a$trace,caption='Téléchargements GBIF, DOI et bilan des filtres.')
+kable(a$tax,caption='Correspondances taxonomiques GBIF ; vérifier les statuts et rangs divergents.')
+```
+
+Les JDD publiés dans GBIF ne représentent qu'une partie des données détenues par les institutions. Le nombre de JDD ne correspond pas au nombre d'institutions ou de programmes indépendants. Les non-détections ne sont pas assimilables à des absences certaines. Les proportions d'espèces sont des proportions de richesse documentée, non des mesures de complétude. Les limites départementales incluent des secteurs hors massif. L'incertitude des coordonnées et l'hétérogénéité des protocoles ne sont pas modélisées. Les superficies sont fournies à titre indicatif, sans assimiler un ratio surfacique à un effort d'échantillonnage.
+
+Le classeur `Inventaire_JDD.xlsx` fournit les listes complètes et les métadonnées. Les titres manquants sont à vérifier ; `Meta_OK` indique si la récupération du JDD a abouti.

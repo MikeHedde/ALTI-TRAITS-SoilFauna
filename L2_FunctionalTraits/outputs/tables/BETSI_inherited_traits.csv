@@ -1,0 +1,4 @@
+trait_name,inherited,n_rows,n_taxa,n_species,n_genera,n_families,n_raw_values,n_coded_rows,pct_coded_rows,n_attributes,n_source_names
+Integument,TRUE,46582,44300,32447,3531,224,5,46582,100,2,4
+Mouthpart_type,TRUE,31306,25787,20184,2114,157,14,31306,100,4,17
+Respiratory_organ_type,TRUE,4370,4243,3361,598,96,12,4370,100,3,16

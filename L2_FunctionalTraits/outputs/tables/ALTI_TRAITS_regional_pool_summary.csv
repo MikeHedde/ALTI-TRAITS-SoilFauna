@@ -1,0 +1,31 @@
+"group","region","status","FR_GBIF","n"
+"Araneae","Alpes","Documented",TRUE,1068
+"Araneae","Alpes","Not documented",FALSE,271
+"Araneae","Alpes","Not documented",TRUE,324
+"Araneae","MC","Documented",TRUE,1012
+"Araneae","MC","Not documented",FALSE,271
+"Araneae","MC","Not documented",TRUE,380
+"Carabidae","Alpes","Documented",TRUE,570
+"Carabidae","Alpes","Not documented",FALSE,287
+"Carabidae","Alpes","Not documented",TRUE,191
+"Carabidae","MC","Documented",TRUE,457
+"Carabidae","MC","Not documented",FALSE,287
+"Carabidae","MC","Not documented",TRUE,304
+"Collembola","Alpes","Documented",TRUE,122
+"Collembola","Alpes","Not documented",FALSE,317
+"Collembola","Alpes","Not documented",TRUE,200
+"Collembola","MC","Documented",TRUE,111
+"Collembola","MC","Not documented",FALSE,317
+"Collembola","MC","Not documented",TRUE,211
+"Crassiclitellata","Alpes","Documented",TRUE,34
+"Crassiclitellata","Alpes","Not documented",FALSE,67
+"Crassiclitellata","Alpes","Not documented",TRUE,48
+"Crassiclitellata","MC","Documented",TRUE,26
+"Crassiclitellata","MC","Not documented",FALSE,67
+"Crassiclitellata","MC","Not documented",TRUE,56
+"Diplopoda","Alpes","Documented",TRUE,70
+"Diplopoda","Alpes","Not documented",FALSE,100
+"Diplopoda","Alpes","Not documented",TRUE,110
+"Diplopoda","MC","Documented",TRUE,49
+"Diplopoda","MC","Not documented",FALSE,100
+"Diplopoda","MC","Not documented",TRUE,131

@@ -1,0 +1,10 @@
+parameter,value
+matching input,data/processed/BETSI_TAXREF/BETSI_TAXREF.rds
+snapshot input,data/raw/BETSI/BETSI_snapshot_2026-12-02.rds
+review input,data/processed/BETSI_TAXREF/BETSI_TAXREF_review.csv
+matching MD5,424f0b71fe9a397d48996ab72a2c0b3c
+snapshot MD5,1752d9dfaf362a0b65ae0dc423637f1f
+review MD5,968e89a4c1e4de8523fc89d21333d46b
+run date,2026-12-02
+denominator,All selected national species; biological applicability not assessed
+joint bundles,Illustrative exact concept combinations only

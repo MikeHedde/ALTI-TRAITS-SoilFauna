@@ -1,0 +1,29 @@
+indicator,value
+Exported rows,414441
+Exported columns,34
+Rows without trait name,216544
+Rows with trait name but without value,0
+Rows with value but without trait name,0
+Rows with functional information,197897
+Rows with raw values,197897
+Rows with coded values,163222
+Rows with raw values only,34675
+Rows with raw and coded values,163222
+Rows with coded values only,0
+Taxa in exported taxonomic backbone,261358
+Species in exported taxonomic backbone,217830
+Taxa with trait information,44814
+Species with trait information,32920
+Genera with genus-level trait information,3534
+Families with family-level trait information,243
+Taxa with non-inherited trait information,29699
+Species with non-inherited trait information,23418
+Semantic entries,395
+Semantic root categories,2
+Maximum semantic hierarchy depth,8
+Documented traits,71
+Documented traits excluding inherited traits,68
+Distinct taxon-trait combinations,143622
+Distinct species-trait combinations,115734
+Distinct trait-attribute combinations,165
+Distinct source names,1847

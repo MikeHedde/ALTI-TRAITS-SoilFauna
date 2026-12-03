@@ -1,0 +1,711 @@
+group,trait_name,n_species,n_FR,n_matched,n_documented,n_documented_other,n_inherited_only,n_review,n_no_candidate,pct_among_matched,pct_among_documented,pct_documented_other,pct_documented_among_matched,inherited,path,pct_FR
+Acari,Adult_activity,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Phenology > Adult_activity,0
+Acari,Adult_activity_medium,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium,0
+Acari,Altitudinal_distribution,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution,0
+Acari,Altitudinal_zone_preference,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,0
+Acari,Antenna_categorical_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,0
+Acari,Antenna_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,0
+Acari,Body_diameter,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,0
+Acari,Body_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,0
+Acari,Body_shape,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_shape,0
+Acari,Body_width,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,0
+Acari,Breeding,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Phenology > Breeding,0
+Acari,Calcareous_preferences,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,0
+Acari,Carbon,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,0
+Acari,Carbonates,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,0
+Acari,Circadian_activity_rhythm,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Physiology > Circadian_activity_rhythm,0
+Acari,Clutch_size,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Physiology > Clutch > Clutch_size,0
+Acari,Cn_ratio,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,0
+Acari,Collembola_maxnumber_visualorgan_class,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,0
+Acari,Conglobation,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,0
+Acari,Costal_wing_nervure_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,0
+Acari,Diet,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet,0
+Acari,Dry_body_weight,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,0
+Acari,Ecomorphosis,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,0
+Acari,Elytra_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,0
+Acari,Eye_diameter,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,0
+Acari,Female_body_diameter,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,0
+Acari,Female_body_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,0
+Acari,Female_body_width,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,0
+Acari,Foraging,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging,0
+Acari,Fresh_body_weight,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,0
+Acari,Furcula_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,0
+Acari,Gizzard_extension,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,0
+Acari,Habitat,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Habitat,0
+Acari,Humidity_preference,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Humidity_preference,0
+Acari,Humus_form,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Soil_preference > Humus_form,0
+Acari,Integument,0,455,435,0,0,0,15,5,0,,0,0,TRUE,Trait > Morphology > Relation > Protection > Integument,0
+Acari,Leg_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,0
+Acari,Male_body_diameter,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,0
+Acari,Male_body_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,0
+Acari,Male_body_width,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,0
+Acari,Mandible_height,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,0
+Acari,Mandible_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,0
+Acari,Mandible_width,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,0
+Acari,Mating_strategy,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,0
+Acari,Max_number_of_visual_organs,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,0
+Acari,Maximum_depth_of_the_pronotum,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,0
+Acari,Maximum_width_of_the_elytra,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,0
+Acari,Maximum_width_of_the_head,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,0
+Acari,Maximum_width_of_the_pronotum,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,0
+Acari,Metafemora_maximum_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,0
+Acari,Metafemora_maximum_width,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,0
+Acari,Metarsi_maximum_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,0
+Acari,Metatibia_maximum_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,0
+Acari,Microhabitat,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Microhabitat,0
+Acari,Motion_strategies,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Behaviour > Motion_strategies,0
+Acari,Mouthpart_type,0,455,435,0,0,0,15,5,0,,0,0,TRUE,Trait > Morphology > Nutrition > Mouthpart_type,0
+Acari,Nitrogen,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,0
+Acari,Overwintering_life_cycle_stadium,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,0
+Acari,Parental_care,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,0
+Acari,Postantennal_organ,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,0
+Acari,Pronotum_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,0
+Acari,Radial_wing_nervure_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,0
+Acari,Reproduction_type,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Physiology > Reproduction_type,0
+Acari,Respiratory_organ_type,0,455,435,0,0,0,15,5,0,,0,0,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type,0
+Acari,Scales,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Protection > Scales,0
+Acari,Soil_ph_distribution,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,0
+Acari,Soil_pH_range,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,0
+Acari,Soil_texture,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_texture,0
+Acari,Trichobotria,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,0
+Acari,Trochanter_maximum_length,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,0
+Acari,Wing_development,0,455,435,0,0,0,15,5,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,0
+Araneae,Adult_activity,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Phenology > Adult_activity,0
+Araneae,Adult_activity_medium,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium,0
+Araneae,Altitudinal_distribution,736,1663,1629,1595,1595,0,12,22,45.1810926949049,46.1442006269593,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution,44.2573662056524
+Araneae,Altitudinal_zone_preference,31,1663,1629,1595,1595,0,12,22,1.90300798035605,1.9435736677116,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,1.86410102224895
+Araneae,Antenna_categorical_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,0
+Araneae,Antenna_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,0
+Araneae,Body_diameter,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,0
+Araneae,Body_length,1361,1663,1629,1595,1595,0,12,22,83.548189073051,85.3291536050157,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,81.8400481058328
+Araneae,Body_shape,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_shape,0
+Araneae,Body_width,91,1663,1629,1595,1595,0,12,22,5.58624923265807,5.70532915360502,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,5.47203848466627
+Araneae,Breeding,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Phenology > Breeding,0
+Araneae,Calcareous_preferences,210,1663,1629,1595,1595,0,12,22,12.8913443830571,13.166144200627,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,12.6277811184606
+Araneae,Carbon,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,0
+Araneae,Carbonates,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,0
+Araneae,Circadian_activity_rhythm,196,1663,1629,1595,1595,0,12,22,12.0319214241866,12.2884012539185,95.9110042092604,97.9128299570289,FALSE,Trait > Physiology > Circadian_activity_rhythm,11.7859290438966
+Araneae,Clutch_size,1,1663,1629,1595,1595,0,12,22,0.0613873542050338,0.0626959247648903,95.9110042092604,97.9128299570289,FALSE,Trait > Physiology > Clutch > Clutch_size,0.0601322910402886
+Araneae,Cn_ratio,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,0
+Araneae,Collembola_maxnumber_visualorgan_class,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,0
+Araneae,Conglobation,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,0
+Araneae,Costal_wing_nervure_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,0
+Araneae,Diet,1595,1663,1629,1595,1595,0,12,22,97.9128299570289,100,95.9110042092604,97.9128299570289,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet,95.9110042092604
+Araneae,Dry_body_weight,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,0
+Araneae,Ecomorphosis,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,0
+Araneae,Elytra_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,0
+Araneae,Eye_diameter,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,0
+Araneae,Female_body_diameter,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,0
+Araneae,Female_body_length,1163,1663,1629,1595,1595,0,12,22,71.3934929404543,72.9153605015674,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,69.9338544798557
+Araneae,Female_body_width,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,0
+Araneae,Foraging,639,1663,1629,1595,1595,0,12,22,39.2265193370166,40.0626959247649,95.9110042092604,97.9128299570289,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging,38.4245339747444
+Araneae,Fresh_body_weight,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,0
+Araneae,Furcula_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,0
+Araneae,Gizzard_extension,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,0
+Araneae,Habitat,921,1663,1629,1595,1595,0,12,22,56.5377532228361,57.742946708464,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Habitat,55.3818400481058
+Araneae,Humidity_preference,453,1663,1629,1595,1595,0,12,22,27.8084714548803,28.4012539184953,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Humidity_preference,27.2399278412508
+Araneae,Humus_form,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Soil_preference > Humus_form,0
+Araneae,Integument,1595,1663,1629,1595,1595,0,12,22,97.9128299570289,100,95.9110042092604,97.9128299570289,TRUE,Trait > Morphology > Relation > Protection > Integument,95.9110042092604
+Araneae,Leg_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,0
+Araneae,Male_body_diameter,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,0
+Araneae,Male_body_length,1019,1663,1629,1595,1595,0,12,22,62.5537139349294,63.8871473354232,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,61.2748045700541
+Araneae,Male_body_width,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,0
+Araneae,Mandible_height,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,0
+Araneae,Mandible_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,0
+Araneae,Mandible_width,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,0
+Araneae,Mating_strategy,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,0
+Araneae,Max_number_of_visual_organs,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,0
+Araneae,Maximum_depth_of_the_pronotum,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,0
+Araneae,Maximum_width_of_the_elytra,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,0
+Araneae,Maximum_width_of_the_head,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,0
+Araneae,Maximum_width_of_the_pronotum,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,0
+Araneae,Metafemora_maximum_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,0
+Araneae,Metafemora_maximum_width,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,0
+Araneae,Metarsi_maximum_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,0
+Araneae,Metatibia_maximum_length,97,1663,1629,1595,1595,0,12,22,5.95457335788828,6.08150470219436,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,5.832832230908
+Araneae,Microhabitat,854,1663,1629,1595,1595,0,12,22,52.4248004910988,53.5423197492163,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Microhabitat,51.3529765484065
+Araneae,Motion_strategies,434,1663,1629,1595,1595,0,12,22,26.6421117249847,27.2100313479624,95.9110042092604,97.9128299570289,FALSE,Trait > Behaviour > Motion_strategies,26.0974143114853
+Araneae,Mouthpart_type,1595,1663,1629,1595,1595,0,12,22,97.9128299570289,100,95.9110042092604,97.9128299570289,TRUE,Trait > Morphology > Nutrition > Mouthpart_type,95.9110042092604
+Araneae,Nitrogen,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,0
+Araneae,Overwintering_life_cycle_stadium,1,1663,1629,1595,1595,0,12,22,0.0613873542050338,0.0626959247648903,95.9110042092604,97.9128299570289,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,0.0601322910402886
+Araneae,Parental_care,37,1663,1629,1595,1595,0,12,22,2.27133210558625,2.31974921630094,95.9110042092604,97.9128299570289,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,2.22489476849068
+Araneae,Postantennal_organ,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,0
+Araneae,Pronotum_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,0
+Araneae,Radial_wing_nervure_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,0
+Araneae,Reproduction_type,43,1663,1629,1595,1595,0,12,22,2.63965623081645,2.69592476489028,95.9110042092604,97.9128299570289,FALSE,Trait > Physiology > Reproduction_type,2.58568851473241
+Araneae,Respiratory_organ_type,42,1663,1629,1595,1595,0,12,22,2.57826887661142,2.63322884012539,95.9110042092604,97.9128299570289,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type,2.52555622369212
+Araneae,Scales,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Protection > Scales,0
+Araneae,Soil_ph_distribution,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,0
+Araneae,Soil_pH_range,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,0
+Araneae,Soil_texture,267,1663,1629,1595,1595,0,12,22,16.390423572744,16.7398119122257,95.9110042092604,97.9128299570289,FALSE,Ecological_preference > Soil_preference > Soil_texture,16.0553217077571
+Araneae,Trichobotria,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,0
+Araneae,Trochanter_maximum_length,0,1663,1629,1595,1595,0,12,22,0,0,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,0
+Araneae,Wing_development,1595,1663,1629,1595,1595,0,12,22,97.9128299570289,100,95.9110042092604,97.9128299570289,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,95.9110042092604
+Carabidae,Adult_activity,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Phenology > Adult_activity,0
+Carabidae,Adult_activity_medium,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium,0
+Carabidae,Altitudinal_distribution,45,1048,980,975,487,488,63,5,4.59183673469388,4.61538461538462,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution,4.29389312977099
+Carabidae,Altitudinal_zone_preference,73,1048,980,975,487,488,63,5,7.44897959183674,7.48717948717949,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,6.96564885496183
+Carabidae,Antenna_categorical_length,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,0
+Carabidae,Antenna_length,1,1048,980,975,487,488,63,5,0.102040816326531,0.102564102564103,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,0.0954198473282443
+Carabidae,Body_diameter,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,0
+Carabidae,Body_length,388,1048,980,975,487,488,63,5,39.5918367346939,39.7948717948718,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,37.0229007633588
+Carabidae,Body_shape,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_shape,0
+Carabidae,Body_width,36,1048,980,975,487,488,63,5,3.6734693877551,3.69230769230769,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,3.43511450381679
+Carabidae,Breeding,29,1048,980,975,487,488,63,5,2.95918367346939,2.97435897435897,46.469465648855,99.4897959183674,FALSE,Trait > Phenology > Breeding,2.76717557251908
+Carabidae,Calcareous_preferences,9,1048,980,975,487,488,63,5,0.918367346938776,0.923076923076923,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,0.858778625954199
+Carabidae,Carbon,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,0
+Carabidae,Carbonates,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,0
+Carabidae,Circadian_activity_rhythm,82,1048,980,975,487,488,63,5,8.36734693877551,8.41025641025641,46.469465648855,99.4897959183674,FALSE,Trait > Physiology > Circadian_activity_rhythm,7.82442748091603
+Carabidae,Clutch_size,11,1048,980,975,487,488,63,5,1.12244897959184,1.12820512820513,46.469465648855,99.4897959183674,FALSE,Trait > Physiology > Clutch > Clutch_size,1.04961832061069
+Carabidae,Cn_ratio,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,0
+Carabidae,Collembola_maxnumber_visualorgan_class,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,0
+Carabidae,Conglobation,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,0
+Carabidae,Costal_wing_nervure_length,14,1048,980,975,487,488,63,5,1.42857142857143,1.43589743589744,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,1.33587786259542
+Carabidae,Diet,256,1048,980,975,487,488,63,5,26.1224489795918,26.2564102564103,46.469465648855,99.4897959183674,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet,24.4274809160305
+Carabidae,Dry_body_weight,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,0
+Carabidae,Ecomorphosis,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,0
+Carabidae,Elytra_length,14,1048,980,975,487,488,63,5,1.42857142857143,1.43589743589744,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,1.33587786259542
+Carabidae,Eye_diameter,1,1048,980,975,487,488,63,5,0.102040816326531,0.102564102564103,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,0.0954198473282443
+Carabidae,Female_body_diameter,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,0
+Carabidae,Female_body_length,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,0
+Carabidae,Female_body_width,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,0
+Carabidae,Foraging,15,1048,980,975,487,488,63,5,1.53061224489796,1.53846153846154,46.469465648855,99.4897959183674,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging,1.43129770992366
+Carabidae,Fresh_body_weight,37,1048,980,975,487,488,63,5,3.77551020408163,3.79487179487179,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,3.53053435114504
+Carabidae,Furcula_length,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,0
+Carabidae,Gizzard_extension,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,0
+Carabidae,Habitat,167,1048,980,975,487,488,63,5,17.0408163265306,17.1282051282051,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Habitat,15.9351145038168
+Carabidae,Humidity_preference,82,1048,980,975,487,488,63,5,8.36734693877551,8.41025641025641,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Humidity_preference,7.82442748091603
+Carabidae,Humus_form,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Soil_preference > Humus_form,0
+Carabidae,Integument,975,1048,980,975,487,488,63,5,99.4897959183674,100,46.469465648855,99.4897959183674,TRUE,Trait > Morphology > Relation > Protection > Integument,93.0343511450382
+Carabidae,Leg_length,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,0
+Carabidae,Male_body_diameter,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,0
+Carabidae,Male_body_length,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,0
+Carabidae,Male_body_width,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,0
+Carabidae,Mandible_height,14,1048,980,975,487,488,63,5,1.42857142857143,1.43589743589744,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,1.33587786259542
+Carabidae,Mandible_length,14,1048,980,975,487,488,63,5,1.42857142857143,1.43589743589744,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,1.33587786259542
+Carabidae,Mandible_width,14,1048,980,975,487,488,63,5,1.42857142857143,1.43589743589744,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,1.33587786259542
+Carabidae,Mating_strategy,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,0
+Carabidae,Max_number_of_visual_organs,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,0
+Carabidae,Maximum_depth_of_the_pronotum,1,1048,980,975,487,488,63,5,0.102040816326531,0.102564102564103,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,0.0954198473282443
+Carabidae,Maximum_width_of_the_elytra,1,1048,980,975,487,488,63,5,0.102040816326531,0.102564102564103,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,0.0954198473282443
+Carabidae,Maximum_width_of_the_head,1,1048,980,975,487,488,63,5,0.102040816326531,0.102564102564103,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,0.0954198473282443
+Carabidae,Maximum_width_of_the_pronotum,1,1048,980,975,487,488,63,5,0.102040816326531,0.102564102564103,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,0.0954198473282443
+Carabidae,Metafemora_maximum_length,45,1048,980,975,487,488,63,5,4.59183673469388,4.61538461538462,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,4.29389312977099
+Carabidae,Metafemora_maximum_width,14,1048,980,975,487,488,63,5,1.42857142857143,1.43589743589744,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,1.33587786259542
+Carabidae,Metarsi_maximum_length,1,1048,980,975,487,488,63,5,0.102040816326531,0.102564102564103,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,0.0954198473282443
+Carabidae,Metatibia_maximum_length,14,1048,980,975,487,488,63,5,1.42857142857143,1.43589743589744,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,1.33587786259542
+Carabidae,Microhabitat,87,1048,980,975,487,488,63,5,8.87755102040816,8.92307692307692,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Microhabitat,8.30152671755725
+Carabidae,Motion_strategies,405,1048,980,975,487,488,63,5,41.3265306122449,41.5384615384615,46.469465648855,99.4897959183674,FALSE,Trait > Behaviour > Motion_strategies,38.6450381679389
+Carabidae,Mouthpart_type,388,1048,980,975,487,488,63,5,39.5918367346939,39.7948717948718,46.469465648855,99.4897959183674,TRUE,Trait > Morphology > Nutrition > Mouthpart_type,37.0229007633588
+Carabidae,Nitrogen,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,0
+Carabidae,Overwintering_life_cycle_stadium,71,1048,980,975,487,488,63,5,7.24489795918367,7.28205128205128,46.469465648855,99.4897959183674,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,6.77480916030534
+Carabidae,Parental_care,2,1048,980,975,487,488,63,5,0.204081632653061,0.205128205128205,46.469465648855,99.4897959183674,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,0.190839694656489
+Carabidae,Postantennal_organ,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,0
+Carabidae,Pronotum_length,14,1048,980,975,487,488,63,5,1.42857142857143,1.43589743589744,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,1.33587786259542
+Carabidae,Radial_wing_nervure_length,14,1048,980,975,487,488,63,5,1.42857142857143,1.43589743589744,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,1.33587786259542
+Carabidae,Reproduction_type,17,1048,980,975,487,488,63,5,1.73469387755102,1.74358974358974,46.469465648855,99.4897959183674,FALSE,Trait > Physiology > Reproduction_type,1.62213740458015
+Carabidae,Respiratory_organ_type,64,1048,980,975,487,488,63,5,6.53061224489796,6.56410256410256,46.469465648855,99.4897959183674,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type,6.10687022900763
+Carabidae,Scales,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Protection > Scales,0
+Carabidae,Soil_ph_distribution,1,1048,980,975,487,488,63,5,0.102040816326531,0.102564102564103,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,0.0954198473282443
+Carabidae,Soil_pH_range,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,0
+Carabidae,Soil_texture,45,1048,980,975,487,488,63,5,4.59183673469388,4.61538461538462,46.469465648855,99.4897959183674,FALSE,Ecological_preference > Soil_preference > Soil_texture,4.29389312977099
+Carabidae,Trichobotria,0,1048,980,975,487,488,63,5,0,0,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,0
+Carabidae,Trochanter_maximum_length,14,1048,980,975,487,488,63,5,1.42857142857143,1.43589743589744,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,1.33587786259542
+Carabidae,Wing_development,259,1048,980,975,487,488,63,5,26.4285714285714,26.5641025641026,46.469465648855,99.4897959183674,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,24.7137404580153
+Chilopoda,Adult_activity,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Phenology > Adult_activity,0
+Chilopoda,Adult_activity_medium,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium,0
+Chilopoda,Altitudinal_distribution,74,119,107,106,106,0,9,3,69.1588785046729,69.811320754717,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution,62.1848739495798
+Chilopoda,Altitudinal_zone_preference,21,119,107,106,106,0,9,3,19.6261682242991,19.811320754717,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,17.6470588235294
+Chilopoda,Antenna_categorical_length,9,119,107,106,106,0,9,3,8.41121495327103,8.49056603773585,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,7.56302521008403
+Chilopoda,Antenna_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,0
+Chilopoda,Body_diameter,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,0
+Chilopoda,Body_length,97,119,107,106,106,0,9,3,90.6542056074766,91.5094339622642,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,81.5126050420168
+Chilopoda,Body_shape,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_shape,0
+Chilopoda,Body_width,34,119,107,106,106,0,9,3,31.7757009345794,32.0754716981132,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,28.5714285714286
+Chilopoda,Breeding,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Phenology > Breeding,0
+Chilopoda,Calcareous_preferences,8,119,107,106,106,0,9,3,7.47663551401869,7.54716981132076,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,6.72268907563025
+Chilopoda,Carbon,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,0
+Chilopoda,Carbonates,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,0
+Chilopoda,Circadian_activity_rhythm,13,119,107,106,106,0,9,3,12.1495327102804,12.2641509433962,89.0756302521008,99.0654205607477,FALSE,Trait > Physiology > Circadian_activity_rhythm,10.9243697478992
+Chilopoda,Clutch_size,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Physiology > Clutch > Clutch_size,0
+Chilopoda,Cn_ratio,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,0
+Chilopoda,Collembola_maxnumber_visualorgan_class,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,0
+Chilopoda,Conglobation,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,0
+Chilopoda,Costal_wing_nervure_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,0
+Chilopoda,Diet,106,119,107,106,106,0,9,3,99.0654205607477,100,89.0756302521008,99.0654205607477,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet,89.0756302521008
+Chilopoda,Dry_body_weight,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,0
+Chilopoda,Ecomorphosis,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,0
+Chilopoda,Elytra_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,0
+Chilopoda,Eye_diameter,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,0
+Chilopoda,Female_body_diameter,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,0
+Chilopoda,Female_body_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,0
+Chilopoda,Female_body_width,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,0
+Chilopoda,Foraging,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging,0
+Chilopoda,Fresh_body_weight,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,0
+Chilopoda,Furcula_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,0
+Chilopoda,Gizzard_extension,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,0
+Chilopoda,Habitat,95,119,107,106,106,0,9,3,88.785046728972,89.622641509434,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Habitat,79.8319327731092
+Chilopoda,Humidity_preference,22,119,107,106,106,0,9,3,20.5607476635514,20.7547169811321,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Humidity_preference,18.4873949579832
+Chilopoda,Humus_form,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Soil_preference > Humus_form,0
+Chilopoda,Integument,106,119,107,106,106,0,9,3,99.0654205607477,100,89.0756302521008,99.0654205607477,TRUE,Trait > Morphology > Relation > Protection > Integument,89.0756302521008
+Chilopoda,Leg_length,21,119,107,106,106,0,9,3,19.6261682242991,19.811320754717,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,17.6470588235294
+Chilopoda,Male_body_diameter,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,0
+Chilopoda,Male_body_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,0
+Chilopoda,Male_body_width,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,0
+Chilopoda,Mandible_height,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,0
+Chilopoda,Mandible_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,0
+Chilopoda,Mandible_width,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,0
+Chilopoda,Mating_strategy,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,0
+Chilopoda,Max_number_of_visual_organs,44,119,107,106,106,0,9,3,41.1214953271028,41.5094339622642,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,36.9747899159664
+Chilopoda,Maximum_depth_of_the_pronotum,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,0
+Chilopoda,Maximum_width_of_the_elytra,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,0
+Chilopoda,Maximum_width_of_the_head,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,0
+Chilopoda,Maximum_width_of_the_pronotum,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,0
+Chilopoda,Metafemora_maximum_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,0
+Chilopoda,Metafemora_maximum_width,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,0
+Chilopoda,Metarsi_maximum_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,0
+Chilopoda,Metatibia_maximum_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,0
+Chilopoda,Microhabitat,53,119,107,106,106,0,9,3,49.5327102803738,50,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Microhabitat,44.5378151260504
+Chilopoda,Motion_strategies,106,119,107,106,106,0,9,3,99.0654205607477,100,89.0756302521008,99.0654205607477,FALSE,Trait > Behaviour > Motion_strategies,89.0756302521008
+Chilopoda,Mouthpart_type,106,119,107,106,106,0,9,3,99.0654205607477,100,89.0756302521008,99.0654205607477,TRUE,Trait > Morphology > Nutrition > Mouthpart_type,89.0756302521008
+Chilopoda,Nitrogen,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,0
+Chilopoda,Overwintering_life_cycle_stadium,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,0
+Chilopoda,Parental_care,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,0
+Chilopoda,Postantennal_organ,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,0
+Chilopoda,Pronotum_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,0
+Chilopoda,Radial_wing_nervure_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,0
+Chilopoda,Reproduction_type,14,119,107,106,106,0,9,3,13.0841121495327,13.2075471698113,89.0756302521008,99.0654205607477,FALSE,Trait > Physiology > Reproduction_type,11.7647058823529
+Chilopoda,Respiratory_organ_type,106,119,107,106,106,0,9,3,99.0654205607477,100,89.0756302521008,99.0654205607477,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type,89.0756302521008
+Chilopoda,Scales,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Protection > Scales,0
+Chilopoda,Soil_ph_distribution,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,0
+Chilopoda,Soil_pH_range,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,0
+Chilopoda,Soil_texture,9,119,107,106,106,0,9,3,8.41121495327103,8.49056603773585,89.0756302521008,99.0654205607477,FALSE,Ecological_preference > Soil_preference > Soil_texture,7.56302521008403
+Chilopoda,Trichobotria,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,0
+Chilopoda,Trochanter_maximum_length,0,119,107,106,106,0,9,3,0,0,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,0
+Chilopoda,Wing_development,106,119,107,106,106,0,9,3,99.0654205607477,100,89.0756302521008,99.0654205607477,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,89.0756302521008
+Collembola,Adult_activity,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Phenology > Adult_activity,0
+Collembola,Adult_activity_medium,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium,0
+Collembola,Altitudinal_distribution,34,639,622,621,621,0,9,8,5.46623794212219,5.47504025764895,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution,5.320813771518
+Collembola,Altitudinal_zone_preference,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,0
+Collembola,Antenna_categorical_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,0
+Collembola,Antenna_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,0
+Collembola,Body_diameter,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,0
+Collembola,Body_length,470,639,622,621,621,0,9,8,75.5627009646302,75.6843800322061,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,73.5524256651017
+Collembola,Body_shape,276,639,622,621,621,0,9,8,44.3729903536978,44.4444444444444,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_shape,43.1924882629108
+Collembola,Body_width,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,0
+Collembola,Breeding,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Phenology > Breeding,0
+Collembola,Calcareous_preferences,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,0
+Collembola,Carbon,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,0
+Collembola,Carbonates,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,0
+Collembola,Circadian_activity_rhythm,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Physiology > Circadian_activity_rhythm,0
+Collembola,Clutch_size,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Physiology > Clutch > Clutch_size,0
+Collembola,Cn_ratio,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,0
+Collembola,Collembola_maxnumber_visualorgan_class,239,639,622,621,621,0,9,8,38.4244372990354,38.4863123993559,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,37.4021909233177
+Collembola,Conglobation,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,0
+Collembola,Costal_wing_nervure_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,0
+Collembola,Diet,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet,0
+Collembola,Dry_body_weight,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,0
+Collembola,Ecomorphosis,21,639,622,621,621,0,9,8,3.37620578778135,3.38164251207729,97.1830985915493,99.8392282958199,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,3.28638497652582
+Collembola,Elytra_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,0
+Collembola,Eye_diameter,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,0
+Collembola,Female_body_diameter,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,0
+Collembola,Female_body_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,0
+Collembola,Female_body_width,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,0
+Collembola,Foraging,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging,0
+Collembola,Fresh_body_weight,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,0
+Collembola,Furcula_length,137,639,622,621,621,0,9,8,22.0257234726688,22.061191626409,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,21.4397496087637
+Collembola,Gizzard_extension,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,0
+Collembola,Habitat,112,639,622,621,621,0,9,8,18.0064308681672,18.0354267310789,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Habitat,17.5273865414711
+Collembola,Humidity_preference,29,639,622,621,621,0,9,8,4.66237942122187,4.66988727858293,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Humidity_preference,4.53834115805947
+Collembola,Humus_form,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Soil_preference > Humus_form,0
+Collembola,Integument,621,639,622,621,621,0,9,8,99.8392282958199,100,97.1830985915493,99.8392282958199,TRUE,Trait > Morphology > Relation > Protection > Integument,97.1830985915493
+Collembola,Leg_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,0
+Collembola,Male_body_diameter,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,0
+Collembola,Male_body_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,0
+Collembola,Male_body_width,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,0
+Collembola,Mandible_height,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,0
+Collembola,Mandible_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,0
+Collembola,Mandible_width,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,0
+Collembola,Mating_strategy,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,0
+Collembola,Max_number_of_visual_organs,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,0
+Collembola,Maximum_depth_of_the_pronotum,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,0
+Collembola,Maximum_width_of_the_elytra,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,0
+Collembola,Maximum_width_of_the_head,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,0
+Collembola,Maximum_width_of_the_pronotum,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,0
+Collembola,Metafemora_maximum_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,0
+Collembola,Metafemora_maximum_width,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,0
+Collembola,Metarsi_maximum_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,0
+Collembola,Metatibia_maximum_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,0
+Collembola,Microhabitat,102,639,622,621,621,0,9,8,16.3987138263666,16.4251207729469,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Microhabitat,15.962441314554
+Collembola,Motion_strategies,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Behaviour > Motion_strategies,0
+Collembola,Mouthpart_type,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,TRUE,Trait > Morphology > Nutrition > Mouthpart_type,0
+Collembola,Nitrogen,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,0
+Collembola,Overwintering_life_cycle_stadium,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,0
+Collembola,Parental_care,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,0
+Collembola,Postantennal_organ,40,639,622,621,621,0,9,8,6.43086816720257,6.44122383252818,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,6.25978090766823
+Collembola,Pronotum_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,0
+Collembola,Radial_wing_nervure_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,0
+Collembola,Reproduction_type,65,639,622,621,621,0,9,8,10.4501607717042,10.4669887278583,97.1830985915493,99.8392282958199,FALSE,Trait > Physiology > Reproduction_type,10.1721439749609
+Collembola,Respiratory_organ_type,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type,0
+Collembola,Scales,123,639,622,621,621,0,9,8,19.7749196141479,19.8067632850242,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Protection > Scales,19.2488262910798
+Collembola,Soil_ph_distribution,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,0
+Collembola,Soil_pH_range,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,0
+Collembola,Soil_texture,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Ecological_preference > Soil_preference > Soil_texture,0
+Collembola,Trichobotria,1,639,622,621,621,0,9,8,0.160771704180064,0.161030595813205,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,0.156494522691706
+Collembola,Trochanter_maximum_length,0,639,622,621,621,0,9,8,0,0,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,0
+Collembola,Wing_development,621,639,622,621,621,0,9,8,99.8392282958199,100,97.1830985915493,99.8392282958199,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,97.1830985915493
+Crassiclitellata,Adult_activity,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Phenology > Adult_activity,0
+Crassiclitellata,Adult_activity_medium,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium,0
+Crassiclitellata,Altitudinal_distribution,27,149,66,63,63,0,2,81,40.9090909090909,42.8571428571429,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution,18.1208053691275
+Crassiclitellata,Altitudinal_zone_preference,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,0
+Crassiclitellata,Antenna_categorical_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,0
+Crassiclitellata,Antenna_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,0
+Crassiclitellata,Body_diameter,4,149,66,63,63,0,2,81,6.06060606060606,6.34920634920635,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,2.68456375838926
+Crassiclitellata,Body_length,42,149,66,63,63,0,2,81,63.6363636363636,66.6666666666667,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,28.1879194630873
+Crassiclitellata,Body_shape,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_shape,0
+Crassiclitellata,Body_width,42,149,66,63,63,0,2,81,63.6363636363636,66.6666666666667,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,28.1879194630873
+Crassiclitellata,Breeding,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Phenology > Breeding,0
+Crassiclitellata,Calcareous_preferences,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,0
+Crassiclitellata,Carbon,27,149,66,63,63,0,2,81,40.9090909090909,42.8571428571429,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,18.1208053691275
+Crassiclitellata,Carbonates,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,0
+Crassiclitellata,Circadian_activity_rhythm,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Physiology > Circadian_activity_rhythm,0
+Crassiclitellata,Clutch_size,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Physiology > Clutch > Clutch_size,0
+Crassiclitellata,Cn_ratio,36,149,66,63,63,0,2,81,54.5454545454546,57.1428571428572,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,24.1610738255034
+Crassiclitellata,Collembola_maxnumber_visualorgan_class,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,0
+Crassiclitellata,Conglobation,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,0
+Crassiclitellata,Costal_wing_nervure_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,0
+Crassiclitellata,Diet,2,149,66,63,63,0,2,81,3.03030303030303,3.17460317460317,42.2818791946309,95.4545454545454,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet,1.34228187919463
+Crassiclitellata,Dry_body_weight,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,0
+Crassiclitellata,Ecomorphosis,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,0
+Crassiclitellata,Elytra_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,0
+Crassiclitellata,Eye_diameter,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,0
+Crassiclitellata,Female_body_diameter,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,0
+Crassiclitellata,Female_body_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,0
+Crassiclitellata,Female_body_width,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,0
+Crassiclitellata,Foraging,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging,0
+Crassiclitellata,Fresh_body_weight,34,149,66,63,63,0,2,81,51.5151515151515,53.968253968254,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,22.8187919463087
+Crassiclitellata,Furcula_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,0
+Crassiclitellata,Gizzard_extension,36,149,66,63,63,0,2,81,54.5454545454546,57.1428571428572,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,24.1610738255034
+Crassiclitellata,Habitat,36,149,66,63,63,0,2,81,54.5454545454546,57.1428571428572,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Habitat,24.1610738255034
+Crassiclitellata,Humidity_preference,3,149,66,63,63,0,2,81,4.54545454545455,4.76190476190476,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Humidity_preference,2.01342281879195
+Crassiclitellata,Humus_form,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Soil_preference > Humus_form,0
+Crassiclitellata,Integument,63,149,66,63,63,0,2,81,95.4545454545454,100,42.2818791946309,95.4545454545454,TRUE,Trait > Morphology > Relation > Protection > Integument,42.2818791946309
+Crassiclitellata,Leg_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,0
+Crassiclitellata,Male_body_diameter,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,0
+Crassiclitellata,Male_body_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,0
+Crassiclitellata,Male_body_width,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,0
+Crassiclitellata,Mandible_height,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,0
+Crassiclitellata,Mandible_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,0
+Crassiclitellata,Mandible_width,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,0
+Crassiclitellata,Mating_strategy,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,0
+Crassiclitellata,Max_number_of_visual_organs,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,0
+Crassiclitellata,Maximum_depth_of_the_pronotum,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,0
+Crassiclitellata,Maximum_width_of_the_elytra,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,0
+Crassiclitellata,Maximum_width_of_the_head,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,0
+Crassiclitellata,Maximum_width_of_the_pronotum,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,0
+Crassiclitellata,Metafemora_maximum_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,0
+Crassiclitellata,Metafemora_maximum_width,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,0
+Crassiclitellata,Metarsi_maximum_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,0
+Crassiclitellata,Metatibia_maximum_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,0
+Crassiclitellata,Microhabitat,1,149,66,63,63,0,2,81,1.51515151515152,1.58730158730159,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Microhabitat,0.671140939597315
+Crassiclitellata,Motion_strategies,63,149,66,63,63,0,2,81,95.4545454545454,100,42.2818791946309,95.4545454545454,FALSE,Trait > Behaviour > Motion_strategies,42.2818791946309
+Crassiclitellata,Mouthpart_type,63,149,66,63,63,0,2,81,95.4545454545454,100,42.2818791946309,95.4545454545454,TRUE,Trait > Morphology > Nutrition > Mouthpart_type,42.2818791946309
+Crassiclitellata,Nitrogen,27,149,66,63,63,0,2,81,40.9090909090909,42.8571428571429,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,18.1208053691275
+Crassiclitellata,Overwintering_life_cycle_stadium,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,0
+Crassiclitellata,Parental_care,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,0
+Crassiclitellata,Postantennal_organ,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,0
+Crassiclitellata,Pronotum_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,0
+Crassiclitellata,Radial_wing_nervure_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,0
+Crassiclitellata,Reproduction_type,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Physiology > Reproduction_type,0
+Crassiclitellata,Respiratory_organ_type,1,149,66,63,63,0,2,81,1.51515151515152,1.58730158730159,42.2818791946309,95.4545454545454,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type,0.671140939597315
+Crassiclitellata,Scales,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Protection > Scales,0
+Crassiclitellata,Soil_ph_distribution,42,149,66,63,63,0,2,81,63.6363636363636,66.6666666666667,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,28.1879194630873
+Crassiclitellata,Soil_pH_range,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,0
+Crassiclitellata,Soil_texture,2,149,66,63,63,0,2,81,3.03030303030303,3.17460317460317,42.2818791946309,95.4545454545454,FALSE,Ecological_preference > Soil_preference > Soil_texture,1.34228187919463
+Crassiclitellata,Trichobotria,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,0
+Crassiclitellata,Trochanter_maximum_length,0,149,66,63,63,0,2,81,0,0,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,0
+Crassiclitellata,Wing_development,63,149,66,63,63,0,2,81,95.4545454545454,100,42.2818791946309,95.4545454545454,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,42.2818791946309
+Diplopoda,Adult_activity,1,280,261,261,261,0,13,6,0.383141762452107,0.383141762452107,93.2142857142857,100,FALSE,Trait > Phenology > Adult_activity,0.357142857142857
+Diplopoda,Adult_activity_medium,1,280,261,261,261,0,13,6,0.383141762452107,0.383141762452107,93.2142857142857,100,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium,0.357142857142857
+Diplopoda,Altitudinal_distribution,68,280,261,261,261,0,13,6,26.0536398467433,26.0536398467433,93.2142857142857,100,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution,24.2857142857143
+Diplopoda,Altitudinal_zone_preference,65,280,261,261,261,0,13,6,24.904214559387,24.904214559387,93.2142857142857,100,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,23.2142857142857
+Diplopoda,Antenna_categorical_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,0
+Diplopoda,Antenna_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,0
+Diplopoda,Body_diameter,46,280,261,261,261,0,13,6,17.6245210727969,17.6245210727969,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,16.4285714285714
+Diplopoda,Body_length,185,280,261,261,261,0,13,6,70.8812260536399,70.8812260536399,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,66.0714285714286
+Diplopoda,Body_shape,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_shape,0
+Diplopoda,Body_width,60,280,261,261,261,0,13,6,22.9885057471264,22.9885057471264,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,21.4285714285714
+Diplopoda,Breeding,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Phenology > Breeding,0
+Diplopoda,Calcareous_preferences,36,280,261,261,261,0,13,6,13.7931034482759,13.7931034482759,93.2142857142857,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,12.8571428571429
+Diplopoda,Carbon,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,0
+Diplopoda,Carbonates,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,0
+Diplopoda,Circadian_activity_rhythm,3,280,261,261,261,0,13,6,1.14942528735632,1.14942528735632,93.2142857142857,100,FALSE,Trait > Physiology > Circadian_activity_rhythm,1.07142857142857
+Diplopoda,Clutch_size,2,280,261,261,261,0,13,6,0.766283524904215,0.766283524904215,93.2142857142857,100,FALSE,Trait > Physiology > Clutch > Clutch_size,0.714285714285714
+Diplopoda,Cn_ratio,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,0
+Diplopoda,Collembola_maxnumber_visualorgan_class,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,0
+Diplopoda,Conglobation,20,280,261,261,261,0,13,6,7.66283524904215,7.66283524904215,93.2142857142857,100,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,7.14285714285714
+Diplopoda,Costal_wing_nervure_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,0
+Diplopoda,Diet,126,280,261,261,261,0,13,6,48.2758620689655,48.2758620689655,93.2142857142857,100,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet,45
+Diplopoda,Dry_body_weight,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,0
+Diplopoda,Ecomorphosis,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,0
+Diplopoda,Elytra_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,0
+Diplopoda,Eye_diameter,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,0
+Diplopoda,Female_body_diameter,24,280,261,261,261,0,13,6,9.19540229885057,9.19540229885057,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,8.57142857142857
+Diplopoda,Female_body_length,58,280,261,261,261,0,13,6,22.2222222222222,22.2222222222222,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,20.7142857142857
+Diplopoda,Female_body_width,35,280,261,261,261,0,13,6,13.4099616858238,13.4099616858238,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,12.5
+Diplopoda,Foraging,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging,0
+Diplopoda,Fresh_body_weight,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,0
+Diplopoda,Furcula_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,0
+Diplopoda,Gizzard_extension,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,0
+Diplopoda,Habitat,127,280,261,261,261,0,13,6,48.6590038314176,48.6590038314176,93.2142857142857,100,FALSE,Ecological_preference > Habitat,45.3571428571429
+Diplopoda,Humidity_preference,35,280,261,261,261,0,13,6,13.4099616858238,13.4099616858238,93.2142857142857,100,FALSE,Ecological_preference > Humidity_preference,12.5
+Diplopoda,Humus_form,10,280,261,261,261,0,13,6,3.83141762452107,3.83141762452107,93.2142857142857,100,FALSE,Ecological_preference > Soil_preference > Humus_form,3.57142857142857
+Diplopoda,Integument,261,280,261,261,261,0,13,6,100,100,93.2142857142857,100,TRUE,Trait > Morphology > Relation > Protection > Integument,93.2142857142857
+Diplopoda,Leg_length,5,280,261,261,261,0,13,6,1.91570881226054,1.91570881226054,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,1.78571428571429
+Diplopoda,Male_body_diameter,24,280,261,261,261,0,13,6,9.19540229885057,9.19540229885057,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,8.57142857142857
+Diplopoda,Male_body_length,56,280,261,261,261,0,13,6,21.455938697318,21.455938697318,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,20
+Diplopoda,Male_body_width,36,280,261,261,261,0,13,6,13.7931034482759,13.7931034482759,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,12.8571428571429
+Diplopoda,Mandible_height,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,0
+Diplopoda,Mandible_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,0
+Diplopoda,Mandible_width,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,0
+Diplopoda,Mating_strategy,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,0
+Diplopoda,Max_number_of_visual_organs,12,280,261,261,261,0,13,6,4.59770114942529,4.59770114942529,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,4.28571428571429
+Diplopoda,Maximum_depth_of_the_pronotum,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,0
+Diplopoda,Maximum_width_of_the_elytra,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,0
+Diplopoda,Maximum_width_of_the_head,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,0
+Diplopoda,Maximum_width_of_the_pronotum,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,0
+Diplopoda,Metafemora_maximum_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,0
+Diplopoda,Metafemora_maximum_width,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,0
+Diplopoda,Metarsi_maximum_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,0
+Diplopoda,Metatibia_maximum_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,0
+Diplopoda,Microhabitat,97,280,261,261,261,0,13,6,37.1647509578544,37.1647509578544,93.2142857142857,100,FALSE,Ecological_preference > Microhabitat,34.6428571428572
+Diplopoda,Motion_strategies,261,280,261,261,261,0,13,6,100,100,93.2142857142857,100,FALSE,Trait > Behaviour > Motion_strategies,93.2142857142857
+Diplopoda,Mouthpart_type,257,280,261,261,261,0,13,6,98.4674329501916,98.4674329501916,93.2142857142857,100,TRUE,Trait > Morphology > Nutrition > Mouthpart_type,91.7857142857143
+Diplopoda,Nitrogen,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,0
+Diplopoda,Overwintering_life_cycle_stadium,2,280,261,261,261,0,13,6,0.766283524904215,0.766283524904215,93.2142857142857,100,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,0.714285714285714
+Diplopoda,Parental_care,1,280,261,261,261,0,13,6,0.383141762452107,0.383141762452107,93.2142857142857,100,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,0.357142857142857
+Diplopoda,Postantennal_organ,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,0
+Diplopoda,Pronotum_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,0
+Diplopoda,Radial_wing_nervure_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,0
+Diplopoda,Reproduction_type,12,280,261,261,261,0,13,6,4.59770114942529,4.59770114942529,93.2142857142857,100,FALSE,Trait > Physiology > Reproduction_type,4.28571428571429
+Diplopoda,Respiratory_organ_type,261,280,261,261,261,0,13,6,100,100,93.2142857142857,100,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type,93.2142857142857
+Diplopoda,Scales,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Protection > Scales,0
+Diplopoda,Soil_ph_distribution,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,0
+Diplopoda,Soil_pH_range,13,280,261,261,261,0,13,6,4.9808429118774,4.9808429118774,93.2142857142857,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,4.64285714285714
+Diplopoda,Soil_texture,32,280,261,261,261,0,13,6,12.2605363984674,12.2605363984674,93.2142857142857,100,FALSE,Ecological_preference > Soil_preference > Soil_texture,11.4285714285714
+Diplopoda,Trichobotria,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,0
+Diplopoda,Trochanter_maximum_length,0,280,261,261,261,0,13,6,0,0,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,0
+Diplopoda,Wing_development,261,280,261,261,261,0,13,6,100,100,93.2142857142857,100,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,93.2142857142857
+Enchytraeidae,Adult_activity,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Phenology > Adult_activity,0
+Enchytraeidae,Adult_activity_medium,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium,0
+Enchytraeidae,Altitudinal_distribution,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution,0
+Enchytraeidae,Altitudinal_zone_preference,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,0
+Enchytraeidae,Antenna_categorical_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,0
+Enchytraeidae,Antenna_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,0
+Enchytraeidae,Body_diameter,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,0
+Enchytraeidae,Body_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,0
+Enchytraeidae,Body_shape,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_shape,0
+Enchytraeidae,Body_width,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,0
+Enchytraeidae,Breeding,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Phenology > Breeding,0
+Enchytraeidae,Calcareous_preferences,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,0
+Enchytraeidae,Carbon,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,0
+Enchytraeidae,Carbonates,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,0
+Enchytraeidae,Circadian_activity_rhythm,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Physiology > Circadian_activity_rhythm,0
+Enchytraeidae,Clutch_size,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Physiology > Clutch > Clutch_size,0
+Enchytraeidae,Cn_ratio,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,0
+Enchytraeidae,Collembola_maxnumber_visualorgan_class,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,0
+Enchytraeidae,Conglobation,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,0
+Enchytraeidae,Costal_wing_nervure_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,0
+Enchytraeidae,Diet,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet,0
+Enchytraeidae,Dry_body_weight,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,0
+Enchytraeidae,Ecomorphosis,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,0
+Enchytraeidae,Elytra_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,0
+Enchytraeidae,Eye_diameter,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,0
+Enchytraeidae,Female_body_diameter,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,0
+Enchytraeidae,Female_body_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,0
+Enchytraeidae,Female_body_width,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,0
+Enchytraeidae,Foraging,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging,0
+Enchytraeidae,Fresh_body_weight,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,0
+Enchytraeidae,Furcula_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,0
+Enchytraeidae,Gizzard_extension,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,0
+Enchytraeidae,Habitat,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Habitat,0
+Enchytraeidae,Humidity_preference,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Humidity_preference,0
+Enchytraeidae,Humus_form,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Soil_preference > Humus_form,0
+Enchytraeidae,Integument,0,48,48,0,0,0,0,0,0,,0,0,TRUE,Trait > Morphology > Relation > Protection > Integument,0
+Enchytraeidae,Leg_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,0
+Enchytraeidae,Male_body_diameter,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,0
+Enchytraeidae,Male_body_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,0
+Enchytraeidae,Male_body_width,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,0
+Enchytraeidae,Mandible_height,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,0
+Enchytraeidae,Mandible_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,0
+Enchytraeidae,Mandible_width,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,0
+Enchytraeidae,Mating_strategy,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,0
+Enchytraeidae,Max_number_of_visual_organs,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,0
+Enchytraeidae,Maximum_depth_of_the_pronotum,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,0
+Enchytraeidae,Maximum_width_of_the_elytra,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,0
+Enchytraeidae,Maximum_width_of_the_head,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,0
+Enchytraeidae,Maximum_width_of_the_pronotum,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,0
+Enchytraeidae,Metafemora_maximum_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,0
+Enchytraeidae,Metafemora_maximum_width,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,0
+Enchytraeidae,Metarsi_maximum_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,0
+Enchytraeidae,Metatibia_maximum_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,0
+Enchytraeidae,Microhabitat,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Microhabitat,0
+Enchytraeidae,Motion_strategies,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Behaviour > Motion_strategies,0
+Enchytraeidae,Mouthpart_type,0,48,48,0,0,0,0,0,0,,0,0,TRUE,Trait > Morphology > Nutrition > Mouthpart_type,0
+Enchytraeidae,Nitrogen,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,0
+Enchytraeidae,Overwintering_life_cycle_stadium,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,0
+Enchytraeidae,Parental_care,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,0
+Enchytraeidae,Postantennal_organ,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,0
+Enchytraeidae,Pronotum_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,0
+Enchytraeidae,Radial_wing_nervure_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,0
+Enchytraeidae,Reproduction_type,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Physiology > Reproduction_type,0
+Enchytraeidae,Respiratory_organ_type,0,48,48,0,0,0,0,0,0,,0,0,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type,0
+Enchytraeidae,Scales,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Protection > Scales,0
+Enchytraeidae,Soil_ph_distribution,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,0
+Enchytraeidae,Soil_pH_range,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,0
+Enchytraeidae,Soil_texture,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Ecological_preference > Soil_preference > Soil_texture,0
+Enchytraeidae,Trichobotria,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,0
+Enchytraeidae,Trochanter_maximum_length,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,0
+Enchytraeidae,Wing_development,0,48,48,0,0,0,0,0,0,,0,0,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,0
+Formicidae,Adult_activity,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Phenology > Adult_activity,0
+Formicidae,Adult_activity_medium,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium,0
+Formicidae,Altitudinal_distribution,50,237,236,236,236,0,0,1,21.1864406779661,21.1864406779661,99.57805907173,100,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution,21.0970464135021
+Formicidae,Altitudinal_zone_preference,43,237,236,236,236,0,0,1,18.2203389830508,18.2203389830508,99.57805907173,100,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,18.1434599156118
+Formicidae,Antenna_categorical_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,0
+Formicidae,Antenna_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,0
+Formicidae,Body_diameter,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,0
+Formicidae,Body_length,100,237,236,236,236,0,0,1,42.3728813559322,42.3728813559322,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,42.1940928270042
+Formicidae,Body_shape,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_shape,0
+Formicidae,Body_width,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,0
+Formicidae,Breeding,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Phenology > Breeding,0
+Formicidae,Calcareous_preferences,8,237,236,236,236,0,0,1,3.38983050847458,3.38983050847458,99.57805907173,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,3.37552742616034
+Formicidae,Carbon,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,0
+Formicidae,Carbonates,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,0
+Formicidae,Circadian_activity_rhythm,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Physiology > Circadian_activity_rhythm,0
+Formicidae,Clutch_size,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Physiology > Clutch > Clutch_size,0
+Formicidae,Cn_ratio,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,0
+Formicidae,Collembola_maxnumber_visualorgan_class,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,0
+Formicidae,Conglobation,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,0
+Formicidae,Costal_wing_nervure_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,0
+Formicidae,Diet,84,237,236,236,236,0,0,1,35.5932203389831,35.5932203389831,99.57805907173,100,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet,35.4430379746835
+Formicidae,Dry_body_weight,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,0
+Formicidae,Ecomorphosis,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,0
+Formicidae,Elytra_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,0
+Formicidae,Eye_diameter,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,0
+Formicidae,Female_body_diameter,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,0
+Formicidae,Female_body_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,0
+Formicidae,Female_body_width,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,0
+Formicidae,Foraging,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging,0
+Formicidae,Fresh_body_weight,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,0
+Formicidae,Furcula_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,0
+Formicidae,Gizzard_extension,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,0
+Formicidae,Habitat,87,237,236,236,236,0,0,1,36.864406779661,36.864406779661,99.57805907173,100,FALSE,Ecological_preference > Habitat,36.7088607594937
+Formicidae,Humidity_preference,18,237,236,236,236,0,0,1,7.6271186440678,7.6271186440678,99.57805907173,100,FALSE,Ecological_preference > Humidity_preference,7.59493670886076
+Formicidae,Humus_form,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Ecological_preference > Soil_preference > Humus_form,0
+Formicidae,Integument,236,237,236,236,236,0,0,1,100,100,99.57805907173,100,TRUE,Trait > Morphology > Relation > Protection > Integument,99.57805907173
+Formicidae,Leg_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,0
+Formicidae,Male_body_diameter,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,0
+Formicidae,Male_body_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,0
+Formicidae,Male_body_width,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,0
+Formicidae,Mandible_height,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,0
+Formicidae,Mandible_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,0
+Formicidae,Mandible_width,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,0
+Formicidae,Mating_strategy,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,0
+Formicidae,Max_number_of_visual_organs,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,0
+Formicidae,Maximum_depth_of_the_pronotum,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,0
+Formicidae,Maximum_width_of_the_elytra,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,0
+Formicidae,Maximum_width_of_the_head,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,0
+Formicidae,Maximum_width_of_the_pronotum,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,0
+Formicidae,Metafemora_maximum_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,0
+Formicidae,Metafemora_maximum_width,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,0
+Formicidae,Metarsi_maximum_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,0
+Formicidae,Metatibia_maximum_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,0
+Formicidae,Microhabitat,101,237,236,236,236,0,0,1,42.7966101694915,42.7966101694915,99.57805907173,100,FALSE,Ecological_preference > Microhabitat,42.6160337552743
+Formicidae,Motion_strategies,236,237,236,236,236,0,0,1,100,100,99.57805907173,100,FALSE,Trait > Behaviour > Motion_strategies,99.57805907173
+Formicidae,Mouthpart_type,80,237,236,236,236,0,0,1,33.8983050847458,33.8983050847458,99.57805907173,100,TRUE,Trait > Morphology > Nutrition > Mouthpart_type,33.7552742616034
+Formicidae,Nitrogen,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,0
+Formicidae,Overwintering_life_cycle_stadium,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,0
+Formicidae,Parental_care,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,0
+Formicidae,Postantennal_organ,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,0
+Formicidae,Pronotum_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,0
+Formicidae,Radial_wing_nervure_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,0
+Formicidae,Reproduction_type,1,237,236,236,236,0,0,1,0.423728813559322,0.423728813559322,99.57805907173,100,FALSE,Trait > Physiology > Reproduction_type,0.421940928270042
+Formicidae,Respiratory_organ_type,3,237,236,236,236,0,0,1,1.27118644067797,1.27118644067797,99.57805907173,100,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type,1.26582278481013
+Formicidae,Scales,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Protection > Scales,0
+Formicidae,Soil_ph_distribution,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,0
+Formicidae,Soil_pH_range,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,0
+Formicidae,Soil_texture,19,237,236,236,236,0,0,1,8.05084745762712,8.05084745762712,99.57805907173,100,FALSE,Ecological_preference > Soil_preference > Soil_texture,8.0168776371308
+Formicidae,Trichobotria,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,0
+Formicidae,Trochanter_maximum_length,0,237,236,236,236,0,0,1,0,0,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,0
+Formicidae,Wing_development,2,237,236,236,236,0,0,1,0.847457627118644,0.847457627118644,99.57805907173,100,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,0.843881856540084
+Oniscidea,Adult_activity,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Phenology > Adult_activity,0
+Oniscidea,Adult_activity_medium,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Phenology > Adult_activity > Adult_activity_medium,0
+Oniscidea,Altitudinal_distribution,52,246,240,233,233,0,5,1,21.6666666666667,22.3175965665236,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Altitude_preference > Altitudinal_distribution,21.1382113821138
+Oniscidea,Altitudinal_zone_preference,38,246,240,233,233,0,5,1,15.8333333333333,16.3090128755365,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Altitude_preference > Altitudinal_zone_preference,15.4471544715447
+Oniscidea,Antenna_categorical_length,12,246,240,233,233,0,5,1,5,5.15021459227468,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_categorical_length,4.87804878048781
+Oniscidea,Antenna_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Sensitivity > Antenna > Antenna_length,0
+Oniscidea,Body_diameter,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter,0
+Oniscidea,Body_length,174,246,240,233,233,0,5,1,72.5,74.6781115879828,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length,70.7317073170732
+Oniscidea,Body_shape,3,246,240,233,233,0,5,1,1.25,1.28755364806867,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_shape,1.21951219512195
+Oniscidea,Body_width,57,246,240,233,233,0,5,1,23.75,24.4635193133047,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width,23.1707317073171
+Oniscidea,Breeding,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Phenology > Breeding,0
+Oniscidea,Calcareous_preferences,32,246,240,233,233,0,5,1,13.3333333333333,13.7339055793991,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Calcareous_preferences,13.0081300813008
+Oniscidea,Carbon,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbon,0
+Oniscidea,Carbonates,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Carbonates,0
+Oniscidea,Circadian_activity_rhythm,12,246,240,233,233,0,5,1,5,5.15021459227468,94.7154471544716,97.0833333333333,FALSE,Trait > Physiology > Circadian_activity_rhythm,4.87804878048781
+Oniscidea,Clutch_size,32,246,240,233,233,0,5,1,13.3333333333333,13.7339055793991,94.7154471544716,97.0833333333333,FALSE,Trait > Physiology > Clutch > Clutch_size,13.0081300813008
+Oniscidea,Cn_ratio,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Cn_ratio,0
+Oniscidea,Collembola_maxnumber_visualorgan_class,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Collembola_maxnumber_visualorgan_class,0
+Oniscidea,Conglobation,161,246,240,233,233,0,5,1,67.0833333333333,69.0987124463519,94.7154471544716,97.0833333333333,FALSE,Trait > Behaviour > Protection_behaviour > Antipredator_behaviour > Conglobation,65.4471544715447
+Oniscidea,Costal_wing_nervure_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Costal_wing_nervure_length,0
+Oniscidea,Diet,207,246,240,233,233,0,5,1,86.25,88.8412017167382,94.7154471544716,97.0833333333333,FALSE,Trait > Behaviour > Nutrition_behaviour > Diet,84.1463414634146
+Oniscidea,Dry_body_weight,1,246,240,233,233,0,5,1,0.416666666666667,0.429184549356223,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Dry_body_weight,0.40650406504065
+Oniscidea,Ecomorphosis,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Ecomorphosis,0
+Oniscidea,Elytra_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Elytra_length,0
+Oniscidea,Eye_diameter,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Eye_diameter,0
+Oniscidea,Female_body_diameter,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Female_body_diameter,0
+Oniscidea,Female_body_length,71,246,240,233,233,0,5,1,29.5833333333333,30.4721030042919,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Female_body_length,28.8617886178862
+Oniscidea,Female_body_width,20,246,240,233,233,0,5,1,8.33333333333333,8.58369098712446,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Female_body_width,8.13008130081301
+Oniscidea,Foraging,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Behaviour > Nutrition_behaviour > Foraging,0
+Oniscidea,Fresh_body_weight,2,246,240,233,233,0,5,1,0.833333333333333,0.858369098712446,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_weight > Fresh_body_weight,0.813008130081301
+Oniscidea,Furcula_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Saltatory_apparatus > Furcula_length,0
+Oniscidea,Gizzard_extension,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Nutrition > Earthworm_gastrointestinal_tract > Earthworm_gizzard > Gizzard_extension,0
+Oniscidea,Habitat,148,246,240,233,233,0,5,1,61.6666666666667,63.519313304721,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Habitat,60.1626016260163
+Oniscidea,Humidity_preference,78,246,240,233,233,0,5,1,32.5,33.4763948497854,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Humidity_preference,31.7073170731707
+Oniscidea,Humus_form,5,246,240,233,233,0,5,1,2.08333333333333,2.14592274678112,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Soil_preference > Humus_form,2.03252032520325
+Oniscidea,Integument,226,246,240,233,233,0,5,1,94.1666666666667,96.9957081545064,94.7154471544716,97.0833333333333,TRUE,Trait > Morphology > Relation > Protection > Integument,91.869918699187
+Oniscidea,Leg_length,6,246,240,233,233,0,5,1,2.5,2.57510729613734,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Leg_length,2.4390243902439
+Oniscidea,Male_body_diameter,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_diameter > Male_body_diameter,0
+Oniscidea,Male_body_length,72,246,240,233,233,0,5,1,30,30.9012875536481,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_length > Male_body_length,29.2682926829268
+Oniscidea,Male_body_width,14,246,240,233,233,0,5,1,5.83333333333333,6.00858369098712,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Body_dimension > Body_width > Male_body_width,5.69105691056911
+Oniscidea,Mandible_height,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_height,0
+Oniscidea,Mandible_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_length,0
+Oniscidea,Mandible_width,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Nutrition > Mandible_dimension > Mandible_width,0
+Oniscidea,Mating_strategy,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Mating_strategy,0
+Oniscidea,Max_number_of_visual_organs,111,246,240,233,233,0,5,1,46.25,47.6394849785408,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Sensitivity > Visual > Max_number_of_visual_organs,45.1219512195122
+Oniscidea,Maximum_depth_of_the_pronotum,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_depth_of_the_pronotum,0
+Oniscidea,Maximum_width_of_the_elytra,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Maximum_width_of_the_elytra,0
+Oniscidea,Maximum_width_of_the_head,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Head_dimension > Maximum_width_of_the_head,0
+Oniscidea,Maximum_width_of_the_pronotum,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Maximum_width_of_the_pronotum,0
+Oniscidea,Metafemora_maximum_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_length,0
+Oniscidea,Metafemora_maximum_width,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metafemora_maximum_width,0
+Oniscidea,Metarsi_maximum_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metarsi_maximum_length,0
+Oniscidea,Metatibia_maximum_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Metatibia_maximum_length,0
+Oniscidea,Microhabitat,127,246,240,233,233,0,5,1,52.9166666666667,54.5064377682404,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Microhabitat,51.6260162601626
+Oniscidea,Motion_strategies,223,246,240,233,233,0,5,1,92.9166666666667,95.7081545064378,94.7154471544716,97.0833333333333,FALSE,Trait > Behaviour > Motion_strategies,90.6504065040651
+Oniscidea,Mouthpart_type,226,246,240,233,233,0,5,1,94.1666666666667,96.9957081545064,94.7154471544716,97.0833333333333,TRUE,Trait > Morphology > Nutrition > Mouthpart_type,91.869918699187
+Oniscidea,Nitrogen,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Nitrogen,0
+Oniscidea,Overwintering_life_cycle_stadium,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Behaviour > Protection_behaviour > Protection_against_climatic_adversity > Overwintering_life_cycle_stadium,0
+Oniscidea,Parental_care,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Behaviour > Intraspecific_relation > Reproduction_behaviour > Parental_care,0
+Oniscidea,Postantennal_organ,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Chemoreceptor > Postantennal_organ,0
+Oniscidea,Pronotum_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Growth_and_development > Pronotum_dimension > Pronotum_length,0
+Oniscidea,Radial_wing_nervure_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Radial_wing_nervure_length,0
+Oniscidea,Reproduction_type,5,246,240,233,233,0,5,1,2.08333333333333,2.14592274678112,94.7154471544716,97.0833333333333,FALSE,Trait > Physiology > Reproduction_type,2.03252032520325
+Oniscidea,Respiratory_organ_type,4,246,240,233,233,0,5,1,1.66666666666667,1.71673819742489,94.7154471544716,97.0833333333333,TRUE,Trait > Morphology > Nutrition > Respiratory_organ_type,1.6260162601626
+Oniscidea,Scales,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Protection > Scales,0
+Oniscidea,Soil_ph_distribution,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_ph_distribution,0
+Oniscidea,Soil_pH_range,4,246,240,233,233,0,5,1,1.66666666666667,1.71673819742489,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Soil_preference > Soil_chemistry > Soil_ph > Soil_pH_range,1.6260162601626
+Oniscidea,Soil_texture,24,246,240,233,233,0,5,1,10,10.3004291845494,94.7154471544716,97.0833333333333,FALSE,Ecological_preference > Soil_preference > Soil_texture,9.75609756097561
+Oniscidea,Trichobotria,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Sensitivity > Receptor_type > Mechanoreceptor > Trichobotria,0
+Oniscidea,Trochanter_maximum_length,0,246,240,233,233,0,5,1,0,0,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Leg > Article_dimension > Trochanter_maximum_length,0
+Oniscidea,Wing_development,229,246,240,233,233,0,5,1,95.4166666666667,98.2832618025751,94.7154471544716,97.0833333333333,FALSE,Trait > Morphology > Relation > Locomotion > Wing > Wing_development,93.089430894309

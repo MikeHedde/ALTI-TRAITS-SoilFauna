@@ -1,0 +1,41 @@
+group,bundle,required_traits,n_required,n_FR,n_all,n_any,pct_all,pct_any
+Acari,body_length_diet,Body_length; Diet,2,455,0,0,0,0
+Acari,body_length_diet_humidity,Body_length; Diet; Humidity_preference,3,455,0,0,0,0
+Acari,body_length_diet_microhabitat,Body_length; Diet; Microhabitat,3,455,0,0,0,0
+Acari,body_length_diet_motion,Body_length; Diet; Motion_strategies,3,455,0,0,0,0
+Araneae,body_length_diet,Body_length; Diet,2,1663,1361,1595,81.8400481058328,95.9110042092604
+Araneae,body_length_diet_humidity,Body_length; Diet; Humidity_preference,3,1663,440,1595,26.458208057727,95.9110042092604
+Araneae,body_length_diet_microhabitat,Body_length; Diet; Microhabitat,3,1663,792,1595,47.6247745039086,95.9110042092604
+Araneae,body_length_diet_motion,Body_length; Diet; Motion_strategies,3,1663,428,1595,25.7366205652435,95.9110042092604
+Carabidae,body_length_diet,Body_length; Diet,2,1048,200,444,19.0839694656489,42.3664122137405
+Carabidae,body_length_diet_humidity,Body_length; Diet; Humidity_preference,3,1048,59,447,5.62977099236641,42.6526717557252
+Carabidae,body_length_diet_microhabitat,Body_length; Diet; Microhabitat,3,1048,61,445,5.8206106870229,42.4618320610687
+Carabidae,body_length_diet_motion,Body_length; Diet; Motion_strategies,3,1048,195,468,18.6068702290076,44.6564885496183
+Chilopoda,body_length_diet,Body_length; Diet,2,119,97,106,81.5126050420168,89.0756302521008
+Chilopoda,body_length_diet_humidity,Body_length; Diet; Humidity_preference,3,119,22,106,18.4873949579832,89.0756302521008
+Chilopoda,body_length_diet_microhabitat,Body_length; Diet; Microhabitat,3,119,53,106,44.5378151260504,89.0756302521008
+Chilopoda,body_length_diet_motion,Body_length; Diet; Motion_strategies,3,119,97,106,81.5126050420168,89.0756302521008
+Collembola,body_length_diet,Body_length; Diet,2,639,0,470,0,73.5524256651017
+Collembola,body_length_diet_humidity,Body_length; Diet; Humidity_preference,3,639,0,470,0,73.5524256651017
+Collembola,body_length_diet_microhabitat,Body_length; Diet; Microhabitat,3,639,0,470,0,73.5524256651017
+Collembola,body_length_diet_motion,Body_length; Diet; Motion_strategies,3,639,0,470,0,73.5524256651017
+Crassiclitellata,body_length_diet,Body_length; Diet,2,149,2,42,1.34228187919463,28.1879194630873
+Crassiclitellata,body_length_diet_humidity,Body_length; Diet; Humidity_preference,3,149,0,42,0,28.1879194630873
+Crassiclitellata,body_length_diet_microhabitat,Body_length; Diet; Microhabitat,3,149,1,42,0.671140939597315,28.1879194630873
+Crassiclitellata,body_length_diet_motion,Body_length; Diet; Motion_strategies,3,149,2,63,1.34228187919463,42.2818791946309
+Diplopoda,body_length_diet,Body_length; Diet,2,280,121,190,43.2142857142857,67.8571428571429
+Diplopoda,body_length_diet_humidity,Body_length; Diet; Humidity_preference,3,280,32,190,11.4285714285714,67.8571428571429
+Diplopoda,body_length_diet_microhabitat,Body_length; Diet; Microhabitat,3,280,77,194,27.5,69.2857142857143
+Diplopoda,body_length_diet_motion,Body_length; Diet; Motion_strategies,3,280,121,261,43.2142857142857,93.2142857142857
+Enchytraeidae,body_length_diet,Body_length; Diet,2,48,0,0,0,0
+Enchytraeidae,body_length_diet_humidity,Body_length; Diet; Humidity_preference,3,48,0,0,0,0
+Enchytraeidae,body_length_diet_microhabitat,Body_length; Diet; Microhabitat,3,48,0,0,0,0
+Enchytraeidae,body_length_diet_motion,Body_length; Diet; Motion_strategies,3,48,0,0,0,0
+Formicidae,body_length_diet,Body_length; Diet,2,237,83,101,35.0210970464135,42.6160337552743
+Formicidae,body_length_diet_humidity,Body_length; Diet; Humidity_preference,3,237,16,103,6.75105485232068,43.4599156118143
+Formicidae,body_length_diet_microhabitat,Body_length; Diet; Microhabitat,3,237,82,105,34.5991561181435,44.3037974683544
+Formicidae,body_length_diet_motion,Body_length; Diet; Motion_strategies,3,237,83,236,35.0210970464135,99.57805907173
+Oniscidea,body_length_diet,Body_length; Diet,2,246,154,227,62.6016260162602,92.2764227642277
+Oniscidea,body_length_diet_humidity,Body_length; Diet; Humidity_preference,3,246,69,227,28.0487804878049,92.2764227642277
+Oniscidea,body_length_diet_microhabitat,Body_length; Diet; Microhabitat,3,246,107,228,43.4959349593496,92.6829268292683
+Oniscidea,body_length_diet_motion,Body_length; Diet; Motion_strategies,3,246,153,233,62.1951219512195,94.7154471544716

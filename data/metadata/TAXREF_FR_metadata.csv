@@ -1,0 +1,10 @@
+parameter,value
+input_file,data/raw/TAXREF/TAXREFv40.txt
+input_md5,fa515adf371bff96be7317b5460fdaac
+run_date,2026-12-02
+territory,FR - metropolitan France
+presence_statuses,P;E;S;I;J;C
+excluded_habitats,1;2;4;6
+unknown_habitat,Retained and flagged
+taxonomic_rank,ES
+version_note,Local filename retained; official TAXREF release must be checked against archive metadata

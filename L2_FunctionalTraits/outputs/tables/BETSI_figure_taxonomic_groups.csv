@@ -1,0 +1,87 @@
+"phylum","class","order","group","n_species"
+"Annelida","Oligochaeta","Haplotaxida","Oligochaeta",1
+"Annelida","Oligochaeta","Lumbriculida","Oligochaeta",84
+"Annelida","Oligochaeta","Opisthopora","Oligochaeta",95
+"Annelida","Oligochaeta","Tubificida","Oligochaeta",602
+"Arthropoda","Arachnida","Amblypygi","Other arachnids",2
+"Arthropoda","Arachnida","Araneae","Araneae",6997
+"Arthropoda","Arachnida","Astigmata","Acari",748
+"Arthropoda","Arachnida","Ixodida","Acari",315
+"Arthropoda","Arachnida","Mesostigmata","Acari",2062
+"Arthropoda","Arachnida","Notostigmata","Acari",2
+"Arthropoda","Arachnida","Opiliones","Other arachnids",458
+"Arthropoda","Arachnida","Oribatida","Acari",3261
+"Arthropoda","Arachnida","Palpigradi","Other arachnids",42
+"Arthropoda","Arachnida","Prostigmata","Acari",5696
+"Arthropoda","Arachnida","Pseudoscorpiones","Other arachnids",981
+"Arthropoda","Arachnida","Scorpiones","Other arachnids",108
+"Arthropoda","Arachnida","Solifugae","Other arachnids",25
+"Arthropoda","Arachnida","Uropygi","Other arachnids",2
+"Arthropoda","Chilopoda","Geophilomorpha","Chilopoda",422
+"Arthropoda","Chilopoda","Lithobiomorpha","Chilopoda",778
+"Arthropoda","Chilopoda","Scolopendromorpha","Chilopoda",63
+"Arthropoda","Chilopoda","Scutigeromorpha","Chilopoda",27
+"Arthropoda","Diplopoda","Callipodida","Diplopoda",140
+"Arthropoda","Diplopoda","Chordeumatida","Diplopoda",817
+"Arthropoda","Diplopoda","Glomerida","Diplopoda",246
+"Arthropoda","Diplopoda","Julida","Diplopoda",1138
+"Arthropoda","Diplopoda","Platydesmida","Diplopoda",12
+"Arthropoda","Diplopoda","Polydesmida","Diplopoda",554
+"Arthropoda","Diplopoda","Polyxenida","Diplopoda",30
+"Arthropoda","Diplopoda","Polyzoniida","Diplopoda",26
+"Arthropoda","Diplopoda","Siphonocryptida","Diplopoda",2
+"Arthropoda","Diplopoda","Spirobolida","Diplopoda",4
+"Arthropoda","Entognatha","Collembola","Collembola",3185
+"Arthropoda","Entognatha","Diplura","Other taxa",349
+"Arthropoda","Entognatha","Protura","Other taxa",227
+"Arthropoda","Insecta","Coleoptera","Coleoptera",54828
+"Arthropoda","Insecta","Dermaptera","Other insects",249
+"Arthropoda","Insecta","Dictyoptera","Other insects",287
+"Arthropoda","Insecta","Diptera","Other insects",33344
+"Arthropoda","Insecta","Embioptera","Other insects",16
+"Arthropoda","Insecta","Ephemeroptera","Other insects",577
+"Arthropoda","Insecta","Hemiptera","Other insects",12505
+"Arthropoda","Insecta","Hymenoptera","Hymenoptera",41131
+"Arthropoda","Insecta","Lepidoptera","Other insects",19859
+"Arthropoda","Insecta","Mecoptera","Other insects",46
+"Arthropoda","Insecta","Megaloptera","Other insects",11
+"Arthropoda","Insecta","Microcoryphia","Other insects",272
+"Arthropoda","Insecta","Neuroptera","Other insects",450
+"Arthropoda","Insecta","Odonata","Other insects",232
+"Arthropoda","Insecta","Orthoptera","Other insects",1623
+"Arthropoda","Insecta","Phasmatodea","Other insects",23
+"Arthropoda","Insecta","Phthiraptera","Other insects",1403
+"Arthropoda","Insecta","Plecoptera","Other insects",542
+"Arthropoda","Insecta","Psocoptera","Other insects",334
+"Arthropoda","Insecta","Raphidioptera","Other insects",144
+"Arthropoda","Insecta","Siphonaptera","Other insects",420
+"Arthropoda","Insecta","Strepsiptera","Other insects",41
+"Arthropoda","Insecta","Thysanoptera","Other insects",1303
+"Arthropoda","Insecta","Trichoptera","Other insects",1927
+"Arthropoda","Insecta","Zygentoma","Other insects",118
+"Arthropoda","Malacostraca","Isopoda","Isopoda",1738
+"Arthropoda","Pauropoda","Tetamerocerata","Other taxa",146
+"Arthropoda","Symphyla","","Other taxa",52
+"Mollusca","Gastropoda","Architaenioglossa","Gastropoda",369
+"Mollusca","Gastropoda","Ectobranchia","Gastropoda",24
+"Mollusca","Gastropoda","Neotaenioglossa","Gastropoda",1480
+"Mollusca","Gastropoda","Neritopsina","Gastropoda",51
+"Mollusca","Gastropoda","Pulmonata","Gastropoda",6756
+"Nematoda","Adenophorea","Araeolaimida","Nematoda",23
+"Nematoda","Adenophorea","Chromadorida","Nematoda",54
+"Nematoda","Adenophorea","Desmodorida","Nematoda",15
+"Nematoda","Adenophorea","Desmoscolecida","Nematoda",9
+"Nematoda","Adenophorea","Dorylaimida","Nematoda",1068
+"Nematoda","Adenophorea","Enoplida","Nematoda",386
+"Nematoda","Adenophorea","Mermithida","Nematoda",45
+"Nematoda","Adenophorea","Monhysterida","Nematoda",129
+"Nematoda","Adenophorea","Mononchida","Nematoda",164
+"Nematoda","Adenophorea","Plectida","Nematoda",142
+"Nematoda","Adenophorea","Triplonchida","Nematoda",182
+"Nematoda","Secernentea","Aphelenchida","Nematoda",178
+"Nematoda","Secernentea","Ascaridida","Nematoda",242
+"Nematoda","Secernentea","Oxyurida","Nematoda",171
+"Nematoda","Secernentea","Rhabditida","Nematoda",919
+"Nematoda","Secernentea","Spirurida","Nematoda",606
+"Nematoda","Secernentea","Strongylida","Nematoda",558
+"Nematoda","Secernentea","Tylenchida","Nematoda",1137

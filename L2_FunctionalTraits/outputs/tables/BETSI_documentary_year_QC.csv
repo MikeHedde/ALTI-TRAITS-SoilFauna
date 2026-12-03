@@ -1,0 +1,3 @@
+"scenario","n_labels","n_missing_year","n_conflicting_year","n_valid_year","median_year"
+"All traits",1847,75,1,1771,1990
+"Excluding inherited traits",1844,74,1,1769,1990

@@ -1,0 +1,121 @@
+"group","region","comparison","trait_name","TV","n_Documented","n_Not documented"
+"Araneae","Alpes","GBIF documented pool","Diet",0,1048,316
+"Araneae","Alpes","GBIF documented pool","Foraging",0.0814088914698671,574,27
+"Araneae","Alpes","GBIF documented pool","Humidity_preference",0.108095554316485,387,43
+"Araneae","Alpes","GBIF documented pool","Microhabitat",0.187025713436076,675,107
+"Araneae","Alpes","GBIF documented pool","Motion_strategies",0.0656300580786442,389,18
+"Araneae","Alpes","GBIF documented pool","Overwintering_life_cycle_stadium",,1,
+"Araneae","Alpes","GBIF documented pool","Reproduction_type",,37,4
+"Araneae","Alpes","National pool","Diet",0,1048,547
+"Araneae","Alpes","National pool","Foraging",0.0859700259090503,574,65
+"Araneae","Alpes","National pool","Humidity_preference",0.0448246951153928,387,66
+"Araneae","Alpes","National pool","Microhabitat",0.121893559938961,675,179
+"Araneae","Alpes","National pool","Motion_strategies",0.0854731981338665,389,45
+"Araneae","Alpes","National pool","Overwintering_life_cycle_stadium",,1,
+"Araneae","Alpes","National pool","Reproduction_type",,37,6
+"Araneae","MC","GBIF documented pool","Diet",0,995,369
+"Araneae","MC","GBIF documented pool","Foraging",0.133825231481481,576,25
+"Araneae","MC","GBIF documented pool","Humidity_preference",0.220912019533802,411,19
+"Araneae","MC","GBIF documented pool","Microhabitat",0.260029830490766,669,113
+"Araneae","MC","GBIF documented pool","Motion_strategies",,398,9
+"Araneae","MC","GBIF documented pool","Overwintering_life_cycle_stadium",,1,
+"Araneae","MC","GBIF documented pool","Reproduction_type",,39,2
+"Araneae","MC","National pool","Diet",0,995,600
+"Araneae","MC","National pool","Foraging",0.0951533564814814,576,63
+"Araneae","MC","National pool","Humidity_preference",0.158011713212443,411,42
+"Araneae","MC","National pool","Microhabitat",0.170050632221373,669,185
+"Araneae","MC","National pool","Motion_strategies",0.0944828308207705,398,36
+"Araneae","MC","National pool","Overwintering_life_cycle_stadium",,1,
+"Araneae","MC","National pool","Reproduction_type",,39,4
+"Carabidae","Alpes","GBIF documented pool","Diet",0.0757870582146898,190,34
+"Carabidae","Alpes","GBIF documented pool","Foraging",,13,2
+"Carabidae","Alpes","GBIF documented pool","Humidity_preference",,77,3
+"Carabidae","Alpes","GBIF documented pool","Microhabitat",,77,5
+"Carabidae","Alpes","GBIF documented pool","Motion_strategies",0.159170081126603,299,55
+"Carabidae","Alpes","GBIF documented pool","Overwintering_life_cycle_stadium",,68,1
+"Carabidae","Alpes","GBIF documented pool","Reproduction_type",,17,
+"Carabidae","Alpes","GBIF documented pool","Wing_development",0.122702710116305,217,20
+"Carabidae","Alpes","National pool","Diet",0.0797903207903208,190,66
+"Carabidae","Alpes","National pool","Foraging",,13,2
+"Carabidae","Alpes","National pool","Humidity_preference",,77,5
+"Carabidae","Alpes","National pool","Microhabitat",0.461399711399711,77,10
+"Carabidae","Alpes","National pool","Motion_strategies",0.142405807664216,299,106
+"Carabidae","Alpes","National pool","Overwintering_life_cycle_stadium",,68,3
+"Carabidae","Alpes","National pool","Reproduction_type",,17,
+"Carabidae","Alpes","National pool","Wing_development",0.12091699583059,217,42
+"Carabidae","MC","GBIF documented pool","Diet",0.0714403496903497,185,39
+"Carabidae","MC","GBIF documented pool","Foraging",,14,1
+"Carabidae","MC","GBIF documented pool","Humidity_preference",0.184554334554335,65,15
+"Carabidae","MC","GBIF documented pool","Microhabitat",0.316349206349206,70,12
+"Carabidae","MC","GBIF documented pool","Motion_strategies",0.229316304941305,280,74
+"Carabidae","MC","GBIF documented pool","Overwintering_life_cycle_stadium",,60,9
+"Carabidae","MC","GBIF documented pool","Reproduction_type",,16,1
+"Carabidae","MC","GBIF documented pool","Wing_development",0.165325143916007,206,31
+"Carabidae","MC","National pool","Diet",0.085366268626832,185,71
+"Carabidae","MC","National pool","Foraging",,14,1
+"Carabidae","MC","National pool","Humidity_preference",0.175856496444732,65,17
+"Carabidae","MC","National pool","Microhabitat",0.327362278244631,70,17
+"Carabidae","MC","National pool","Motion_strategies",0.195948737373737,280,125
+"Carabidae","MC","National pool","Overwintering_life_cycle_stadium",0.0991161616161616,60,11
+"Carabidae","MC","National pool","Reproduction_type",,16,1
+"Carabidae","MC","National pool","Wing_development",0.0604560021022514,206,53
+"Collembola","Alpes","GBIF documented pool","Body_shape",0.042156862745098,85,102
+"Collembola","Alpes","GBIF documented pool","Ecomorphosis",,8,6
+"Collembola","Alpes","GBIF documented pool","Humidity_preference",,18,8
+"Collembola","Alpes","GBIF documented pool","Microhabitat",0.221100235259274,46,44
+"Collembola","Alpes","GBIF documented pool","Reproduction_type",0.023073476702509,31,24
+"Collembola","Alpes","National pool","Body_shape",0.0680268966225234,85,191
+"Collembola","Alpes","National pool","Ecomorphosis",,8,13
+"Collembola","Alpes","National pool","Humidity_preference",0.156565656565657,18,11
+"Collembola","Alpes","National pool","Microhabitat",0.199374044783084,46,56
+"Collembola","Alpes","National pool","Reproduction_type",0.0737270714737508,31,34
+"Collembola","MC","GBIF documented pool","Body_shape",0.0625143909739811,86,101
+"Collembola","MC","GBIF documented pool","Ecomorphosis",,6,8
+"Collembola","MC","GBIF documented pool","Humidity_preference",,19,7
+"Collembola","MC","GBIF documented pool","Microhabitat",0.184246971893171,54,36
+"Collembola","MC","GBIF documented pool","Reproduction_type",0.12797619047619,35,20
+"Collembola","MC","National pool","Body_shape",0.0636984904120767,86,190
+"Collembola","MC","National pool","Ecomorphosis",,6,15
+"Collembola","MC","National pool","Humidity_preference",0.384210526315789,19,10
+"Collembola","MC","National pool","Microhabitat",0.169185956046336,54,48
+"Collembola","MC","National pool","Reproduction_type",0.0390873015873016,35,30
+"Crassiclitellata","Alpes","GBIF documented pool","Diet",,2,
+"Crassiclitellata","Alpes","GBIF documented pool","Humidity_preference",,2,1
+"Crassiclitellata","Alpes","GBIF documented pool","Microhabitat",,1,
+"Crassiclitellata","Alpes","GBIF documented pool","Motion_strategies",0,24,26
+"Crassiclitellata","Alpes","National pool","Diet",,2,
+"Crassiclitellata","Alpes","National pool","Humidity_preference",,2,1
+"Crassiclitellata","Alpes","National pool","Microhabitat",,1,
+"Crassiclitellata","Alpes","National pool","Motion_strategies",0,24,39
+"Crassiclitellata","MC","GBIF documented pool","Diet",,2,
+"Crassiclitellata","MC","GBIF documented pool","Humidity_preference",,,3
+"Crassiclitellata","MC","GBIF documented pool","Microhabitat",,1,
+"Crassiclitellata","MC","GBIF documented pool","Motion_strategies",0,18,32
+"Crassiclitellata","MC","National pool","Diet",,2,
+"Crassiclitellata","MC","National pool","Humidity_preference",,,3
+"Crassiclitellata","MC","National pool","Microhabitat",,1,
+"Crassiclitellata","MC","National pool","Motion_strategies",0,18,45
+"Diplopoda","Alpes","GBIF documented pool","Diet",0.12265037593985,38,58
+"Diplopoda","Alpes","GBIF documented pool","Humidity_preference",0.109796949082663,21,11
+"Diplopoda","Alpes","GBIF documented pool","Microhabitat",0.194503230228573,37,42
+"Diplopoda","Alpes","GBIF documented pool","Motion_strategies",0.0803396358543418,64,102
+"Diplopoda","Alpes","GBIF documented pool","Overwintering_life_cycle_stadium",,2,
+"Diplopoda","Alpes","GBIF documented pool","Reproduction_type",,7,2
+"Diplopoda","Alpes","National pool","Diet",0.115074618364092,38,88
+"Diplopoda","Alpes","National pool","Humidity_preference",0.0925170068027211,21,14
+"Diplopoda","Alpes","National pool","Microhabitat",0.188276805654293,37,60
+"Diplopoda","Alpes","National pool","Motion_strategies",0.100569555233261,64,197
+"Diplopoda","Alpes","National pool","Overwintering_life_cycle_stadium",,2,
+"Diplopoda","Alpes","National pool","Reproduction_type",,7,5
+"Diplopoda","MC","GBIF documented pool","Diet",0.0819890713958511,37,59
+"Diplopoda","MC","GBIF documented pool","Humidity_preference",0.298894557823129,14,18
+"Diplopoda","MC","GBIF documented pool","Microhabitat",0.199831438271367,28,51
+"Diplopoda","MC","GBIF documented pool","Motion_strategies",0.10531549258822,45,121
+"Diplopoda","MC","GBIF documented pool","Overwintering_life_cycle_stadium",,1,1
+"Diplopoda","MC","GBIF documented pool","Reproduction_type",,6,3
+"Diplopoda","MC","National pool","Diet",0.0802116321779243,37,89
+"Diplopoda","MC","National pool","Humidity_preference",0.237585034013605,14,21
+"Diplopoda","MC","National pool","Microhabitat",0.193174859730282,28,69
+"Diplopoda","MC","National pool","Motion_strategies",0.124832451499118,45,216
+"Diplopoda","MC","National pool","Overwintering_life_cycle_stadium",,1,1
+"Diplopoda","MC","National pool","Reproduction_type",,6,6

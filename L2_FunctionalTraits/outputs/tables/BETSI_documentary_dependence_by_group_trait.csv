@@ -1,0 +1,995 @@
+"group","trait_name","domain","n_species_with_trait","n_source_labels","n_links","top_source_share","hill_q2","n_sourced_species"
+"Nematoda","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Nematoda","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Nematoda","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Nematoda","Body_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Female_body_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Male_body_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Body_width","Morphology",0,0,0,NA,NA,0
+"Nematoda","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Nematoda","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Nematoda","Body_shape","Morphology",0,0,0,NA,NA,0
+"Nematoda","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Nematoda","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Nematoda","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Nematoda","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Nematoda","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Nematoda","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Nematoda","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Nematoda","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Nematoda","Mouthpart_type","Morphology",0,0,0,NA,NA,0
+"Nematoda","Respiratory_organ_type","Morphology",0,0,0,NA,NA,0
+"Nematoda","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Nematoda","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Leg_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Nematoda","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Wing_development","Morphology",0,0,0,NA,NA,0
+"Nematoda","Integument","Morphology",0,0,0,NA,NA,0
+"Nematoda","Scales","Morphology",0,0,0,NA,NA,0
+"Nematoda","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Nematoda","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Nematoda","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Nematoda","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Nematoda","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Nematoda","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Nematoda","Circadian_activity_rhythm","Physiology",0,0,0,NA,NA,0
+"Nematoda","Clutch_size","Physiology",0,0,0,NA,NA,0
+"Nematoda","Reproduction_type","Physiology",0,0,0,NA,NA,0
+"Nematoda","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Nematoda","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Nematoda","Breeding","Phenology",0,0,0,NA,NA,0
+"Nematoda","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Nematoda","Parental_care","Behaviour",0,0,0,NA,NA,0
+"Nematoda","Motion_strategies","Behaviour",0,0,0,NA,NA,0
+"Nematoda","Diet","Behaviour",0,0,0,NA,NA,0
+"Nematoda","Foraging","Behaviour",0,0,0,NA,NA,0
+"Nematoda","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Nematoda","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Nematoda","Overwintering_life_cycle_stadium","Behaviour",0,0,0,NA,NA,0
+"Nematoda","Altitudinal_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Altitudinal_zone_preference","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Habitat","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Humidity_preference","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Microhabitat","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Calcareous_preferences","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Nematoda","Soil_texture","Ecological preferences",0,0,0,NA,NA,0
+"Oligochaeta","Body_diameter","Morphology",5,1,5,1,1,5
+"Oligochaeta","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Body_length","Morphology",66,4,81,1,1,66
+"Oligochaeta","Female_body_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Male_body_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Body_width","Morphology",65,3,75,1,1,65
+"Oligochaeta","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Body_shape","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Fresh_body_weight","Morphology",55,1,55,1,1,55
+"Oligochaeta","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Gizzard_extension","Morphology",59,1,59,1,1,59
+"Oligochaeta","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Mouthpart_type","Morphology",91,1,91,1,1,91
+"Oligochaeta","Respiratory_organ_type","Morphology",1,1,1,1,1,1
+"Oligochaeta","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Leg_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Wing_development","Morphology",91,1,91,1,1,91
+"Oligochaeta","Integument","Morphology",91,1,91,1,1,91
+"Oligochaeta","Scales","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Oligochaeta","Circadian_activity_rhythm","Physiology",0,0,0,NA,NA,0
+"Oligochaeta","Clutch_size","Physiology",0,0,0,NA,NA,0
+"Oligochaeta","Reproduction_type","Physiology",0,0,0,NA,NA,0
+"Oligochaeta","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Oligochaeta","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Oligochaeta","Breeding","Phenology",0,0,0,NA,NA,0
+"Oligochaeta","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Oligochaeta","Parental_care","Behaviour",0,0,0,NA,NA,0
+"Oligochaeta","Motion_strategies","Behaviour",91,1,91,1,1,91
+"Oligochaeta","Diet","Behaviour",2,3,3,1,1,2
+"Oligochaeta","Foraging","Behaviour",0,0,0,NA,NA,0
+"Oligochaeta","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Oligochaeta","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Oligochaeta","Overwintering_life_cycle_stadium","Behaviour",0,0,0,NA,NA,0
+"Oligochaeta","Altitudinal_distribution","Ecological preferences",41,1,41,1,1,41
+"Oligochaeta","Altitudinal_zone_preference","Ecological preferences",0,0,0,NA,NA,0
+"Oligochaeta","Habitat","Ecological preferences",51,5,69,1,1,51
+"Oligochaeta","Humidity_preference","Ecological preferences",3,1,3,1,1,3
+"Oligochaeta","Microhabitat","Ecological preferences",1,4,4,1,1,1
+"Oligochaeta","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Oligochaeta","Calcareous_preferences","Ecological preferences",0,0,0,NA,NA,0
+"Oligochaeta","Carbon","Ecological preferences",41,1,41,1,1,41
+"Oligochaeta","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Oligochaeta","Cn_ratio","Ecological preferences",59,1,59,1,1,59
+"Oligochaeta","Nitrogen","Ecological preferences",41,1,41,1,1,41
+"Oligochaeta","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Oligochaeta","Soil_ph_distribution","Ecological preferences",66,2,71,1,1,66
+"Oligochaeta","Soil_texture","Ecological preferences",2,1,2,1,1,2
+"Gastropoda","Body_diameter","Morphology",33,1,33,1,1,33
+"Gastropoda","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Body_length","Morphology",57,2,68,1,1,57
+"Gastropoda","Female_body_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Male_body_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Body_width","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Body_shape","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Mouthpart_type","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Respiratory_organ_type","Morphology",56,1,56,1,1,56
+"Gastropoda","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Leg_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Wing_development","Morphology",57,2,75,1,1,57
+"Gastropoda","Integument","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Scales","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Gastropoda","Circadian_activity_rhythm","Physiology",8,2,9,1,1,8
+"Gastropoda","Clutch_size","Physiology",16,1,16,1,1,16
+"Gastropoda","Reproduction_type","Physiology",0,0,0,NA,NA,0
+"Gastropoda","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Gastropoda","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Gastropoda","Breeding","Phenology",0,0,0,NA,NA,0
+"Gastropoda","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Gastropoda","Parental_care","Behaviour",0,0,0,NA,NA,0
+"Gastropoda","Motion_strategies","Behaviour",56,1,56,1,1,56
+"Gastropoda","Diet","Behaviour",14,3,15,1,1,14
+"Gastropoda","Foraging","Behaviour",0,0,0,NA,NA,0
+"Gastropoda","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Gastropoda","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Gastropoda","Overwintering_life_cycle_stadium","Behaviour",0,0,0,NA,NA,0
+"Gastropoda","Altitudinal_distribution","Ecological preferences",30,1,30,1,1,30
+"Gastropoda","Altitudinal_zone_preference","Ecological preferences",14,1,14,1,1,14
+"Gastropoda","Habitat","Ecological preferences",32,1,32,1,1,32
+"Gastropoda","Humidity_preference","Ecological preferences",23,1,23,1,1,23
+"Gastropoda","Microhabitat","Ecological preferences",27,1,27,1,1,27
+"Gastropoda","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Gastropoda","Calcareous_preferences","Ecological preferences",0,0,0,NA,NA,0
+"Gastropoda","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Gastropoda","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Gastropoda","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Gastropoda","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Gastropoda","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Gastropoda","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Gastropoda","Soil_texture","Ecological preferences",0,0,0,NA,NA,0
+"Collembola","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Collembola","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Collembola","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Collembola","Body_length","Morphology",1267,21,2519,1,1,1267
+"Collembola","Female_body_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Male_body_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Body_width","Morphology",0,0,0,NA,NA,0
+"Collembola","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Collembola","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Collembola","Body_shape","Morphology",462,16,528,1,1,462
+"Collembola","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Collembola","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Collembola","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Collembola","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Collembola","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Collembola","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Collembola","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Collembola","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Collembola","Mouthpart_type","Morphology",0,0,0,NA,NA,0
+"Collembola","Respiratory_organ_type","Morphology",0,0,0,NA,NA,0
+"Collembola","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Collembola","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Leg_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Furcula_length","Morphology",217,8,251,1,1,217
+"Collembola","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Collembola","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Wing_development","Morphology",1941,1,1941,1,1,1941
+"Collembola","Integument","Morphology",1941,1,1941,1,1,1941
+"Collembola","Scales","Morphology",197,1,197,1,1,197
+"Collembola","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Collembola","Postantennal_organ","Morphology",53,2,54,1,1,53
+"Collembola","Trichobotria","Morphology",5,1,5,1,1,5
+"Collembola","Collembola_maxnumber_visualorgan_class","Morphology",410,14,510,1,1,410
+"Collembola","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Collembola","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Collembola","Circadian_activity_rhythm","Physiology",0,0,0,NA,NA,0
+"Collembola","Clutch_size","Physiology",0,0,0,NA,NA,0
+"Collembola","Reproduction_type","Physiology",84,21,125,1,1,84
+"Collembola","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Collembola","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Collembola","Breeding","Phenology",0,0,0,NA,NA,0
+"Collembola","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Collembola","Parental_care","Behaviour",0,0,0,NA,NA,0
+"Collembola","Motion_strategies","Behaviour",0,0,0,NA,NA,0
+"Collembola","Diet","Behaviour",0,0,0,NA,NA,0
+"Collembola","Foraging","Behaviour",0,0,0,NA,NA,0
+"Collembola","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Collembola","Ecomorphosis","Behaviour",27,9,34,1,1,27
+"Collembola","Overwintering_life_cycle_stadium","Behaviour",0,0,0,NA,NA,0
+"Collembola","Altitudinal_distribution","Ecological preferences",44,1,44,1,1,44
+"Collembola","Altitudinal_zone_preference","Ecological preferences",0,0,0,NA,NA,0
+"Collembola","Habitat","Ecological preferences",172,12,276,1,1,172
+"Collembola","Humidity_preference","Ecological preferences",47,9,53,1,1,47
+"Collembola","Microhabitat","Ecological preferences",151,11,238,1,1,151
+"Collembola","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Collembola","Calcareous_preferences","Ecological preferences",0,0,0,NA,NA,0
+"Collembola","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Collembola","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Collembola","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Collembola","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Collembola","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Collembola","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Collembola","Soil_texture","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Acari","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Acari","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Acari","Body_length","Morphology",80,1,80,1,1,80
+"Acari","Female_body_length","Morphology",0,0,0,NA,NA,0
+"Acari","Male_body_length","Morphology",0,0,0,NA,NA,0
+"Acari","Body_width","Morphology",0,0,0,NA,NA,0
+"Acari","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Acari","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Acari","Body_shape","Morphology",0,0,0,NA,NA,0
+"Acari","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Acari","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Acari","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Acari","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Acari","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Acari","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Acari","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Acari","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Acari","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Acari","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Acari","Mouthpart_type","Morphology",0,0,0,NA,NA,0
+"Acari","Respiratory_organ_type","Morphology",0,0,0,NA,NA,0
+"Acari","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Acari","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Acari","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Acari","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Acari","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Acari","Leg_length","Morphology",0,0,0,NA,NA,0
+"Acari","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Acari","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Acari","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Acari","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Acari","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Acari","Wing_development","Morphology",0,0,0,NA,NA,0
+"Acari","Integument","Morphology",0,0,0,NA,NA,0
+"Acari","Scales","Morphology",0,0,0,NA,NA,0
+"Acari","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Acari","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Acari","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Acari","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Acari","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Acari","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Acari","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Acari","Circadian_activity_rhythm","Physiology",0,0,0,NA,NA,0
+"Acari","Clutch_size","Physiology",0,0,0,NA,NA,0
+"Acari","Reproduction_type","Physiology",45,1,45,1,1,45
+"Acari","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Acari","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Acari","Breeding","Phenology",0,0,0,NA,NA,0
+"Acari","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Acari","Parental_care","Behaviour",0,0,0,NA,NA,0
+"Acari","Motion_strategies","Behaviour",0,0,0,NA,NA,0
+"Acari","Diet","Behaviour",60,1,60,1,1,60
+"Acari","Foraging","Behaviour",0,0,0,NA,NA,0
+"Acari","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Acari","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Acari","Overwintering_life_cycle_stadium","Behaviour",0,0,0,NA,NA,0
+"Acari","Altitudinal_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Altitudinal_zone_preference","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Habitat","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Humidity_preference","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Microhabitat","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Calcareous_preferences","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Acari","Soil_texture","Ecological preferences",0,0,0,NA,NA,0
+"Araneae","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Araneae","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Araneae","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Araneae","Body_length","Morphology",2749,19,3622,1,1,2749
+"Araneae","Female_body_length","Morphology",2319,9,2569,1,1,2319
+"Araneae","Male_body_length","Morphology",2116,8,2225,1,1,2116
+"Araneae","Body_width","Morphology",97,1,97,1,1,97
+"Araneae","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Araneae","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Araneae","Body_shape","Morphology",0,0,0,NA,NA,0
+"Araneae","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Araneae","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Araneae","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Araneae","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Araneae","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Araneae","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Araneae","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Araneae","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Araneae","Mouthpart_type","Morphology",4509,1,4509,1,1,4509
+"Araneae","Respiratory_organ_type","Morphology",42,1,42,1,1,42
+"Araneae","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Araneae","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Metatibia_maximum_length","Morphology",103,1,103,1,1,103
+"Araneae","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Leg_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Araneae","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Wing_development","Morphology",4509,1,4509,1,1,4509
+"Araneae","Integument","Morphology",4509,1,4509,1,1,4509
+"Araneae","Scales","Morphology",0,0,0,NA,NA,0
+"Araneae","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Araneae","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Araneae","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Araneae","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Araneae","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Araneae","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Araneae","Circadian_activity_rhythm","Physiology",203,11,216,1,1,203
+"Araneae","Clutch_size","Physiology",1,1,1,1,1,1
+"Araneae","Reproduction_type","Physiology",43,1,43,1,1,43
+"Araneae","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Araneae","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Araneae","Breeding","Phenology",0,0,0,NA,NA,0
+"Araneae","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Araneae","Parental_care","Behaviour",37,9,40,1,1,37
+"Araneae","Motion_strategies","Behaviour",461,10,866,1,1,461
+"Araneae","Diet","Behaviour",4509,10,4590,1,1,4509
+"Araneae","Foraging","Behaviour",683,21,1143,1,1,683
+"Araneae","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Araneae","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Araneae","Overwintering_life_cycle_stadium","Behaviour",2,2,2,1,1,2
+"Araneae","Altitudinal_distribution","Ecological preferences",771,106,949,1,1,771
+"Araneae","Altitudinal_zone_preference","Ecological preferences",34,4,34,1,1,34
+"Araneae","Habitat","Ecological preferences",939,366,7229,1,1,939
+"Araneae","Humidity_preference","Ecological preferences",460,107,1335,1,1,460
+"Araneae","Microhabitat","Ecological preferences",885,220,3418,1,1,885
+"Araneae","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Araneae","Calcareous_preferences","Ecological preferences",213,28,268,1,1,213
+"Araneae","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Araneae","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Araneae","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Araneae","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Araneae","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Araneae","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Araneae","Soil_texture","Ecological preferences",278,82,583,1,1,278
+"Other arachnids","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Body_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Female_body_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Male_body_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Body_width","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Body_shape","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Mouthpart_type","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Respiratory_organ_type","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Leg_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Wing_development","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Integument","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Scales","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Other arachnids","Circadian_activity_rhythm","Physiology",1,1,1,1,1,1
+"Other arachnids","Clutch_size","Physiology",0,0,0,NA,NA,0
+"Other arachnids","Reproduction_type","Physiology",0,0,0,NA,NA,0
+"Other arachnids","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Other arachnids","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Other arachnids","Breeding","Phenology",0,0,0,NA,NA,0
+"Other arachnids","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Other arachnids","Parental_care","Behaviour",0,0,0,NA,NA,0
+"Other arachnids","Motion_strategies","Behaviour",2,1,2,1,1,2
+"Other arachnids","Diet","Behaviour",3,1,3,1,1,3
+"Other arachnids","Foraging","Behaviour",0,0,0,NA,NA,0
+"Other arachnids","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Other arachnids","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Other arachnids","Overwintering_life_cycle_stadium","Behaviour",0,0,0,NA,NA,0
+"Other arachnids","Altitudinal_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Other arachnids","Altitudinal_zone_preference","Ecological preferences",0,0,0,NA,NA,0
+"Other arachnids","Habitat","Ecological preferences",4,1,4,1,1,4
+"Other arachnids","Humidity_preference","Ecological preferences",2,1,2,1,1,2
+"Other arachnids","Microhabitat","Ecological preferences",12,1,12,1,1,12
+"Other arachnids","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Other arachnids","Calcareous_preferences","Ecological preferences",1,1,1,1,1,1
+"Other arachnids","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Other arachnids","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Other arachnids","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Other arachnids","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Other arachnids","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Other arachnids","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Other arachnids","Soil_texture","Ecological preferences",0,0,0,NA,NA,0
+"Isopoda","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Isopoda","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Isopoda","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Isopoda","Body_length","Morphology",331,65,634,1,1,331
+"Isopoda","Female_body_length","Morphology",104,29,118,1,1,104
+"Isopoda","Male_body_length","Morphology",106,30,119,1,1,106
+"Isopoda","Body_width","Morphology",126,30,161,1,1,126
+"Isopoda","Female_body_width","Morphology",39,16,42,1,1,39
+"Isopoda","Male_body_width","Morphology",34,18,37,1,1,34
+"Isopoda","Body_shape","Morphology",3,2,3,1,1,3
+"Isopoda","Dry_body_weight","Morphology",1,1,1,1,1,1
+"Isopoda","Fresh_body_weight","Morphology",2,1,2,1,1,2
+"Isopoda","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Isopoda","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Isopoda","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Isopoda","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Isopoda","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Isopoda","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Isopoda","Mouthpart_type","Morphology",1151,2,1151,1,1,1151
+"Isopoda","Respiratory_organ_type","Morphology",4,2,4,1,1,4
+"Isopoda","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Isopoda","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Leg_length","Morphology",10,1,10,1,1,10
+"Isopoda","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Isopoda","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Wing_development","Morphology",1156,1,1156,1,1,1156
+"Isopoda","Integument","Morphology",1151,1,1151,1,1,1151
+"Isopoda","Scales","Morphology",0,0,0,NA,NA,0
+"Isopoda","Antenna_categorical_length","Morphology",15,5,17,1,1,15
+"Isopoda","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Isopoda","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Isopoda","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Isopoda","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Isopoda","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Isopoda","Max_number_of_visual_organs","Morphology",230,28,264,1,1,230
+"Isopoda","Circadian_activity_rhythm","Physiology",16,10,24,1,1,16
+"Isopoda","Clutch_size","Physiology",36,6,52,1,1,36
+"Isopoda","Reproduction_type","Physiology",6,6,8,1,1,6
+"Isopoda","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Isopoda","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Isopoda","Breeding","Phenology",0,0,0,NA,NA,0
+"Isopoda","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Isopoda","Parental_care","Behaviour",0,0,0,NA,NA,0
+"Isopoda","Motion_strategies","Behaviour",1127,8,1159,1,1,1127
+"Isopoda","Diet","Behaviour",962,11,977,1,1,962
+"Isopoda","Foraging","Behaviour",0,0,0,NA,NA,0
+"Isopoda","Conglobation","Behaviour",280,17,293,1,1,280
+"Isopoda","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Isopoda","Overwintering_life_cycle_stadium","Behaviour",0,0,0,NA,NA,0
+"Isopoda","Altitudinal_distribution","Ecological preferences",91,26,107,1,1,91
+"Isopoda","Altitudinal_zone_preference","Ecological preferences",53,19,66,1,1,53
+"Isopoda","Habitat","Ecological preferences",331,129,664,1,1,331
+"Isopoda","Humidity_preference","Ecological preferences",115,53,194,1,1,115
+"Isopoda","Microhabitat","Ecological preferences",195,74,357,1,1,195
+"Isopoda","Humus_form","Ecological preferences",6,1,6,1,1,6
+"Isopoda","Calcareous_preferences","Ecological preferences",36,16,48,1,1,36
+"Isopoda","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Isopoda","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Isopoda","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Isopoda","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Isopoda","Soil_pH_range","Ecological preferences",4,3,5,1,1,4
+"Isopoda","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Isopoda","Soil_texture","Ecological preferences",39,20,53,1,1,39
+"Chilopoda","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Body_length","Morphology",134,33,326,1,1,134
+"Chilopoda","Female_body_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Male_body_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Body_width","Morphology",49,4,71,1,1,49
+"Chilopoda","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Body_shape","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Mouthpart_type","Morphology",478,3,485,1,1,478
+"Chilopoda","Respiratory_organ_type","Morphology",478,3,482,1,1,478
+"Chilopoda","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Leg_length","Morphology",33,2,34,1,1,33
+"Chilopoda","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Wing_development","Morphology",478,3,481,1,1,478
+"Chilopoda","Integument","Morphology",478,1,478,1,1,478
+"Chilopoda","Scales","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Antenna_categorical_length","Morphology",13,7,15,1,1,13
+"Chilopoda","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Chilopoda","Max_number_of_visual_organs","Morphology",62,5,74,1,1,62
+"Chilopoda","Circadian_activity_rhythm","Physiology",43,3,43,1,1,43
+"Chilopoda","Clutch_size","Physiology",0,0,0,NA,NA,0
+"Chilopoda","Reproduction_type","Physiology",18,6,25,1,1,18
+"Chilopoda","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Chilopoda","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Chilopoda","Breeding","Phenology",0,0,0,NA,NA,0
+"Chilopoda","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Chilopoda","Parental_care","Behaviour",1,1,1,1,1,1
+"Chilopoda","Motion_strategies","Behaviour",478,3,642,1,1,478
+"Chilopoda","Diet","Behaviour",478,6,499,1,1,478
+"Chilopoda","Foraging","Behaviour",1,2,2,1,1,1
+"Chilopoda","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Chilopoda","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Chilopoda","Overwintering_life_cycle_stadium","Behaviour",0,0,0,NA,NA,0
+"Chilopoda","Altitudinal_distribution","Ecological preferences",91,10,149,1,1,91
+"Chilopoda","Altitudinal_zone_preference","Ecological preferences",37,7,38,1,1,37
+"Chilopoda","Habitat","Ecological preferences",120,31,294,1,1,120
+"Chilopoda","Humidity_preference","Ecological preferences",27,8,43,1,1,27
+"Chilopoda","Microhabitat","Ecological preferences",65,27,125,1,1,65
+"Chilopoda","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Chilopoda","Calcareous_preferences","Ecological preferences",9,4,12,1,1,9
+"Chilopoda","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Chilopoda","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Chilopoda","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Chilopoda","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Chilopoda","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Chilopoda","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Chilopoda","Soil_texture","Ecological preferences",15,2,18,1,1,15
+"Diplopoda","Body_diameter","Morphology",58,6,64,1,1,58
+"Diplopoda","Female_body_diameter","Morphology",28,2,28,1,1,28
+"Diplopoda","Male_body_diameter","Morphology",28,2,28,1,1,28
+"Diplopoda","Body_length","Morphology",336,59,500,1,1,336
+"Diplopoda","Female_body_length","Morphology",145,24,170,1,1,145
+"Diplopoda","Male_body_length","Morphology",147,25,172,1,1,147
+"Diplopoda","Body_width","Morphology",119,20,153,1,1,119
+"Diplopoda","Female_body_width","Morphology",85,9,89,1,1,85
+"Diplopoda","Male_body_width","Morphology",89,10,93,1,1,89
+"Diplopoda","Body_shape","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Mouthpart_type","Morphology",1508,3,1510,1,1,1508
+"Diplopoda","Respiratory_organ_type","Morphology",1529,3,1532,1,1,1529
+"Diplopoda","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Leg_length","Morphology",16,2,16,1,1,16
+"Diplopoda","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Wing_development","Morphology",1529,1,1529,1,1,1529
+"Diplopoda","Integument","Morphology",1529,1,1529,1,1,1529
+"Diplopoda","Scales","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Diplopoda","Max_number_of_visual_organs","Morphology",16,8,18,1,1,16
+"Diplopoda","Circadian_activity_rhythm","Physiology",5,2,5,1,1,5
+"Diplopoda","Clutch_size","Physiology",4,4,4,1,1,4
+"Diplopoda","Reproduction_type","Physiology",18,13,34,1,1,18
+"Diplopoda","Adult_activity","Phenology",1,1,1,1,1,1
+"Diplopoda","Adult_activity_medium","Phenology",1,0,0,NA,NA,0
+"Diplopoda","Breeding","Phenology",0,0,0,NA,NA,0
+"Diplopoda","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Diplopoda","Parental_care","Behaviour",1,1,1,1,1,1
+"Diplopoda","Motion_strategies","Behaviour",1529,23,1621,1,1,1529
+"Diplopoda","Diet","Behaviour",153,23,177,1,1,153
+"Diplopoda","Foraging","Behaviour",0,0,0,NA,NA,0
+"Diplopoda","Conglobation","Behaviour",213,1,213,1,1,213
+"Diplopoda","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Diplopoda","Overwintering_life_cycle_stadium","Behaviour",2,1,2,1,1,2
+"Diplopoda","Altitudinal_distribution","Ecological preferences",275,29,337,1,1,275
+"Diplopoda","Altitudinal_zone_preference","Ecological preferences",134,20,142,1,1,134
+"Diplopoda","Habitat","Ecological preferences",507,128,1042,1,1,507
+"Diplopoda","Humidity_preference","Ecological preferences",86,23,137,1,1,86
+"Diplopoda","Microhabitat","Ecological preferences",335,50,487,1,1,335
+"Diplopoda","Humus_form","Ecological preferences",11,4,12,1,1,11
+"Diplopoda","Calcareous_preferences","Ecological preferences",74,25,129,1,1,74
+"Diplopoda","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Diplopoda","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Diplopoda","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Diplopoda","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Diplopoda","Soil_pH_range","Ecological preferences",16,9,20,1,1,16
+"Diplopoda","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Diplopoda","Soil_texture","Ecological preferences",47,13,68,1,1,47
+"Coleoptera","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Body_length","Morphology",758,86,1146,1,1,758
+"Coleoptera","Female_body_length","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Male_body_length","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Body_width","Morphology",48,3,48,1,1,48
+"Coleoptera","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Body_shape","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Fresh_body_weight","Morphology",41,2,46,1,1,41
+"Coleoptera","Maximum_width_of_the_head","Morphology",1,1,1,1,1,1
+"Coleoptera","Maximum_depth_of_the_pronotum","Morphology",1,1,1,1,1,1
+"Coleoptera","Maximum_width_of_the_pronotum","Morphology",1,1,1,1,1,1
+"Coleoptera","Pronotum_length","Morphology",16,1,16,1,1,16
+"Coleoptera","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Mandible_height","Morphology",16,1,16,1,1,16
+"Coleoptera","Mandible_length","Morphology",16,1,16,1,1,16
+"Coleoptera","Mandible_width","Morphology",16,1,16,1,1,16
+"Coleoptera","Mouthpart_type","Morphology",12196,3,12235,1,1,12196
+"Coleoptera","Respiratory_organ_type","Morphology",130,3,130,1,1,130
+"Coleoptera","Metafemora_maximum_length","Morphology",57,2,59,1,1,57
+"Coleoptera","Metafemora_maximum_width","Morphology",16,1,16,1,1,16
+"Coleoptera","Metarsi_maximum_length","Morphology",1,1,1,1,1,1
+"Coleoptera","Metatibia_maximum_length","Morphology",16,1,16,1,1,16
+"Coleoptera","Trochanter_maximum_length","Morphology",16,1,16,1,1,16
+"Coleoptera","Leg_length","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Costal_wing_nervure_length","Morphology",16,1,16,1,1,16
+"Coleoptera","Elytra_length","Morphology",16,1,16,1,1,16
+"Coleoptera","Maximum_width_of_the_elytra","Morphology",1,1,1,1,1,1
+"Coleoptera","Radial_wing_nervure_length","Morphology",16,1,16,1,1,16
+"Coleoptera","Wing_development","Morphology",313,43,668,1,1,313
+"Coleoptera","Integument","Morphology",20980,2,20983,1,1,20980
+"Coleoptera","Scales","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Antenna_length","Morphology",1,1,1,1,1,1
+"Coleoptera","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Eye_diameter","Morphology",1,1,1,1,1,1
+"Coleoptera","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Coleoptera","Circadian_activity_rhythm","Physiology",99,33,169,1,1,99
+"Coleoptera","Clutch_size","Physiology",14,12,20,1,1,14
+"Coleoptera","Reproduction_type","Physiology",77,13,84,1,1,77
+"Coleoptera","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Coleoptera","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Coleoptera","Breeding","Phenology",39,14,65,1,1,39
+"Coleoptera","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Coleoptera","Parental_care","Behaviour",3,3,3,1,1,3
+"Coleoptera","Motion_strategies","Behaviour",12218,42,12781,1,1,12218
+"Coleoptera","Diet","Behaviour",440,652,1761,1,1,440
+"Coleoptera","Foraging","Behaviour",15,8,16,1,1,15
+"Coleoptera","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Coleoptera","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Coleoptera","Overwintering_life_cycle_stadium","Behaviour",88,18,121,1,1,88
+"Coleoptera","Altitudinal_distribution","Ecological preferences",56,9,59,1,1,56
+"Coleoptera","Altitudinal_zone_preference","Ecological preferences",88,37,117,1,1,88
+"Coleoptera","Habitat","Ecological preferences",296,128,520,1,1,296
+"Coleoptera","Humidity_preference","Ecological preferences",187,39,226,1,1,187
+"Coleoptera","Microhabitat","Ecological preferences",153,93,215,1,1,153
+"Coleoptera","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Coleoptera","Calcareous_preferences","Ecological preferences",12,2,12,1,1,12
+"Coleoptera","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Coleoptera","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Coleoptera","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Coleoptera","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Coleoptera","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Coleoptera","Soil_ph_distribution","Ecological preferences",1,1,1,1,1,1
+"Coleoptera","Soil_texture","Ecological preferences",47,9,55,1,1,47
+"Hymenoptera","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Body_length","Morphology",103,3,105,1,1,103
+"Hymenoptera","Female_body_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Male_body_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Body_width","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Body_shape","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Mouthpart_type","Morphology",83,1,83,1,1,83
+"Hymenoptera","Respiratory_organ_type","Morphology",3,1,3,1,1,3
+"Hymenoptera","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Leg_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Wing_development","Morphology",2,1,2,1,1,2
+"Hymenoptera","Integument","Morphology",637,1,637,1,1,637
+"Hymenoptera","Scales","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Hymenoptera","Circadian_activity_rhythm","Physiology",0,0,0,NA,NA,0
+"Hymenoptera","Clutch_size","Physiology",0,0,0,NA,NA,0
+"Hymenoptera","Reproduction_type","Physiology",1,1,1,1,1,1
+"Hymenoptera","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Hymenoptera","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Hymenoptera","Breeding","Phenology",0,0,0,NA,NA,0
+"Hymenoptera","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Hymenoptera","Parental_care","Behaviour",0,0,0,NA,NA,0
+"Hymenoptera","Motion_strategies","Behaviour",637,2,638,1,1,637
+"Hymenoptera","Diet","Behaviour",87,6,92,1,1,87
+"Hymenoptera","Foraging","Behaviour",0,0,0,NA,NA,0
+"Hymenoptera","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Hymenoptera","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Hymenoptera","Overwintering_life_cycle_stadium","Behaviour",0,0,0,NA,NA,0
+"Hymenoptera","Altitudinal_distribution","Ecological preferences",50,1,50,1,1,50
+"Hymenoptera","Altitudinal_zone_preference","Ecological preferences",44,1,44,1,1,44
+"Hymenoptera","Habitat","Ecological preferences",89,6,91,1,1,89
+"Hymenoptera","Humidity_preference","Ecological preferences",19,2,19,1,1,19
+"Hymenoptera","Microhabitat","Ecological preferences",104,6,109,1,1,104
+"Hymenoptera","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Hymenoptera","Calcareous_preferences","Ecological preferences",9,1,9,1,1,9
+"Hymenoptera","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Hymenoptera","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Hymenoptera","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Hymenoptera","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Hymenoptera","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Hymenoptera","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Hymenoptera","Soil_texture","Ecological preferences",20,1,20,1,1,20
+"Other insects","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Other insects","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Other insects","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Other insects","Body_length","Morphology",183,6,277,1,1,183
+"Other insects","Female_body_length","Morphology",102,3,114,1,1,102
+"Other insects","Male_body_length","Morphology",102,3,114,1,1,102
+"Other insects","Body_width","Morphology",0,0,0,NA,NA,0
+"Other insects","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Other insects","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Other insects","Body_shape","Morphology",0,0,0,NA,NA,0
+"Other insects","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Other insects","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Other insects","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Other insects","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Other insects","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Other insects","Pronotum_length","Morphology",143,2,177,1,1,143
+"Other insects","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Other insects","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Other insects","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Other insects","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Other insects","Mouthpart_type","Morphology",168,3,168,1,1,168
+"Other insects","Respiratory_organ_type","Morphology",1118,2,1118,1,1,1118
+"Other insects","Metafemora_maximum_length","Morphology",144,2,160,1,1,144
+"Other insects","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Other insects","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other insects","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other insects","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other insects","Leg_length","Morphology",0,0,0,NA,NA,0
+"Other insects","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Other insects","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Other insects","Elytra_length","Morphology",136,2,181,1,1,136
+"Other insects","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Other insects","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Other insects","Wing_development","Morphology",104,5,104,1,1,104
+"Other insects","Integument","Morphology",1131,1,1131,1,1,1131
+"Other insects","Scales","Morphology",0,0,0,NA,NA,0
+"Other insects","Antenna_categorical_length","Morphology",2,1,2,1,1,2
+"Other insects","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Other insects","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Other insects","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Other insects","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Other insects","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Other insects","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Other insects","Circadian_activity_rhythm","Physiology",73,5,74,1,1,73
+"Other insects","Clutch_size","Physiology",27,5,29,1,1,27
+"Other insects","Reproduction_type","Physiology",32,3,33,1,1,32
+"Other insects","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Other insects","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Other insects","Breeding","Phenology",0,0,0,NA,NA,0
+"Other insects","Mating_strategy","Behaviour",36,2,36,1,1,36
+"Other insects","Parental_care","Behaviour",14,3,16,1,1,14
+"Other insects","Motion_strategies","Behaviour",175,4,180,1,1,175
+"Other insects","Diet","Behaviour",255,8,281,1,1,255
+"Other insects","Foraging","Behaviour",1,1,1,1,1,1
+"Other insects","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Other insects","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Other insects","Overwintering_life_cycle_stadium","Behaviour",5,2,6,1,1,5
+"Other insects","Altitudinal_distribution","Ecological preferences",31,3,34,1,1,31
+"Other insects","Altitudinal_zone_preference","Ecological preferences",34,4,36,1,1,34
+"Other insects","Habitat","Ecological preferences",112,6,121,1,1,112
+"Other insects","Humidity_preference","Ecological preferences",62,4,68,1,1,62
+"Other insects","Microhabitat","Ecological preferences",160,6,169,1,1,160
+"Other insects","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Other insects","Calcareous_preferences","Ecological preferences",0,0,0,NA,NA,0
+"Other insects","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Other insects","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Other insects","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Other insects","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Other insects","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Other insects","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Other insects","Soil_texture","Ecological preferences",8,3,11,1,1,8
+"Other taxa","Body_diameter","Morphology",0,0,0,NA,NA,0
+"Other taxa","Female_body_diameter","Morphology",0,0,0,NA,NA,0
+"Other taxa","Male_body_diameter","Morphology",0,0,0,NA,NA,0
+"Other taxa","Body_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Female_body_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Male_body_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Body_width","Morphology",0,0,0,NA,NA,0
+"Other taxa","Female_body_width","Morphology",0,0,0,NA,NA,0
+"Other taxa","Male_body_width","Morphology",0,0,0,NA,NA,0
+"Other taxa","Body_shape","Morphology",0,0,0,NA,NA,0
+"Other taxa","Dry_body_weight","Morphology",0,0,0,NA,NA,0
+"Other taxa","Fresh_body_weight","Morphology",0,0,0,NA,NA,0
+"Other taxa","Maximum_width_of_the_head","Morphology",0,0,0,NA,NA,0
+"Other taxa","Maximum_depth_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Other taxa","Maximum_width_of_the_pronotum","Morphology",0,0,0,NA,NA,0
+"Other taxa","Pronotum_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Gizzard_extension","Morphology",0,0,0,NA,NA,0
+"Other taxa","Mandible_height","Morphology",0,0,0,NA,NA,0
+"Other taxa","Mandible_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Mandible_width","Morphology",0,0,0,NA,NA,0
+"Other taxa","Mouthpart_type","Morphology",0,0,0,NA,NA,0
+"Other taxa","Respiratory_organ_type","Morphology",0,0,0,NA,NA,0
+"Other taxa","Metafemora_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Metafemora_maximum_width","Morphology",0,0,0,NA,NA,0
+"Other taxa","Metarsi_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Metatibia_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Trochanter_maximum_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Leg_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Furcula_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Costal_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Elytra_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Maximum_width_of_the_elytra","Morphology",0,0,0,NA,NA,0
+"Other taxa","Radial_wing_nervure_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Wing_development","Morphology",0,0,0,NA,NA,0
+"Other taxa","Integument","Morphology",0,0,0,NA,NA,0
+"Other taxa","Scales","Morphology",0,0,0,NA,NA,0
+"Other taxa","Antenna_categorical_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Antenna_length","Morphology",0,0,0,NA,NA,0
+"Other taxa","Postantennal_organ","Morphology",0,0,0,NA,NA,0
+"Other taxa","Trichobotria","Morphology",0,0,0,NA,NA,0
+"Other taxa","Collembola_maxnumber_visualorgan_class","Morphology",0,0,0,NA,NA,0
+"Other taxa","Eye_diameter","Morphology",0,0,0,NA,NA,0
+"Other taxa","Max_number_of_visual_organs","Morphology",0,0,0,NA,NA,0
+"Other taxa","Circadian_activity_rhythm","Physiology",0,0,0,NA,NA,0
+"Other taxa","Clutch_size","Physiology",0,0,0,NA,NA,0
+"Other taxa","Reproduction_type","Physiology",0,0,0,NA,NA,0
+"Other taxa","Adult_activity","Phenology",0,0,0,NA,NA,0
+"Other taxa","Adult_activity_medium","Phenology",0,0,0,NA,NA,0
+"Other taxa","Breeding","Phenology",0,0,0,NA,NA,0
+"Other taxa","Mating_strategy","Behaviour",0,0,0,NA,NA,0
+"Other taxa","Parental_care","Behaviour",0,0,0,NA,NA,0
+"Other taxa","Motion_strategies","Behaviour",0,0,0,NA,NA,0
+"Other taxa","Diet","Behaviour",0,0,0,NA,NA,0
+"Other taxa","Foraging","Behaviour",0,0,0,NA,NA,0
+"Other taxa","Conglobation","Behaviour",0,0,0,NA,NA,0
+"Other taxa","Ecomorphosis","Behaviour",0,0,0,NA,NA,0
+"Other taxa","Overwintering_life_cycle_stadium","Behaviour",0,0,0,NA,NA,0
+"Other taxa","Altitudinal_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Altitudinal_zone_preference","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Habitat","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Humidity_preference","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Microhabitat","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Humus_form","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Calcareous_preferences","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Carbon","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Carbonates","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Cn_ratio","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Nitrogen","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Soil_pH_range","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Soil_ph_distribution","Ecological preferences",0,0,0,NA,NA,0
+"Other taxa","Soil_texture","Ecological preferences",0,0,0,NA,NA,0

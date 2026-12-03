@@ -1,0 +1,218 @@
+"group","trait_name","attribute","raw","coded","n_species"
+"Araneae","Wing_development","Apterous","Aptere","3",1595
+"Carabidae","Wing_development","Macropterous","macropterous","3",48
+"Carabidae","Wing_development","Macropterous","Ailé","3",36
+"Carabidae","Wing_development","Macropterous","ailé","3",36
+"Carabidae","Wing_development","Macropterous","flying","3",34
+"Carabidae","Wing_development","Macropterous","Winged","3",30
+"Carabidae","Wing_development","Macropterous","polymorphic macropterous","3",26
+"Carabidae","Wing_development","Macropterous","macrottera","3",24
+"Carabidae","Wing_development","Macropterous","Macropterous","3",23
+"Carabidae","Wing_development","Macropterous","monomorphic macropterous","3",21
+"Carabidae","Wing_development","Apterous","Microttero","3",18
+"Carabidae","Wing_development","Brachypterous","Dimorphic","2",16
+"Carabidae","Wing_development","Macropterous","Dimorphic","2",16
+"Carabidae","Wing_development","Macropterous","macropterous, observed in flight","3",15
+"Carabidae","Wing_development","Brachypterous","Brachypterous","3",14
+"Carabidae","Wing_development","Apterous","no wings","3",12
+"Carabidae","Wing_development","Brachypterous","di(ploy)morphic wings","3",7
+"Carabidae","Wing_development","Macropterous","di(ploy)morphic wings","3",7
+"Carabidae","Wing_development","Brachypterous","dimorphic","2",6
+"Carabidae","Wing_development","Macropterous","dimorphic","2",6
+"Carabidae","Wing_development","Apterous","Aptères","3",5
+"Carabidae","Wing_development","Brachypterous","Dimorphic","3",5
+"Carabidae","Wing_development","Macropterous","Dimorphic","3",5
+"Carabidae","Wing_development","Macropterous","Wings fully developed and certainly functional. Flight observations absent however.","3",5
+"Carabidae","Wing_development","Macropterous","Wings fully developed.","3",4
+"Carabidae","Wing_development","Apterous","apterous or brachypterous","3",3
+"Carabidae","Wing_development","Apterous","aptère","3",3
+"Carabidae","Wing_development","Brachypterous","apterous or brachypterous","3",3
+"Carabidae","Wing_development","Brachypterous","brachypterous","3",3
+"Carabidae","Wing_development","Brachypterous","brachypterous, rarely macropterous","3",3
+"Carabidae","Wing_development","Macropterous","Wings fully developed","3",3
+"Carabidae","Wing_development","Macropterous","brachypterous, rarely macropterous","1",3
+"Carabidae","Wing_development","Brachypterous","Hind-wings quite rudimentary","3",2
+"Carabidae","Wing_development","Brachypterous","Wings dimorphic","2",2
+"Carabidae","Wing_development","Brachypterous","Wings very short, elytra fused along the suture.","3",2
+"Carabidae","Wing_development","Macropterous","It is winged","3",2
+"Carabidae","Wing_development","Macropterous","Wing full","3",2
+"Carabidae","Wing_development","Macropterous","Wings always fully developed. Excellent flyers","3",2
+"Carabidae","Wing_development","Macropterous","Wings dimorphic","2",2
+"Carabidae","Wing_development","Macropterous","Wings full","3",2
+"Carabidae","Wing_development","Macropterous","Wings fully developed. Spontaneous flight observed","3",2
+"Carabidae","Wing_development","Macropterous","espèce ailée","3",2
+"Carabidae","Wing_development","Macropterous","macroptere","3",2
+"Carabidae","Wing_development","Macropterous","macroptère","3",2
+"Carabidae","Wing_development","Macropterous","probably winged","3",2
+"Carabidae","Wing_development","Apterous","A wingless species","3",1
+"Carabidae","Wing_development","Apterous","Ailés mais au dessus de 1500m des individus sont aptères","3",1
+"Carabidae","Wing_development","Apterous","Aptérisme exceptionnel","1",1
+"Carabidae","Wing_development","Apterous","Brachypterous individuals dominate, but both macropterous and apterous specimens occur, very rarely observed in flight","1",1
+"Carabidae","Wing_development","Apterous","Espèces aptères de mœurs fouisseuses","3",1
+"Carabidae","Wing_development","Apterous","Wingless","3",1
+"Carabidae","Wing_development","Apterous","Wings always totally reduced","3",1
+"Carabidae","Wing_development","Apterous","Wings completely stunted","3",1
+"Carabidae","Wing_development","Apterous","apteres","3",1
+"Carabidae","Wing_development","Apterous","espèce aptère","3",1
+"Carabidae","Wing_development","Apterous","généralement aptère","3",1
+"Carabidae","Wing_development","Apterous","souvent aptère ou brachyptère","3",1
+"Carabidae","Wing_development","Brachypterous","Aptérisme exceptionnel","3",1
+"Carabidae","Wing_development","Brachypterous","Brachypterous individuals dominate, but both macropterous and apterous specimens occur, very rarely observed in flight","3",1
+"Carabidae","Wing_development","Brachypterous","Brachypterous specimens prevails","3",1
+"Carabidae","Wing_development","Brachypterous","Brachypterous, rarely macropterous, or with reduced wings","3",1
+"Carabidae","Wing_development","Brachypterous","Dans les populations des milieux agricoles du Centre de la France, on observe 89,5% d'individus macroptères","1",1
+"Carabidae","Wing_development","Brachypterous","Forme typique brachyptère, rarement macroptère","3",1
+"Carabidae","Wing_development","Brachypterous","In Iceland, macroptery and brachyptery varied geographically between < 1-28 % and 14-43 %, respectively","2",1
+"Carabidae","Wing_development","Brachypterous","It is wing-dimorphic in Europe but flight is unknownin Britain","3",1
+"Carabidae","Wing_development","Brachypterous","LTZ (1847-1852, p. 204) wrote: wings more or less reduced, rarely longer than the elytra;","3",1
+"Carabidae","Wing_development","Brachypterous","Macropterous, observered in flight, also brachypetrous","2",1
+"Carabidae","Wing_development","Brachypterous","Mostly brachypteous, but also macropterous and observed in flight","3",1
+"Carabidae","Wing_development","Brachypterous","The populations in northern Central Europe contain high proportions of macropterous individuals, whereas populations on the Scandinavian Peninsula are entirely brachypterous","3",1
+"Carabidae","Wing_development","Brachypterous","The wings are reduced","3",1
+"Carabidae","Wing_development","Brachypterous","Wing dimorphic","2",1
+"Carabidae","Wing_development","Brachypterous","Wing dimorphism evident","3",1
+"Carabidae","Wing_development","Brachypterous","Wing dimorphism evident and both forms frequently occur in our region.","3",1
+"Carabidae","Wing_development","Brachypterous","Wing dimorphism evident, more correctly polymorphism","2",1
+"Carabidae","Wing_development","Brachypterous","Wing dimorphism evident.","3",1
+"Carabidae","Wing_development","Brachypterous","Wing dimorphism evident. In brachypterous specimens the wings are reduced to a scale equal to about one-third the length of an elytron. Fully winged specimens are capable of flight;","3",1
+"Carabidae","Wing_development","Brachypterous","Wing dimorphism evident. In brachypterous specimens the wings are reduced to an extremely small rudiment that is macroscopically barely visible. The macropterous form is fully winged and certainly capable of flight.","2",1
+"Carabidae","Wing_development","Brachypterous","Wing dimorphism evident. Macropterous individuals are certainly capable of flight, although there is no corroborative data.","3",1
+"Carabidae","Wing_development","Brachypterous","Wing dimorphism evident. Macropterous specimens are fully winged and certainly capable of flight; however, flight observations absent to date.","2",1
+"Carabidae","Wing_development","Brachypterous","Wing dimorphism evident. Wing rudiment of the brachypterous form devoid of an apical reflexed part and not even half the length of an elytron. Macropterous form fully winged and capable of flight.","2",1
+"Carabidae","Wing_development","Brachypterous","Winged individuals can occur, but only very rarely","4",1
+"Carabidae","Wing_development","Brachypterous","Wingless species","3",1
+"Carabidae","Wing_development","Brachypterous","Wings (in Swedish specimens) with reflexed apical part, but at most only slightly longer and not as broad as an elytron. It is possible that macropterous individuals occur in other regions; in our region the species is evidently flightless.","3",1
+"Carabidae","Wing_development","Brachypterous","Wings always completely rudimentary.","3",1
+"Carabidae","Wing_development","Brachypterous","Wings always completely stunted","3",1
+"Carabidae","Wing_development","Brachypterous","Wings always reduced, with rudiment n ot surpassing second abdominal t ergite","3",1
+"Carabidae","Wing_development","Brachypterous","Wings constantly stunted (among others, LTZ 1847-1852, p. 151); the rudiment forms an oval scale equal to only one-fifth the length of an elytron","3",1
+"Carabidae","Wing_development","Brachypterous","Wings reduced into a tiny scale","3",1
+"Carabidae","Wing_development","Brachypterous","Wings somewhat reduced, though with reflexed apex","3",1
+"Carabidae","Wing_development","Brachypterous","Wings usually quite rudimentary","3",1
+"Carabidae","Wing_development","Brachypterous","ailé, parfois aptère au dessus de 1300 m","2",1
+"Carabidae","Wing_development","Brachypterous","aptère","3",1
+"Carabidae","Wing_development","Brachypterous","both brachypterous and macropterous, observed in flight","2",1
+"Carabidae","Wing_development","Brachypterous","brachypetrous, rarely macropterous","3",1
+"Carabidae","Wing_development","Brachypterous","brachypterous, less frequently macropterous","3",1
+"Carabidae","Wing_development","Brachypterous","brachypterous, rarely macropterous (in mountains)","3",1
+"Carabidae","Wing_development","Brachypterous","brachyptère","3",1
+"Carabidae","Wing_development","Brachypterous","dimorphic","3",1
+"Carabidae","Wing_development","Brachypterous","dimorphique","2",1
+"Carabidae","Wing_development","Brachypterous","en juin","2",1
+"Carabidae","Wing_development","Brachypterous","généralement ailé","2",1
+"Carabidae","Wing_development","Brachypterous","macropterous, rarely brachypterous observed in fly","1",1
+"Carabidae","Wing_development","Brachypterous","mainly brachypterous (1 indiv macropterous)","3",1
+"Carabidae","Wing_development","Brachypterous","mostly brachypterous but also macropterous","3",1
+"Carabidae","Wing_development","Brachypterous","mostly brachypterous but also oberved in flight","3",1
+"Carabidae","Wing_development","Brachypterous","mostly macropterous","1",1
+"Carabidae","Wing_development","Brachypterous","ne s'envole pas promptement, vole rarement et au ras du sol","1",1
+"Carabidae","Wing_development","Brachypterous","probably winged","3",1
+"Carabidae","Wing_development","Brachypterous","provisional macropterous","3",1
+"Carabidae","Wing_development","Brachypterous","souvent aptère ou brachyptère","3",1
+"Carabidae","Wing_development","Brachypterous","wing dimorphism","2",1
+"Carabidae","Wing_development","Macropterous","A similata is a winged, spring-breeding species","3",1
+"Carabidae","Wing_development","Macropterous","Active flier","3",1
+"Carabidae","Wing_development","Macropterous","Aptérisme exceptionnel","3",1
+"Carabidae","Wing_development","Macropterous","Au vol la soir par les temps très chauds","3",1
+"Carabidae","Wing_development","Macropterous","Brachypterous individuals dominate, but both macropterous and apterous specimens occur, very rarely observed in flight","1",1
+"Carabidae","Wing_development","Macropterous","Brachypterous, rarely macropterous, or with reduced wings","1",1
+"Carabidae","Wing_development","Macropterous","Dans les populations des milieux agricoles du Centre de la France, on observe 89,5% d'individus macroptères","3",1
+"Carabidae","Wing_development","Macropterous","Elle se capture parfois au vol.","3",1
+"Carabidae","Wing_development","Macropterous","Excellent flier","3",1
+"Carabidae","Wing_development","Macropterous","Forme typique brachyptère, rarement macroptère","1",1
+"Carabidae","Wing_development","Macropterous","Fully winged","3",1
+"Carabidae","Wing_development","Macropterous","H. affinis flies readily","3",1
+"Carabidae","Wing_development","Macropterous","I found one male on July 31, 1942 in the outer part of a wet quaking land, which could only have reached there by flight;","3",1
+"Carabidae","Wing_development","Macropterous","In Iceland, macroptery and brachyptery varied geographically between < 1-28 % and 14-43 %, respectively","3",1
+"Carabidae","Wing_development","Macropterous","It flies readily","3",1
+"Carabidae","Wing_development","Macropterous","It is a diurnal, winged, spring breeder","3",1
+"Carabidae","Wing_development","Macropterous","It is wing-dimorphic in Europe but flight is unknownin Britain","3",1
+"Carabidae","Wing_development","Macropterous","L. rufomarginatus is winged, and has been recorded in flight (Jobe 1990);","3",1
+"Carabidae","Wing_development","Macropterous","Macropterous but probably not flight","3",1
+"Carabidae","Wing_development","Macropterous","Macropterous, observed in flight","3",1
+"Carabidae","Wing_development","Macropterous","Macropterous, observered in flight, also brachypetrous","2",1
+"Carabidae","Wing_development","Macropterous","Mostly brachypteous, but also macropterous and observed in flight","2",1
+"Carabidae","Wing_development","Macropterous","Often flying at night.","3",1
+"Carabidae","Wing_development","Macropterous","One specimen from Gtl induced to flight upon exposure under glass to sun on May 24, 1940. Reports of spontaneous flight from Central Europe (HST, E.N. 1876, p. 79; BUR 1939, p. 182).","1",1
+"Carabidae","Wing_development","Macropterous","Photophile et vole la nuit","3",1
+"Carabidae","Wing_development","Macropterous","Small proportion in the population of beetles were macropterous","1",1
+"Carabidae","Wing_development","Macropterous","Species with flight capacity but neither a good nor a regular flier. The only observation of spontaneous flight recorded to date: Boh Naverstad, July 2, 1944 (LDN).","3",1
+"Carabidae","Wing_development","Macropterous","The appearance in large numbers (hundreds) along the Baltic Sea in Mecklenburg (NBG, E.B. 1937, p. 379) decidedly indicates flight capacity.","3",1
+"Carabidae","Wing_development","Macropterous","The macropterous form might be capable of flight; however, flight observations absent to date","3",1
+"Carabidae","Wing_development","Macropterous","The populations in northern Central Europe contain high proportions of macropterous individuals, whereas populations on the Scandinavian Peninsula are entirely brachypterous","3",1
+"Carabidae","Wing_development","Macropterous","The seven Swedish specimens studied by me possess fully developed wings","3",1
+"Carabidae","Wing_development","Macropterous","Vole parfois le soir par temps d'orage","3",1
+"Carabidae","Wing_development","Macropterous","Vole rarement.","3",1
+"Carabidae","Wing_development","Macropterous","Wing dimorphic","2",1
+"Carabidae","Wing_development","Macropterous","Wing dimorphism evident","3",1
+"Carabidae","Wing_development","Macropterous","Wing dimorphism evident and both forms frequently occur in our region.","3",1
+"Carabidae","Wing_development","Macropterous","Wing dimorphism evident, more correctly polymorphism","2",1
+"Carabidae","Wing_development","Macropterous","Wing dimorphism evident.","3",1
+"Carabidae","Wing_development","Macropterous","Wing dimorphism evident. In brachypterous specimens the wings are reduced to a scale equal to about one-third the length of an elytron. Fully winged specimens are capable of flight;","3",1
+"Carabidae","Wing_development","Macropterous","Wing dimorphism evident. In brachypterous specimens the wings are reduced to an extremely small rudiment that is macroscopically barely visible. The macropterous form is fully winged and certainly capable of flight.","2",1
+"Carabidae","Wing_development","Macropterous","Wing dimorphism evident. Macropterous individuals are certainly capable of flight, although there is no corroborative data.","3",1
+"Carabidae","Wing_development","Macropterous","Wing dimorphism evident. Macropterous specimens are fully winged and certainly capable of flight; however, flight observations absent to date.","2",1
+"Carabidae","Wing_development","Macropterous","Wing dimorphism evident. Wing rudiment of the brachypterous form devoid of an apical reflexed part and not even half the length of an elytron. Macropterous form fully winged and capable of flight.","2",1
+"Carabidae","Wing_development","Macropterous","Winged individuals can occur, but only very rarely","1",1
+"Carabidae","Wing_development","Macropterous","Winged species","3",1
+"Carabidae","Wing_development","Macropterous","Wings as well developed as in brevicollis and certainly functional. Flight observations absent however.","3",1
+"Carabidae","Wing_development","Macropterous","Wings full.","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed and certainly functional. Only one flight observation from Hungary (HST, E.N. 1876, p. 79),","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed and certainly functional. There are no flight observations and my several attempts (Gtl, May 1940) to induce a beetle to flight upon exposure to sun were not successful.","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed and probably functional.It must be assumed that the wings are utilized only exceptionally.","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed and several observations of spontaneous flight","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed and the beetle is prone to fly in sultry weather","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed and the carabid is an unusually active flier during warm sunny weather, at least in spring","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed and the carabid is an unusually active flier during warm sunny weather, at least in spring.","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed and the insect is a good flier.","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed and the species is an unusually good flier","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed but comparatively smaller and with a weaker apical part than in winkleri, 4-punctatus, smaragdinus, and other species.","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed,","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed, and apical part normal in structure but comparatively smaller, scarcely larger than in the much smaller (and markedly thinner) A. livens.","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed, and the beetle capable of flight","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed. Definitely with flight capacity but oddly and to my knowledge no corroborative data available.","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed. In the Caucasus flying beetles have been caught in large numbers at light","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed. Observations of flight","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed. One Swedish specimen was caught in flight","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed. One beetle induced to flight upon exposure to sun under glass. Spontaneous flight observed near Ögl Sturefors, April 17, 1942 (LNM!) and Gst Grönsinka (Palm).","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed. Spontaneous flight observed in Germany","3",1
+"Carabidae","Wing_development","Macropterous","Wings fully developed. Spontaneous flight observed many times in Germany","3",1
+"Carabidae","Wing_development","Macropterous","Wings in our material constantly fully developed, but not very large compared to the body.Right for this species must, however, be a very rare phenomenon","3",1
+"Carabidae","Wing_development","Macropterous","Wings usually full","3",1
+"Carabidae","Wing_development","Macropterous","active flier","3",1
+"Carabidae","Wing_development","Macropterous","ailé, parfois aptère au dessus de 1300 m","2",1
+"Carabidae","Wing_development","Macropterous","ailée","3",1
+"Carabidae","Wing_development","Macropterous","ailés","3",1
+"Carabidae","Wing_development","Macropterous","both brachypterous and macropterous, observed in flight","2",1
+"Carabidae","Wing_development","Macropterous","brachypetrous, rarely macropterous","1",1
+"Carabidae","Wing_development","Macropterous","brachypterous, less frequently macropterous","1",1
+"Carabidae","Wing_development","Macropterous","brachypterous, rarely macropterous (in mountains)","1",1
+"Carabidae","Wing_development","Macropterous","dimorphic","3",1
+"Carabidae","Wing_development","Macropterous","dimorphique","2",1
+"Carabidae","Wing_development","Macropterous","flies readily","3",1
+"Carabidae","Wing_development","Macropterous","in Denmark and Hamburg I likewise saw only winged specimens.","3",1
+"Carabidae","Wing_development","Macropterous","in Holland macropterous specimens also occur (EVS 1922, p. 25).","3",1
+"Carabidae","Wing_development","Macropterous","l'ensemble des Parophonus est ailé","3",1
+"Carabidae","Wing_development","Macropterous","les [Eotachys] Paratachys sont généralement ailés","1",1
+"Carabidae","Wing_development","Macropterous","macroptere, observed in flight","3",1
+"Carabidae","Wing_development","Macropterous","macroptere, observé en vol","3",1
+"Carabidae","Wing_development","Macropterous","macropterous, rarely brachypterous observed in fly","3",1
+"Carabidae","Wing_development","Macropterous","mainly brachypterous (1 indiv macropterous)","1",1
+"Carabidae","Wing_development","Macropterous","mostly brachypterous but also macropterous","2",1
+"Carabidae","Wing_development","Macropterous","mostly brachypterous but also oberved in flight","1",1
+"Carabidae","Wing_development","Macropterous","mostly macropterous","3",1
+"Carabidae","Wing_development","Macropterous","not a good flier. There is only one flight observation","3",1
+"Carabidae","Wing_development","Macropterous","provisional macropterous","3",1
+"Carabidae","Wing_development","Macropterous","se prend parfois au vol","3",1
+"Carabidae","Wing_development","Macropterous","vole le soir","3",1
+"Carabidae","Wing_development","Macropterous","vole parfois le soir, attiré par les lumières","3",1
+"Carabidae","Wing_development","Macropterous","well developped wing","3",1
+"Carabidae","Wing_development","Macropterous","wing dimorphism","2",1
+"Carabidae","Wing_development","Macropterous","winged and breeds in the spring and summer","3",1
+"Chilopoda","Wing_development","Apterous","Aptere","3",106
+"Chilopoda","Wing_development","Apterous","aptère","3",2
+"Collembola","Wing_development","Apterous","Aptere","3",621
+"Crassiclitellata","Wing_development","Apterous","Aptere","3",63
+"Diplopoda","Wing_development","Apterous","Aptere","3",261
+"Formicidae","Wing_development","Apterous","Aptere","3",2
+"Oniscidea","Wing_development","Apterous","Aptere","3",229

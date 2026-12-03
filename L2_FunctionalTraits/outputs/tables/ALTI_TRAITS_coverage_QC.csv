@@ -1,0 +1,12 @@
+check,pass
+National denominator preserved,TRUE
+Ten groups retained,TRUE
+Unique species trait pairs,TRUE
+Richness matches V4,TRUE
+No undocumented species assigned traits,TRUE
+Coverage grid complete,TRUE
+Coverage counts within denominators,TRUE
+Pairwise diagonal matches marginals,TRUE
+Joint counts within marginals,TRUE
+Reviewed candidate envelope within national pool,TRUE
+Inherited-only counts reconcile,TRUE
