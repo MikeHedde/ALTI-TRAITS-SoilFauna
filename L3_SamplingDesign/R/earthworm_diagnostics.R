@@ -73,7 +73,7 @@ save_t(curves,"earthworm_count_effort_by_stage")
 # qualitative trait data never enter empirical or BETSI trait assignments).
 rr<-prep$worm_raw[etat=="entier"&(is.na(stade)|stade!="cocon")&is.finite(abondance)&abondance>0]
 mm<-prep$worm_individual[etat=="entier"&stade%chin%c("adulte","subadulte")&is.finite(biomasse)&biomasse>0]
-rr[,taxon_key:=prep$key(taxon)];mm[,taxon_key:=prep$key(taxon)]
+rr[,taxon_key:=prep$worm_key(taxon)];mm[,taxon_key:=prep$worm_key(taxon)]
 s1<-rr[,.(n_stations=uniqueN(id_station),n_count=sum(abondance),n_count_identified=sum(abondance[!is.na(taxon_key)])),by=.(methode,stade)]
 s2<-mm[,.(n_mass_sites=uniqueN(id_station),n_mass=.N,n_named_taxa=uniqueN(taxon_key,na.rm=TRUE),median_mass=median(biomasse),q10_mass=quantile(biomasse,.1),q90_mass=quantile(biomasse,.9)),by=.(methode,stade)]
 # Combine aggregate summaries side by side, NOT the sampling records.

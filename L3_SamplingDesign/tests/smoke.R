@@ -23,7 +23,11 @@ local({
   traits[, `:=`(rank="Species",subspecies="",taxon_id=seq_len(.N))]
   betsi_dir <- file.path(src,dirs[1])
   fwrite(traits,file.path(betsi_dir,"betsi_all.csv"),sep=";")
-  tax <- data.table(bouche72_name=worms,drilobase_name=worms,name_for_analysis=worms)
+  tax <- data.table(bouche72_name=worms,drilobase_name=worms,name_for_analysis=worms,
+                    original_id_taxon=paste0("fictional_taxon_",seq_along(worms)),
+                    species_for_analysis=suffix,subspecies_for_analysis=NA_character_,
+                    abbreviated_revised_name=paste0("f",seq_along(worms)),
+                    qiuandbouche98_name=worms,Misirlioglu_name=worms)
   fwrite(tax,file.path(betsi_dir,"VERS2022_taxonomy.csv"),sep=";")
   set.seed(42)
   car <- rbindlist(lapply(c(2024L,2025L),function(yr){
@@ -46,6 +50,22 @@ local({
   w[,sp:=NULL]
   saveRDS(w,file.path(src,dirs[3],"earthworms_raw_clean.rds"))
   saveRDS(w,file.path(src,dirs[3],"earthworms_mass_individual_adult_subadult.rds"))
+  # Default smoke test exercises the published-ID route. Keep an explicit
+  # legacy run option for old data archives.
+  if(Sys.getenv("ALTI_TEST_LEGACY")!="1"){
+    pp <- file.path(src,"data/external/earthworms/published"); dir.create(pp,recursive=TRUE)
+    wa <- w[,.(id_station,source="Vers2022",
+               replicate_id=paste0(id_station,"_Vers2022_",replicat),
+               sample_area=.0625,original_id_taxon=tax$original_id_taxon[match(taxon,worms)],
+               abbreviated_revised_name=tax$abbreviated_revised_name[match(taxon,worms)],
+               development_stage="adult",state_of_specimen="full",abundance=abondance,body_mass=biomasse)]
+    # A Q record at a mixed-method station must never alter the quantitative mean.
+    q <- copy(wa[1]);q[, `:=`(replicate_id=paste0(id_station,"_Vers2022_Q"),sample_area=NA_real_,body_mass=999)]
+    ws <- unique(wa[,.(id_station,source,type="quantitative")])
+    ws[id_station==q$id_station,type:="quantitative and qualitative"]
+    fwrite(rbind(wa,q),file.path(pp,"VERS2022_assemblages.csv"),sep=";")
+    fwrite(ws,file.path(pp,"VERS2022_stations.csv"),sep=";")
+  }
   exe <- file.path(R.home("bin"),"Rscript")
   for (script in c("run.R","scale_sensitivity.R","intermediate_coverage.R")) {
     code <- system2(exe,c("--vanilla",shQuote(file.path(module,"R",script)),shQuote(src),shQuote(out)))
@@ -57,6 +77,11 @@ local({
             setequal(eff[scope=="common",scenario],c("mass","emp","betsi")),
             all(eff[cohort=="Earthworms",n_sites]==3),all(eff[cohort=="Carabidae_RMQS",n_sites]==6),all(eff$median_w1>=0),all(eff$mean_valid_fraction==1),
             all(eff[k==6L,median_w1]<1e-10))
+  if(Sys.getenv("ALTI_TEST_LEGACY")!="1"){
+    stopifnot(tab("earthworm_published_station_audit")$n_quant_with_records==3L,
+       tab("earthworm_published_protocol_audit")[method=="qualitatif",sum(n_mass)]==1L,
+       max(tab("observed_species_coverage")[cohort=="Earthworms",emp],na.rm=TRUE)<10)
+  }
   cov <- tab("coverage")
   stopifnot(all(cov$complete),all(cov$taxa_betsi==8),cov[cohort=="Carabidae_RMQS",measured]<cov[cohort=="Carabidae_RMQS",captured])
   cal <- tab("calibration_diagnostic")

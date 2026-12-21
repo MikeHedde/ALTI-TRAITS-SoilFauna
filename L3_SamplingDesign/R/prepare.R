@@ -29,6 +29,13 @@ bw_original <- copy(bw)
 # analysis taxon. Keep analysis names intact (including infraspecific labels).
 tf <- file.path(src,"data/external/betsi/full_dump/VERS2022_taxonomy.csv")
 tax <- fread(tf,sep=";",encoding="Latin-1",colClasses="character")
+tax_full <- copy(tax)
+af <- file.path(src,"data/external/earthworms/published/VERS2022_assemblages.csv")
+sf <- file.path(src,"data/external/earthworms/published/VERS2022_stations.csv")
+stopifnot(file.exists(af)==file.exists(sf))
+published_worm <- file.exists(af)
+source(file.path(dirname(normalizePath(script)),"earthworm_published.R"),local=TRUE)
+
 fullkey <- function(x) {
  y <- trimws(gsub("\\([^)]*\\)"," ",x))
  y <- gsub("[[:space:]]+"," ",y)
@@ -36,6 +43,10 @@ fullkey <- function(x) {
  y <- sub(" (var|typique|groupe|sensu)$","",y)
  tolower(y)
 }
+if(published_worm){
+  bw <- map_published_betsi(bw_original,tax_full,fullkey,key,save_t)
+  save_t(tax_full[,.(original_id_taxon,name_for_analysis,species_for_analysis)],"earthworm_taxonomy_resolution")
+} else {
 tax[, `:=`(old=fullkey(bouche72_name),drilo_full=fullkey(drilobase_name),drilo=key(drilobase_name),analysis=trimws(name_for_analysis))]
 tax <- tax[!is.na(drilo)&!is.na(analysis)&analysis!=""&analysis!="NA"]
 obsmap <- tax[,.(n_analysis=uniqueN(analysis),analysis=first(analysis)),by=drilo]
@@ -52,6 +63,7 @@ bw <- bw[!is.na(analysis)]
 # Map back to observed names with an unambiguous species-level mapping.
 bw <- merge(bw[,!"taxon"],obsmap[n_analysis==1,.(analysis,taxon=drilo)],by="analysis",allow.cartesian=TRUE)
 save_t(obsmap,"earthworm_taxonomy_resolution")
+}
 # Equal weight to each source; deduplicate exact repeated source/trait values.
 make_trait <- function(x,trait) {
  y <- unique(x[raw_trait_value==trait,.(taxon,source_name,val)])
@@ -93,8 +105,17 @@ wf <- file.path(src,"data/processed/earthworms/earthworms_raw_clean.rds")
 mf <- file.path(src,"data/processed/earthworms/earthworms_mass_individual_adult_subadult.rds")
 # User-confirmed design and separate count/mass streams for #Vers2022.
 source(file.path(dirname(normalizePath(script)),"earthworm_units.R"),local=TRUE)
-worm_raw <- as.data.table(readRDS(wf)); worm_individual <- as.data.table(readRDS(mf))
-worms <- prepare_worm_units(worm_raw,worm_individual,key,num)
+if(published_worm){
+  pub <- read_published_worms(af,sf,tax_full,num,save_t)
+  worm_raw <- pub$raw; worm_individual <- pub$individual
+  worm_key <- function(x) as.character(x)
+  worm_input_files <- c(af,sf)
+} else {
+  worm_raw <- as.data.table(readRDS(wf)); worm_individual <- as.data.table(readRDS(mf))
+  worm_key <- key
+  worm_input_files <- c(wf,mf)
+}
+worms <- prepare_worm_units(worm_raw,worm_individual,worm_key,num)
 reg <- worms$registry
 save_t(reg[,.(n_sites=.N,represented_all6=sum(represented_labels==6L),
  eligible_all_count=sum(eligible_all_count),eligible_adult_count=sum(eligible_adult_count),
@@ -118,11 +139,16 @@ save_t(complete[,.(n_site_years=.N),by=.(cohort,year,nominal)],"site_year_protoc
 # Earthworm review table: expose why the strict crosswalk omits named taxa.
 # No direct-name or complex-level alternative is silently assigned a trait.
 wr <- d[cohort=="Earthworms"&!is.na(taxon),.(n_counted=sum(count,na.rm=TRUE),n_mass=sum(is.finite(mass))),by=taxon]
+if(published_worm){
+  wr[,strict_betsi:=wormmass$betsi[match(taxon,wormmass$taxon)]]
+  wr[,status:=fifelse(is.finite(strict_betsi),"mapped","no_strict_betsi_value")]
+} else {
 wr <- merge(wr,tax[,.(candidate_analysis=paste(sort(unique(analysis)),collapse=" | "),n_candidates=uniqueN(analysis)),by=.(taxon=drilo)],by="taxon",all.x=TRUE)
 wr[,strict_betsi:=wormmass$betsi[match(taxon,wormmass$taxon)]]
 direct <- bw_original[rank=="Species",.(direct_n_values=uniqueN(val),direct_central_value=mean(unique(val))),by=taxon]
 wr <- merge(wr,direct,by="taxon",all.x=TRUE)
 wr[,status:=fifelse(is.finite(strict_betsi),"mapped",fifelse(is.na(n_candidates),"no_crosswalk",fifelse(n_candidates>1,"ambiguous_crosswalk","no_strict_betsi_value")))]
+}
 save_t(wr[order(-n_counted)],"earthworm_betsi_review")
 # Empirical species means from all eligible measured individuals pooled across RMQS years,
 # including incomplete sites but not non-individual pooled masses.

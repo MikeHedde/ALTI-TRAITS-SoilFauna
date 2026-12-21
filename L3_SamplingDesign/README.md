@@ -5,7 +5,7 @@
 Compare convergence of distributions of community body dimensions with number of sampling units (pitfall traps or earthworm monoliths) and number of measured individuals. Three representations use exactly the same measured individuals for the main comparison:
 
 - S1: measured positive individual mass; carabid mass in mg as named in input; earthworm mass measured after ethanol preservation (#Vers2022; normally grams, confirm units in metadata).
-- S2: arithmetic mean mass per observed species, estimated once for the pooled RMQS 2024–2025 carabid dataset and separately for earthworms, using all eligible individual masses, including incomplete sites. This removes observed intraspecific variation. Leave-one-site-out estimates are a separate sensitivity diagnostic.
+- S2: arithmetic mean mass per observed species (for V3 earthworms, the published analytical taxon, potentially subspecific), estimated once for the pooled RMQS 2024–2025 carabid dataset and separately for earthworms, using all eligible individual masses, including incomplete sites. This removes observed intraspecific variation. Leave-one-site-out estimates are a separate sensitivity diagnostic.
 - S3: species-level BETSI Body_length for carabids, the BETSI field Fresh_body_weight for earthworms (Bouché source, formalin-preserved animals per project owner). The field name does not imply comparable fresh mass. Native trait scales; length is not biomass, and ethanol/formalin masses are not directly interchangeable. BETSI values = mean of distinct numeric values within each reference, then an unweighted mean of source means. For Bouché this is a central value of reported entries, potentially range bounds, not necessarily a measured arithmetic mean. No automatic fuzzy matching or imputation.
 
 Length is the proposed body-dimension proxy for future Isopoda/Diplopoda. The current archive does not contain their individual-level datasets. Extension requires checking trait names, taxonomy, measurement units, sex/stage, and sampling-unit design.
@@ -16,7 +16,7 @@ Requires R >= 4.3, data.table, ggplot2 (tested with R 4.5.3, data.table 1.18.6.1
 Rscript --vanilla R/run.R /path/to/ALTI-TRAITS-fauna ./outputs
 ```
 
-First argument points to unzipped private data project with original directory structure. BETSI dump and processed earthworm RDS files are used. Original inputs are never modified. Input MD5 checksums and R session details are written on success. Use a fresh output directory for each run. Seed 20261221. The repository contains code and documentation only. Keep the input datasets and generated outputs outside Git until their publication has been approved; derived tables include unpublished empirical species means and coverage counts.
+First argument points to unzipped private data project with original directory structure. BETSI dump is used. **Prefer the V3 published #Vers2022 input pair documented below.** If both published files are absent, legacy processed earthworm RDS files remain supported for reproducing earlier results; one missing published file is an error. Original inputs are never modified. Input MD5 checksums and R session details are written on success. Use a fresh output directory for each run. Seed 20261221. The repository contains code and documentation only. Keep the input datasets and generated outputs outside Git until their publication has been approved; derived tables include unpublished empirical species means and coverage counts.
 
 ## Design, support and limitations
 
@@ -323,3 +323,69 @@ soil volume and sampling/identification protocol, not the same estimand as
 pitfall trap activity-density. No worm occupancy model is adjusted by this
 extension. Validate taxonomic complexes and confirm the raw mass unit and
 actual protocol metadata before making absolute body-mass claims.
+
+## Earthworm extension V3 — use Gérard et al. (2025) published data
+
+The published data paper is Gérard et al., *Ecology* 106, e70109,
+https://doi.org/10.1002/ecy.70109; associated dataset
+https://doi.org/10.5281/zenodo.14990041. User-supplied copies of the original
+assemblage and station files are the preferred V3 inputs. Place both files at:
+
+```
+data/external/earthworms/published/VERS2022_assemblages.csv
+data/external/earthworms/published/VERS2022_stations.csv
+data/external/betsi/full_dump/VERS2022_taxonomy.csv
+```
+
+No raw or published dataset bytes are distributed in this code repository.
+The original supplied taxonomy table is joined by `original_id_taxon` and
+the authors' `name_for_analysis` retained verbatim (infraspecific names
+remain distinct). Unknown/species-indeterminate individuals are not given
+a species identity. The abbreviated label is checked but is not a join key.
+S2 and S3 now use the same published analytical taxonomic units; "species"
+in generic figure labels and column names denotes these units for earthworms,
+not the number of unique biological binomials.
+
+The database includes historical Bouché and contemporary Vers2022 rows.
+The common analysis uses only contemporary quantitative observations.
+Station data are joined by both source and station identifier. Replicate
+prefix matches the station/source. A record is quantitative when the
+replicate suffix is 1–6, NA or allsix and sample_area is 0.0625 m²; Q with
+missing area is qualitative. Numbered or aggregate quantitative records
+at a station declared qualitative-only are quarantined. Quantitative-declared
+stations with no quantitative records are not treated as six empty monoliths.
+Q records are kept separate even if a station has both methods; these are
+never pooled in empirical means, count curves or resampling. Quantitative
+positive records not allocated to numbered units are retained in phenotype
+reference estimates but excluded from spatial subsampling via the V2 registry.
+Entire adult/subadult counts are the main analysis; only positive body_mass
+records with abundance exactly one are individual measurements (a row index
+is a technical identifier, not a published individual ID). Juveniles are
+excluded from main analyses; historical tables on all stages retained as QC.
+No relationship between original record counts and earlier cleaned-RDS
+counts is assumed. The V3 coverage denominator and taxonomic resolution
+differ from V2, so the change in coverage is not a paired experiment.
+
+BETSI mapping: normalize documented aliases in Bouché, Drilobase, Qiu &
+Bouché and Misirlioglu fields, requiring a unique analysis target; explicit
+gender spelling variant alternisetosa/alternisetosus is limited to the
+validated t_068 row. An unmatched species-level binomial may fall back only
+to a single target for that Drilobase binomial. An unmatched nominotypical
+subspecies can fall back only if the corresponding binomial has a unique
+target that the reference treats at species rank. Exact ambiguous aliases
+are not forced even when other mappings might be plausible. No values are
+borrowed from another species/subspecies or genus. These are historical BETSI
+trait entries, not necessarily weighted individual arithmetic means; no
+ethanol/formalin conversion. Do not equate body-mass coverage and sample
+coverage.
+
+V3 audit outputs: earthworm_published_protocol_audit,
+earthworm_published_station_audit, earthworm_published_taxonomy_audit,
+earthworm_published_taxon_counts, earthworm_published_betsi_alias_audit.
+The latter documents candidate names and the applied match rule per source
+taxon. Unresolved or trait-absent analytical taxa are exposed in
+earthworm_betsi_review. Input MD5 now includes whichever worm files were
+actually used. The existing synthetic smoke test exercises the published-ID
+route by default, including a separate Q record at a mixed-method station;
+set ALTI_TEST_LEGACY=1 to exercise V2. Nothing changes the RMQS carabid
+preparation or resampling design.
