@@ -603,3 +603,81 @@ The figures can be regenerated independently:
 ```bash
 Rscript --vanilla R/s3_capture_figures.R /private/s3_run/s3
 ```
+
+### Paired complementarity of RMQS collection methods
+
+Isopods and diplopods have no individual weighing data; their analysis is
+**S3 only**, with strict species-level BETSI body length. For this comparison
+use the same community register for carabids as for both other groups; do
+not combine its counts with the separate V3 carabid mass file or attempt a
+new S1/S2. The earthworm monolith data do not share the RMQS station-method
+frame and are not included. Diplopods 2025 remain excluded (processing
+status unresolved). This complements, rather than replaces, the V3 curves.
+
+```bash
+Rscript --vanilla tests/method_complementarity_smoke.R
+Rscript --vanilla R/method_complementarity.R /private/all_clean_sp.csv /private/betsi_all.csv /private/method_complementarity
+```
+
+Audit the same normalized RMQS year–station–method–replicate keys, including
+two/four-digit years, code aliases, invalid units, contradictions, unusable
+units and duplicate collection IDs; require all nominal indices. Barber
+(PB): 6 units in 2024, 10 in 2025; hand sorting (TM): 6; directional
+(GPD): 4 directional arms of the same trap, grouped as a **whole protocol**
+(not four independent trap stations); DVAC: one reported unit, the full
+protocol. Soil cores are not included in this analysis because the register
+has no positive records of these three groups for that method. This is not
+evidence of true absence. Ineligible station-methods are quarantined per
+group. The community register still does not document completion of every
+taxon × unit, so group-negative cells are *provisional zero records*,
+not verified absences. Species matching uses strict accepted binomials and
+species-level positive numeric BETSI Body_length, equally weighting sources
+after deduplication; no imputation. Counts include recorded stages and
+unidentified individuals; only recognized species have trait assignments.
+
+For each year/group/method pair retain the **same stations** with both
+nominal sets represented and eligible, including stations with no records
+of the target group in either method. Report counts of all pairs, positive
+in either method, identified in either, with trait in either, and both
+positive. Species richness and Jaccard condition on identified union;
+marginal species/trait gains condition on corresponding union-positive
+denominators. Yield summaries condition on group-positive observed union.
+The paired counts are collection yields, not ecological densities;
+pitfall activity density, hand sorting and suction are not commensurate.
+Do not infer occupancy, field absence or true community composition.
+
+Separate decision frames: the PB+TM core in each year and, in 2025 only,
+all four full methods on a fixed common set of stations. All nonempty
+subsets of the reference methods are compared with the observed union on
+the **same** stations in each frame. Keep the two 2025 frames separate
+(different stations, not interchangeable). The full observed union is
+not ecological truth, and recovery at the full set is tautological.
+Record proportions attaining >=20 BETSI-assigned individuals or >=2
+distinct trait values, and median recovery of identified species and trait
+values. W1 is calculated on log-trait distributions of the collected
+specimens only if the reference has >=2 distinct external trait values,
+with group/year/frame pooled abundance-weighted log IQR. Empty selected
+distributions fail the illustrative normalized W1 <=0.10 criterion;
+report informative reference and valid distance counts. Test alternative
+equal weighting of each method-specific normalized distribution (among
+methods with trait records) versus pooled collected-specimen counts.
+Neither weighting estimates community abundance; no costs are assumed or
+cost-optimal recommendations made. The core-plus-GPD/DVAC comparison uses
+exactly the same four-method station set and reports paired marginal gains.
+Only aggregate outputs are exported; preserve their private status.
+
+Name normalization removes parenthesized subgenus and authority text before
+extracting the binomial (consistent with V3), without inferring synonyms.
+In particular, eligible 2025 carabid hand-sorting lots have no species-level
+identifications in this register; the recorded zero species increment must
+not be interpreted as no complementarity. The pairwise gain figure masks this
+contrast. For W1, always retain the raw log-length distance, and additionally
+report an alternative normalization by IQR across unique matched species
+(one value per species), not weighted by collected abundance. This sensitivity
+is explicitly separate from the primary abundance-weighted normalization;
+when the latter is zero (e.g. a dominant species), its normalized result stays
+missing. Threshold probabilities from different scales are not interchangeable.
+Plots can be regenerated independently from the aggregate outputs:
+```bash
+Rscript --vanilla R/method_complementarity_figures.R /private/method_complementarity
+```

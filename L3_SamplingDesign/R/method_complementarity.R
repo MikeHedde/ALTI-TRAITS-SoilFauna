@@ -1,0 +1,21 @@
+#!/usr/bin/env Rscript
+suppressPackageStartupMessages({library(data.table);library(ggplot2)})
+setDTthreads(2)
+script<-sub("^--file=","",grep("^--file=",commandArgs(FALSE),value=TRUE)[1]);here<-dirname(normalizePath(script))
+source(file.path(here,"s3_capture_core.R"));source(file.path(here,"method_complementarity_core.R"))
+args<-commandArgs(TRUE);stopifnot(length(args)==3L)
+dest<-args[3];dir.create(dest,recursive=TRUE,showWarnings=FALSE)
+save<-function(x,n)fwrite(x,file.path(dest,paste0(n,".csv")),na="")
+b<-fread(args[2],sep=";",encoding="UTF-8",select=c("class","order","family","species","rank","raw_trait_value","trait_value","source_name"),colClasses="character")
+r<-fread(args[1],sep=";",encoding="Latin-1",colClasses=list(character=c("CD_COLLECTION","code_ech","station")))
+p<-mc_prepare(r,mc_reference(b))
+save(p$audit,"01_unit_audit");save(p$pool,"02_group_pool")
+message("Paired comparisons on documented register units")
+res<-mc_run(p)
+save(res$pairs,"03_pairwise");save(res$scenarios,"04_scenarios");save(res$incremental,"05_incremental")
+# One compact summary of the key paired contrast PB -> PB+TM.
+core<-res$pairs[method_a=="pitfall-trap"&method_b=="hand-sorting"]
+save(core,"06_barber_tri")
+source(file.path(here,"method_complementarity_figures.R"))
+mc_plot(dest)
+message("METHOD COMPLEMENTARITY SUCCESS")
