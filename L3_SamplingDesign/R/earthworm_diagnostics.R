@@ -132,7 +132,7 @@ for(scope in c("site_species","site_species_stage")){
 }
 if(length(eff)){
  e<-rbindlist(eff)
- es<-e[,.(n_strata=.N,median_reference_n=median(n_ref),median_abs_mean_factor=median(abs_mean_factor),
+ es<-e[,.(n_strata=.N,median_reference_n=as.numeric(median(n_ref)),median_abs_mean_factor=median(abs_mean_factor),
      p25_abs_mean_factor=quantile(abs_mean_factor,.25),p75_abs_mean_factor=quantile(abs_mean_factor,.75),
      median_abs_log_iqr=median(abs_log_iqr),median_w1=median(w1),
      median_fraction_within_factor_1_10=median(within_factor_1_10)),by=.(scope,min_ref_n,n)]

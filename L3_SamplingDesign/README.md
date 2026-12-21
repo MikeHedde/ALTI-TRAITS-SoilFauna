@@ -389,3 +389,85 @@ actually used. The existing synthetic smoke test exercises the published-ID
 route by default, including a separate Q record at a mixed-method station;
 set ALTI_TEST_LEGACY=1 to exercise V2. Nothing changes the RMQS carabid
 preparation or resampling design.
+
+## VDT spatial occurrence / availability pilot
+
+```bash
+Rscript --vanilla R/earthworm_detection.R /path/to/ALTI-TRAITS-fauna ./outputs
+Rscript --vanilla tests/earthworm_detection_smoke.R
+```
+
+This extension requires the V3 published inputs. It uses six monoliths at
+every station with complete allocation of adult/subadult counts and masses
+and consistent count/measurement evidence, including stations with zero
+observed adults. Unknown taxonomic records do not become detections of a named
+taxon. A positive history is based on any counted entire adult/subadult
+assigned to the published analytical taxon, whether weighed or not.
+No qualitative sample or juvenile enters this analysis.
+
+The main constant single-season model has site occupancy psi and per-monolith
+encounter probability p conditional on site occupancy. Its likelihood is
+exact for exchangeable, conditionally independent spatial replicates, with
+zero history probability (1-psi)+psi*(1-p)^6 and positive history probability
+psi*p^r*(1-p)^(6-r). A monolith is a destructive spatial subsample: this p
+combines local spatial availability, aggregation, sampling and identification,
+not repeated detection of the same individual or true extraction efficiency.
+We do not infer abundance, correct individual distributions by inverse p, or
+assert that six monoliths are independent. Treat model-based p as a pilot,
+conditional on station-level state and the assumptions above.
+
+Candidate taxa observed in >=5 stations, with >=2 repeated-positive stations;
+primary summary requires >=7 detected stations. Quasi-boundary or unstable
+Hessian/SE fits are reported, not forced estimates. Sensitivity models on the
+same metadata-complete autumn (Oct-Dec) and spring (Feb-May) pool compare
+the constant model, psi~forest+altitude+spring with constant p, and the same
+state model with p~spring. Require >=10 observed sites for covariate models.
+Forest is the EUNIS level-1 G category; altitude is centered and scaled
+by pooled IQR. These restricted exploratory covariates are not meant to
+establish causal habitat or seasonal effects. Seasonal p intercept refers
+to autumn; exclude seasonal fit from constant-p meta-regression. State and
+matched constant models use the same sites but selection into stable fits
+may differ. Results at thresholds 5, 7, and 10 reported as sensitivities.
+
+Cumulative model probability is 1-(1-p)^k. Compare it to recovery after
+subsampling the observed six-monolith positive stations, via 1-C(6-r,k)/C(6,k).
+The latter is conditional on detection at full effort, not the same estimand
+as occupancy-conditional availability; at k=6 it is 1 by definition.
+Compare observed repeat frequency among positive histories against the
+model's truncated binomial repeat fraction as a descriptive diagnostic,
+not a formal test of spatial independence. Report effect coverage by counted
+abundance. Separate logit-scale REML random effects regressions test whether
+p varies with a doubling of taxon mean observed adult mass or BETSI weight;
+empirical taxon means require >=5 masses. These are exploratory associations
+across selected taxa, not individual-size detection probabilities; do not
+compare absolute historical/formalin to contemporary/ethanol masses.
+
+Finally, compute signed geometric-mean log-trait shifts and median absolute
+shift on all eligible common S1/S2/S3 measured individuals, compared to the
+six-monolith reference, enumerating all k-subsets. Include empty draws in
+the probability of meeting an illustrative factor 1.10 tolerance, but not
+in conditional median shift. This is a measurement-plus-spatial-effort
+diagnostic, not model-based correction. Figures VDT04–06 and all vdt_detection
+or vdt_observed_size_shift tables summarize the pilot, no site identifiers
+or histories exported. Synthetic test checks recovery of known p and psi,
+seasonal p association, and exact observed-subset recovery.
+
+Heterogeneity sensitivity (same sites and candidate taxa):
+```bash
+Rscript --vanilla R/earthworm_detection_heterogeneity.R /path/to/ALTI-TRAITS-fauna ./outputs
+```
+For occupied sites, let availability vary as a beta-distributed probability,
+producing an exchangeable beta-binomial count of positive monoliths and
+within-site correlation rho. Estimate psi, mean p and rho jointly, compare
+AIC with the constant-binomial occupancy model (both count likelihoods).
+Cumulative availability integrates 1-(1-p)^k over that beta distribution.
+Only interior fits with positive-definite Hessian and nonextreme logit
+standard errors are plotted; near-boundary and weakly identified fits
+remain in the audit. This is a sensitivity to unobserved between-station
+heterogeneity, not a validated mechanistic model of spatial aggregation.
+Six monoliths may not identify psi, mean p and rho separately; do not
+substitute weak/boundary estimates for the primary point estimates.
+Compare the same stable taxa and report how selective that subset is.
+The sensitivity script independently reads the V3 files and reuses the
+exact published-record and unit preparation functions without reading
+RMQS or BETSI, since trait information is unnecessary for this model.
