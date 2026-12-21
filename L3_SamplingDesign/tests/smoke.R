@@ -82,5 +82,10 @@ local({
   stopifnot(all(vapply(seq_len(100L),function(i)all(vapply(seq_len(6L),function(k)
     identical(dr[[k]][[i]]$reference,dr[[6L]][[i]]$reference)&&length(dr[[k]][[i]]$selected)==k&&
     all(dr[[k]][[i]]$selected%in%dr[[6L]][[i]]$reference),logical(1))),logical(1))))
+  code<-system2(exe,c("--vanilla",shQuote(file.path(module,"R","earthworm_diagnostics.R")),shQuote(src),shQuote(out)))
+  stopifnot(code==0L,
+    abs(sum(tab("earthworm_log_mass_partition")$fraction)-1)<1e-10,
+    all(tab("earthworm_count_effort_by_stage")[k==6L&metric=="richness_recovered",median]==1),
+    tab("earthworm_unit_audit_v2")$eligible_joint==3L)
   message("Synthetic end-to-end smoke test passed")
 })

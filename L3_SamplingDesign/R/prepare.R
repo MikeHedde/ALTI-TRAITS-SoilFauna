@@ -23,6 +23,7 @@ b <- b[!is.na(taxon)&is.finite(val)&val>0&rank %chin% c("Species","Subspecies")]
 b[,source_name:=fifelse(is.na(source_name)|source_name=="","unknown",source_name)]
 bt <- b[rank=="Species" & family=="Carabidae" & raw_trait_value %chin% c("Body_length","Fresh_body_weight")]
 bw <- b[raw_trait_value=="Fresh_body_weight" & grepl("Lombriciens de France",source_name,fixed=TRUE)]
+bw_original <- copy(bw)
 # Earthworm bridge: use the supplied #Vers2022 crosswalk; allow
 # subspecies-level records only when the observed binomial resolves to one
 # analysis taxon. Keep analysis names intact (including infraspecific labels).
@@ -90,31 +91,39 @@ save_t(data.table(labels_in_both_years=sum(site_overlap$years==2L)),"carabidae_s
 car[,site:=paste(year,site,sep="::")]
 wf <- file.path(src,"data/processed/earthworms/earthworms_raw_clean.rds")
 mf <- file.path(src,"data/processed/earthworms/earthworms_mass_individual_adult_subadult.rds")
-w <- as.data.table(readRDS(wf)); m <- as.data.table(readRDS(mf))
-# Capture denominator = whole adults and subadults only, same biological population.
-w <- w[methode=="quantitatif"&stade %chin% c("adulte","subadulte")&etat=="entier"&replicat %in% 1:6]
-# Only one-individual records with positive mass, validated RDS eligibility.
-m <- m[methode=="quantitatif"&replicat %in% 1:6]
-w[, `:=`(cohort="Earthworms",year=NA_integer_,site=as.character(id_station),unit=as.integer(replicat),taxon=key(taxon),count=num(abondance),mass=NA_real_)]
-m[, `:=`(site=as.character(id_station),unit=as.integer(replicat),taxon=key(taxon))]
-# Match by ID, station and replicate; reject duplicated IDs with discordant or redundant records.
-m <- m[!is.na(id_indiv)&id_indiv!=""]
-m <- m[,if(.N==1L) .(eligible_mass=biomasse) else .(eligible_mass=NA_real_),by=.(site,unit,id_indiv)]
-w[m,on=.(site,unit,id_indiv),mass:=i.eligible_mass]
-w[!is.finite(mass)|mass<=0,mass:=NA_real_]
-# Count and mass are separate record types; never add a weighed individual to count records.
-# All raw quantitative records, including juveniles and fragments, establish represented units.
-wu <- as.data.table(readRDS(wf))[methode=="quantitatif"&replicat %in% 1:6,.(cohort="Earthworms",year=NA_integer_,site=as.character(id_station),unit=as.integer(replicat))]
-# Don't treat several rows with the same individual ID as separate mass observations.
-dup_w <- w[!is.na(id_indiv)&id_indiv!="",.N,by=.(site,unit,id_indiv)][N>1]
-w[dup_w,on=.(site,unit,id_indiv),mass:=NA_real_]
-save_t(data.table(raw_adult_subadult_rows=nrow(w),processed_quantitative_mass_rows=nrow(m),matched_individual_masses=sum(is.finite(w$mass)),duplicate_ids=nrow(dup_w)),"earthworm_mass_audit")
-d <- rbindlist(list(car,w[,.(cohort,year,site,unit,taxon,count,mass)]))
-u <- unique(rbindlist(list(car[,.(cohort,year,site,unit)],wu)))
+# User-confirmed design and separate count/mass streams for #Vers2022.
+source(file.path(dirname(normalizePath(script)),"earthworm_units.R"),local=TRUE)
+worm_raw <- as.data.table(readRDS(wf)); worm_individual <- as.data.table(readRDS(mf))
+worms <- prepare_worm_units(worm_raw,worm_individual,key,num)
+reg <- worms$registry
+save_t(reg[,.(n_sites=.N,represented_all6=sum(represented_labels==6L),
+ eligible_all_count=sum(eligible_all_count),eligible_adult_count=sum(eligible_adult_count),
+ eligible_mass=sum(eligible_mass),eligible_joint=sum(eligible_joint),
+ eligible_adult_count_curve=sum(eligible_adult_count_curve),eligible_all_count_curve=sum(eligible_all_count_curve),
+ joint_adult_count_curve=sum(eligible_joint&eligible_adult_count_curve),
+ joint_adult_contradictory_sites=sum(eligible_joint&adult_contradictory_units>0),
+ joint_adult_zero_with_mass_units=sum(adult_zero_with_mass[eligible_joint]),
+ joint_with_mass=sum(eligible_joint&n_mass>0),joint_with_fewer_than6_labels=sum(eligible_joint&represented_labels<6L),
+ unallocated_count_all=sum(unallocated_all),unallocated_count_adult=sum(unallocated_adult),
+ unallocated_mass=sum(unallocated_mass))],"earthworm_unit_audit_v2")
+save_t(reg[,.(stations=.N,count_all=sum(n_all),count_adult=sum(n_adult),measured=sum(n_mass),
+  unallocated_count_all=sum(unallocated_all),unallocated_count_adult=sum(unallocated_adult),unallocated_mass=sum(unallocated_mass)),
+  by=.(eligible_joint,eligible_all_count)],"earthworm_mass_audit")
+d <- rbindlist(list(car,worms$records[,.(cohort,year,site,unit,taxon,count,mass)]))
+u <- unique(rbindlist(list(car[,.(cohort,year,site,unit)],worms$units[,.(cohort,year,site,unit)]),use.names=TRUE))
 u[,nominal:=fifelse(cohort=="Carabidae_RMQS"&!is.na(year)&year==2025L,10L,6L)]
 complete <- u[,.(n_units=uniqueN(unit),nominal=first(nominal),year=first(year)),by=.(cohort,site)][n_units==nominal]
 d[,complete:=FALSE]; d[complete,on=.(cohort,site),complete:=TRUE]
 save_t(complete[,.(n_site_years=.N),by=.(cohort,year,nominal)],"site_year_protocol_audit")
+# Earthworm review table: expose why the strict crosswalk omits named taxa.
+# No direct-name or complex-level alternative is silently assigned a trait.
+wr <- d[cohort=="Earthworms"&!is.na(taxon),.(n_counted=sum(count,na.rm=TRUE),n_mass=sum(is.finite(mass))),by=taxon]
+wr <- merge(wr,tax[,.(candidate_analysis=paste(sort(unique(analysis)),collapse=" | "),n_candidates=uniqueN(analysis)),by=.(taxon=drilo)],by="taxon",all.x=TRUE)
+wr[,strict_betsi:=wormmass$betsi[match(taxon,wormmass$taxon)]]
+direct <- bw_original[rank=="Species",.(direct_n_values=uniqueN(val),direct_central_value=mean(unique(val))),by=taxon]
+wr <- merge(wr,direct,by="taxon",all.x=TRUE)
+wr[,status:=fifelse(is.finite(strict_betsi),"mapped",fifelse(is.na(n_candidates),"no_crosswalk",fifelse(n_candidates>1,"ambiguous_crosswalk","no_strict_betsi_value")))]
+save_t(wr[order(-n_counted)],"earthworm_betsi_review")
 # Empirical species means from all eligible measured individuals pooled across RMQS years,
 # including incomplete sites but not non-individual pooled masses.
 emp <- d[is.finite(mass)&!is.na(taxon),.(emp=mean(mass),n_mass=.N),by=.(cohort,taxon)]

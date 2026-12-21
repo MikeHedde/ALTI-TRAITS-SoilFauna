@@ -4,9 +4,9 @@
 
 Compare convergence of distributions of community body dimensions with number of sampling units (pitfall traps or earthworm monoliths) and number of measured individuals. Three representations use exactly the same measured individuals for the main comparison:
 
-- S1: measured positive individual mass; carabid mass in mg as named in input; earthworm mass in input units.
+- S1: measured positive individual mass; carabid mass in mg as named in input; earthworm mass measured after ethanol preservation (#Vers2022; normally grams, confirm units in metadata).
 - S2: arithmetic mean mass per observed species, estimated once for the pooled RMQS 2024–2025 carabid dataset and separately for earthworms, using all eligible individual masses, including incomplete sites. This removes observed intraspecific variation. Leave-one-site-out estimates are a separate sensitivity diagnostic.
-- S3: species-level BETSI Body_length for carabids, Fresh_body_weight for earthworms (Bouché source). Native trait scales; length is not biomass. BETSI values = mean of distinct numeric values within each reference, then an unweighted mean of source means. For Bouché this is a central value of reported entries, potentially range bounds, not necessarily a measured arithmetic mean. No automatic fuzzy matching or imputation.
+- S3: species-level BETSI Body_length for carabids, the BETSI field Fresh_body_weight for earthworms (Bouché source, formalin-preserved animals per project owner). The field name does not imply comparable fresh mass. Native trait scales; length is not biomass, and ethanol/formalin masses are not directly interchangeable. BETSI values = mean of distinct numeric values within each reference, then an unweighted mean of source means. For Bouché this is a central value of reported entries, potentially range bounds, not necessarily a measured arithmetic mean. No automatic fuzzy matching or imputation.
 
 Length is the proposed body-dimension proxy for future Isopoda/Diplopoda. The current archive does not contain their individual-level datasets. Extension requires checking trait names, taxonomy, measurement units, sex/stage, and sampling-unit design.
 
@@ -21,12 +21,13 @@ First argument points to unzipped private data project with original directory s
 ## Design, support and limitations
 
 1. Carabidae: one pooled RMQS 2024–2025 dataset, Pitfall method only, nominal units 6 and 10 (PB1..PB6 / PB1..PB10). Site-year is the sampling entity; year and nominal effort are retained as protocol metadata. Repeated station labels across campaigns are kept separate; the overlap audit does not establish physical station identity. Trim whitespace from code suffixes; do not reinterpret alternative labels (BA, GB or impossible PB numbers) without deployment register. Station labels checked against ID prefixes. Require all nominal numbered units to appear in capture file; this does not prove complete deployment or valid trap effort and excludes sites with possibly empty traps. The 2025 sample includes many unweighed individuals. Pooled mass or abundance not equal to one excluded from S1. Captured abundance includes valid numeric counts even if unweighed.
-2. Earthworms: quantitative records only, six replicates represented in raw records (all stages for unit completeness). Trait and separate count data: entire adults/subadults, no juvenile pooled weights or fragments. Existing validated mass RDS matched by station, replicate, individual ID; duplicate ID records rejected. Count-only and weighing-only records must not be added: counts are a distinct denominator and do not establish the fraction weighed. VERS2022 crosswalk used; subspecies records accepted only where observed binomial maps to one analysis taxon. Ambiguous complexes excluded, making common-support pool selective; not representative of the whole community. Unresolved taxa need a separately labeled sensitivity study after taxonomic approval.
+2. Earthworms: **V2 supersedes the earlier six-positive-label restriction.**
+   The project owner confirmed six 25 × 25 cm monoliths at every quantitative #Vers2022 station; where quantitative sampling was impossible the station was sampled qualitatively instead. No pooling or pairing of the two methods. Use a six-unit registry independent of positive records for fully allocated quantitative sites. Counts and individual mass records are separate streams; retain unallocated positive records in station-level totals and empirical species reference, but not spatial effort resampling. Shared adult/subadult curves require both count and mass allocation; no random allocation of missing replicate IDs. For count curves, additionally flag monoliths with fewer counted adults than measured adults (do not fill missing counts using masses). Whole individuals of all stages except cocoons form a separate taxonomic population; adult/subadult entire individuals with positive individual masses form the phenotype population, no pooled juvenile weights or fragments. VERS2022 crosswalk used; subspecies records accepted only where observed binomial maps to one analysis taxon. Ambiguous complexes remain unassigned to external traits. Common support remains selective; see review diagnostics. This is a distinction between the two record streams, not a reconstruction of true abundances.
 3. Support: measured includes S1/S2 on identified, measured positive-mass records; common additionally requires BETSI value. Each row represents a measured individual; species means implicitly abundance-weighted through repeated individuals. Full observed trait coverage reported separately on captured abundance with available traits; main comparison is not reconstruction of unweighed individuals. Sites with zero eligible trait observations are counted in pool audit but not convergence curve.
 4. Effort: the primary pooled curve uses a six-unit reference for every site-year. With exactly six nominal units, enumerate k-unit subsets up to 100, otherwise sample 100. In the ten-unit protocol, generate 100 uniform permutations of six of ten units, use the same reference for every k within a draw and the first k units as a nested subset; same draws for each scenario, scope and intermediate coverage where site support overlaps. This avoids changing the site-year population with k, or comparing six-unit errors against mixed six- and ten-unit denominators. Do not equate observed maximum effort with ecological truth. Use all ten units in a conditional sensitivity for the ten-unit campaign, with the same pooled empirical traits and scales. This is not a second primary dataset. Empty eligible subsets/references are invalid, not zeros. The count of eligible observations in the six-unit reference is summarized across draws; the min20 diagnostic uses its median.
 5. Individual effort: select 5, 10, 15, 20, 25, 30 measured individuals without replacement, 100 replicates each. Fixed sites with at least 30 eligible individuals at full available extent (six or ten units); this is a measured-individual, not spatial-effort, comparison. Measurement-effort curve conditional on caught/eligible individuals, not a trap-based field sampling curve.
 6. Distance: exact first Wasserstein distance on natural-log traits, divided by pooled cohort-and-scenario log-trait IQR for dimensionless convergence. Report site medians across draws, then median and 25th/75th percentiles across sites. Quantile and IQR errors likewise scaled; median_mean_log_error is mean-log error, not arithmetic CWM error. Equal weight per site-year (or site for earthworms). These are descriptive estimates, not independent-sample inference; check unique physical station IDs before inference for revisited sites. The 0.1 benchmark is illustrative (not validated); success fraction counts empty subsets as failures. Sensitivity with at least 20 eligible individuals at full extent helps diagnose optimistic distances at tiny sample sizes.
-7. Fidelity vs S1: separately, pooled-median-and-IQR standardized log distributions and site median rank agreement at full available extent (six or ten units). These preserve relative trait positions but do not test equality of absolute masses. LOSO empirical diagnostic excludes focal-site individuals, reports support from elsewhere. Allometric diagnostic: species-level regression log(empirical mean mass) on log(BETSI value), at least five measured individuals per species; leave-one-species-out predictions. Calibration tests association, not equivalence. No allometric transformation is used in S3, as BETSI units and source/stage comparability are not fully verified in export. Cross-validation assesses prediction to held-out species, not prediction of within-species variability.
+7. Fidelity vs S1: separately, pooled-median-and-IQR standardized log distributions and site median rank agreement at full available extent (six or ten units). These preserve relative trait positions but do not test equality of absolute masses. LOSO empirical diagnostic excludes focal-site individuals, reports support from elsewhere. Allometric diagnostic: species-level regression log(empirical mean mass) on log(BETSI value), at least five measured individuals per species; leave-one-species-out predictions. Calibration tests association, not equivalence. No allometric transformation is used in S3, as BETSI units and source/stage comparability are not fully verified in export. For earthworms this is a statistical scale sensitivity, not a calibration of ethanol to formalin weights; preservation-dependent shifts are not identified by these data. Cross-validation assesses prediction to held-out species, not prediction of within-species variability.
 8. Repository: pilot under development on the feature branch. Do not copy raw inputs, original BETSI dump or generated analytical outputs into public GitHub without the project team's approval. Use the external input directory; the module's local outputs directory is ignored by Git.
 
 ## Outputs (CSV, PNG)
@@ -114,15 +115,18 @@ This separates three questions:
   counted abundance has a directly interpretable fraction individually
   weighed; earthworm records for counts and weights are separate.
 
-The coverage curves use all positive counts, not only weighed individuals. The primary reference is six units for both campaigns; the ten-unit extension uses all ten units for that protocol.
-Sites require positive count records at every nominal unit and at least one
-identified taxon overall; the pool can differ from the trait-distribution
-pool. Unknown taxa contribute to counted-abundance trait availability but
+The coverage curves use positive counts, not only weighed individuals (adult/subadult counts in the shared Earthworms module; separate all-stage extension below). The primary reference is six units for both campaigns; the ten-unit extension uses all ten units for that protocol.
+Carabid sites require positive count records at every nominal unit.
+For #Vers2022, all six quantitative units were completed; zero adult counts
+are permitted in a monolith only when the count and mass streams are fully
+allocated and no observed adult mass count exceeds its corresponding
+adult count. Both groups require at least one identified taxon for relative
+richness recovery; the pool can differ from the distribution pool. Unknown taxa contribute to counted-abundance trait availability but
 are excluded from taxonomic richness and reference-abundance recovery.
-Sampling uses the common paired-draw helper with the same site-year seed and six-unit reference as the distribution curves when their site support overlaps. The curves
-summarize median across subsets, then median and IQR across eligible sites.
-They are conditional on count-complete observed units, not confirmation of
-deployment or unobserved species occupancy.
+Sampling uses the common paired-draw helper with the same site-year seed and six-unit reference as the distribution curves when their site support overlaps. The curves summarize median across subsets, then median and IQR across eligible sites.
+Carabid results remain conditional on count-complete observed units; earthworm
+results use the confirmed quantitative protocol and the allocation/consistency
+screen. Neither implies complete ecological detection.
 
 The three new tables (`intermediate_trait_availability`,
 `intermediate_coverage_pool`, `intermediate_coverage_curves`) and figures
@@ -234,3 +238,88 @@ detection_matched_species_effort and detection_observed_size_shift; figures
 09–12, input MD5 and sessionInfo. No raw station histories or identifiers
 are exported. The synthetic test checks correct NA and focal-species coding,
 cumulative probability, recovery of simulated p and random-effects meta slope.
+
+## Earthworm extension V2 — allocation, ontogeny and within-population weighing
+
+Project-owner confirmations: all quantitative stations used six monoliths of
+25 × 25 cm (nominal sampled surface 0.375 m² per station); where quantitative
+sampling could not be done, qualitative sampling was performed. Individual
+#Vers2022 weights were obtained under one ethanol-preserved weighing protocol
+(normally grams; the supplied table has no explicit unit metadata). Bouché
+weighed formalin-preserved animals. The preservation contrast is confounded
+with source, period, and population, so no direct raw-weight comparison,
+conversion factor, or pooling of historical and observed weights is justified.
+Qualitative samples are a completely separate dataset; no proximity matching
+or incorporation of their records into quantitative empirical species means.
+
+The common preparation constructs a six-unit register for existing quantitative
+station IDs, not for unreported stations, with observed label counts and
+separate allocation masks. Confirmed deployment does not solve positive records
+without a replicate number. The shared L3 phenotype curves use joint
+count/mass-allocated sites; the count curves also exclude contradictory units
+where adult measured records exceed counted individuals. Adult count recovery
+uses only identified taxa; missing identification is not interpreted as species
+absence. Sites without focal individuals are represented in eligibility audits
+and all-stage extension valid-draw rates, not assigned a zero trait distribution.
+No count record is fabricated from a mass record. Retain all eligible
+quantitative masses (including unallocated units) for reference means and
+within-population phenotypic analyses; no qualitative data enter those means.
+
+The direct-name BETSI match column in earthworm_betsi_review.csv is **for
+expert review only**; even exact spellings may represent differing taxonomic
+concepts. Candidate analysis names and support counts prioritize ambiguous
+complexes by their contribution to counts and measurements. Do not select one
+subspecies, impute a genus mean, or compute an infraspecific mixture without
+documented taxonomic decisions. The strict mapping remains unchanged.
+
+Run the additional diagnostics after the shared analysis (or independently
+with the same inputs):
+
+```bash
+Rscript --vanilla R/earthworm_diagnostics.R /path/to/ALTI-TRAITS-fauna ./outputs
+Rscript --vanilla tests/earthworm_units_smoke.R
+```
+
+- earthworm_unit_audit_v2 / earthworm_mass_audit: site and positive-record
+  allocation/consistency counts. Joint allocated sites can have fewer than
+  six positive raw labels; unresolved monolith IDs are a different issue
+  from true zero counts. Coverage tables keep count and mass totals separate.
+- earthworm_count_population_pool / earthworm_stage_count_coverage /
+  earthworm_count_effort_by_stage: separate all-whole-individuals (exclude
+  cocoons and fragments; retain juveniles and unknown stage) and adult/subadult
+  count streams. Site cohorts can differ; comparisons of curves across stages
+  are descriptive, not a paired stage effect. Each group uses its own
+  count allocation and adult mass contradiction screen. Full six-unit
+  reference; enumerate every subset; actual zero sampled units can enter.
+  Relative richness/abundance use named taxa only; count-fraction denominator
+  includes unidentified individuals. Estimated incidence coverage undefined
+  for one unit or zero incidences. Report valid-site counts and probability
+  of capturing any individual / identified taxon.
+- earthworm_counts_by_method_stage / earthworm_masses_by_method_stage:
+  independent descriptive tables. Qualitative and quantitative records are
+  **never merged**, not even for empirical reference values. No comparative
+  method effect is inferred from unpaired stations.
+- earthworm_log_mass_partition: exact descriptive variance partition of
+  quantitative, identified, individual log ethanol masses (adults/subadults),
+  species > stage within species > station within species/stage > residual.
+  Uses all eligible measured individuals, including masses with missing
+  monolith ID. Order-dependent, sample-weighted, and not an unbiased estimate
+  of random variance components: sparse strata can inflate the between-strata
+  component. No juvenile pooled masses.
+- earthworm_within_population_measurement_effort: sample without replacement
+  within site × species or site × species × stage, 100 draws; fixed strata
+  with >=10 or >=20 observed measurements, separately. Median absolute
+  log-geometric-mean error expressed as a multiplicative factor, absolute log
+  IQR error, W1 / pooled log-mass IQR and illustrative factor 1.10 attainment.
+  Equal weight per eligible stratum, not per species or station. No inference
+  for strata with fewer than the threshold. Full observed stratum (not an
+  infinitely sampled population) is the comparator.
+- Figures VDT01–03 summarize these diagnostics. All derived results are private.
+
+The quantitative station- and replicate-level analysis should be reported
+separately from qualitative samples. A monolith-level occupancy model would
+describe spatial occurrence/availability and detection conditional on the
+soil volume and sampling/identification protocol, not the same estimand as
+pitfall trap activity-density. No worm occupancy model is adjusted by this
+extension. Validate taxonomic complexes and confirm the raw mass unit and
+actual protocol metadata before making absolute body-mass claims.
