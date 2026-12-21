@@ -519,3 +519,87 @@ ecological standards. The separate detection curves describe different
 group-specific model estimands; beta-binomial heterogeneity sensitivity is
 currently only available for adult earthworms, not matched for carabids.
 All comparison outputs are aggregate and must stay private until authorized.
+
+### S3 on recorded abundance, not restricted to weighed individuals
+
+Run after V3 (the older ten-trap measured-support aggregate tables must be
+available). This third analysis answers a different question from the S1/S2/S3
+common measured support: how precisely can the distribution of **external
+species-level trait values weighted by recorded abundance** be characterized?
+It is not the distribution of true individual body sizes.
+
+```bash
+Rscript --vanilla tests/s3_capture_smoke.R
+RMQS_GROUP_REGISTRY=/private/all_clean_sp.csv \
+V3_TABLES=/private/v3/tables \
+Rscript --vanilla R/s3_capture.R /private/ALTI-TRAITS-fauna /private/s3_run
+```
+
+The two arguments and V3 preparation remain unchanged. The new aggregate
+outputs are in `/private/s3_run/s3/` (the preparation also writes auxiliary
+tables outside that folder). For carabids and adult earthworms the exact V3
+eligible counted pools are reused, **not** the common mass-measured support.
+For carabids the observed units must have positive count records; for VDT use
+the explicitly eligible adult monolith count stream. For isopods and diplopods,
+use the RMQS rows of the supplied register and strict species-level positive
+numeric BETSI Body_length. Equal weight per distinct textual source after
+deduplicating identical source/trait values; no guessed synonym or genus-level
+imputation. BETSI values use the same canonical numeric trait convention as
+V3. No new individual measurement data are supplied by the register.
+
+The register uses four- and two-digit year codes as well as city spelling and
+space variants, so identify units by year × numeric station ID × method ×
+replicate, cross-check all four fields against the sample code, and never
+count code aliases as extra units. Require *all* nominal unit indices to be
+represented, no unusable/error units and no contradictory EMPTY + fauna
+markers. Exclude station-methods with repeated target-group collection IDs
+or invalid target count/code; no arbitrary choice of duplicate. Group-positive
+stations are retained even if no exact species trait is available, so they
+contribute to invalid-draw probabilities. Non-recorded taxa in an otherwise
+valid unit are treated as zero **only as a provisional reconstruction of the
+recorded assemblage**. The multi-group register does not establish that the
+target group was completely processed, so these are conditional exploratory
+curves, not verified zeros, occupancy, or unbiased detection probability.
+Do not infer absences or a complete species list from the register. Analysis
+is restricted to Barber and hand sorting, with diplopods in 2024 only pending
+2025 processing confirmation. Explicitly audit all years/methods even if not
+analysed. Species-level trait distributions use all recorded stages for the
+new arthropods; VDT remains adult counts only. Unidentified individuals and
+unmatched species remain in the coverage denominator, never assigned a trait.
+
+Use six-unit observed references (2025 ten-trap sites receive uniformly
+sampled six-unit reference draws) plus a separate ten-trap sensitivity on
+sites with all ten units. Resample without replacement, using existing
+`design_draws` (all combinations when <=100, otherwise seeded subsets).
+W1 is computed on abundance-weighted log trait distributions by integrating
+absolute empirical CDF differences over distinct trait values. Normalize by
+fixed abundance-weighted log-trait IQR per group/method (all eligible
+counted captures, both years where applicable). A zero or nonfinite IQR
+precludes normalized inference. Do not compare absolute mass to length.
+Report median W1, interquartile spread, draw validity, mean probability of
+hitting native W1 <=0.10 (including no-trait draws as failures), species
+richness recovery, reference abundance of detected identified taxa (not the
+fraction of individuals actually captured), estimated incidence coverage,
+fraction of counts with external traits and probability of >=20 matched
+individuals. Site summaries are equally weighted, not dominated by large
+captures. Richness and incidence estimands condition on valid denominators;
+W1 and trait fraction are conditional on nonempty relevant distributions.
+Decision grid illustrates thresholds 90% richness, 95% reference abundance,
+90% incidence coverage, 80% probability of W1 <=0.10, before reference
+effort. A missing threshold effort is not a claim that the full reference
+suffices; perfect recovery at full effort is tautological. Keep annual
+sensitivity and ten-trap measured-support analysis separate. The latter is
+read unchanged from V3 outputs. These metrics guide discussion, not validated
+ecological standards or equal-cost comparisons. All results remain private.
+
+For the two new arthropod groups, also report the fraction of complete nominal
+references containing zero/one distinct external trait values and the
+fraction with >=20 matched individuals, by group/year/method. A conditional
+median W1 of zero or estimated incidence coverage of one in extremely sparse
+assemblages does not demonstrate adequate trait or inventory characterization.
+Use the diagnostic alongside success probability and yield; do not make a
+sampling recommendation from convergence of degenerate distributions.
+The figures can be regenerated independently:
+```bash
+Rscript --vanilla R/s3_capture_figures.R /private/s3_run/s3
+```
