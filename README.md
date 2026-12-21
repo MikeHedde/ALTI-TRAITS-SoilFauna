@@ -26,6 +26,7 @@ The repository is intended to support the progressive development, harmonisation
 | data/metadata | Data sources, versions and provenance |
 | L1_FaunalData | Inventory and assessment of existing faunal datasets |
 | L2_FunctionalTraits | Harmonised functional trait reference framework |
+| [L3_SamplingDesign](L3_SamplingDesign/README.md) | Pilot sampling and measurement effort for community body-dimension distributions |
 | docs | Working documents and deliverables, stored locally |
 
 Additional components will be incorporated as the project progresses.

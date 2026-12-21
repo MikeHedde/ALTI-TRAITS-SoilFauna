@@ -1,0 +1,162 @@
+#!/usr/bin/env Rscript
+# ALTI-TRAITS - three trait representations, matched effort resampling.
+suppressPackageStartupMessages({library(data.table); library(ggplot2)})
+setDTthreads(2)
+args <- commandArgs(TRUE)
+stopifnot(length(args)==2)
+src <- normalizePath(args[1]); out <- normalizePath(args[2],mustWork=FALSE)
+dir.create(file.path(out,"tables"),recursive=TRUE,showWarnings=FALSE)
+dir.create(file.path(out,"figures"),recursive=TRUE,showWarnings=FALSE)
+save_t <- function(x,n) fwrite(x,file.path(out,"tables",paste0(n,".csv")),na="")
+num <- function(x) suppressWarnings(as.numeric(sub(",",".",trimws(as.character(x)),fixed=TRUE)))
+key <- function(x) {
+ x <- trimws(gsub("\\([^)]*\\)"," ",x)); x <- gsub("[[:space:]]+"," ",x)
+ x <- tolower(sub("^([A-Za-z-]+ [a-z-]+).*$","\\1",x))
+ x[is.na(x)|!grepl("^[a-z-]+ [a-z-]+$",x)|grepl(" (sp|spp|indet)$",x)] <- NA_character_
+ x
+}
+# Strictly positive numerical records, species rank only (no unlabeled subsp pooling).
+bf <- file.path(src,"data/external/betsi/full_dump/betsi_all.csv")
+b <- fread(bf,sep=";",encoding="UTF-8",select=c("family","species","subspecies","rank","raw_trait_value","trait_value","source_name","taxon_id"), colClasses=list(character=c("family","species","subspecies","rank","raw_trait_value","trait_value","source_name","taxon_id")))
+b[,taxon:=key(species)]; b[,val:=num(trait_value)]
+b <- b[!is.na(taxon)&is.finite(val)&val>0&rank %chin% c("Species","Subspecies")]
+b[,source_name:=fifelse(is.na(source_name)|source_name=="","unknown",source_name)]
+bt <- b[rank=="Species" & family=="Carabidae" & raw_trait_value %chin% c("Body_length","Fresh_body_weight")]
+bw <- b[raw_trait_value=="Fresh_body_weight" & grepl("Lombriciens de France",source_name,fixed=TRUE)]
+# Earthworm bridge: use the supplied #Vers2022 crosswalk; allow
+# subspecies-level records only when the observed binomial resolves to one
+# analysis taxon. Keep analysis names intact (including infraspecific labels).
+tf <- file.path(src,"data/external/betsi/full_dump/VERS2022_taxonomy.csv")
+tax <- fread(tf,sep=";",encoding="Latin-1",colClasses="character")
+fullkey <- function(x) {
+ y <- trimws(gsub("\\([^)]*\\)"," ",x))
+ y <- gsub("[[:space:]]+"," ",y)
+ y <- sub("^([A-Za-z-]+ [a-z-]+( [a-z-]+)?).*$","\\1",y)
+ y <- sub(" (var|typique|groupe|sensu)$","",y)
+ tolower(y)
+}
+tax[, `:=`(old=fullkey(bouche72_name),drilo_full=fullkey(drilobase_name),drilo=key(drilobase_name),analysis=trimws(name_for_analysis))]
+tax <- tax[!is.na(drilo)&!is.na(analysis)&analysis!=""&analysis!="NA"]
+obsmap <- tax[,.(n_analysis=uniqueN(analysis),analysis=first(analysis)),by=drilo]
+# BETSI historical names may already be Drilobase names, or original Bouché names.
+aliases <- unique(rbindlist(list(tax[,.(alias=drilo_full,analysis)],tax[,.(alias=old,analysis)])))
+aliases <- aliases[!is.na(alias)&alias!=""&alias!="na"]
+amap <- aliases[,.(n_analysis=uniqueN(analysis),analysis=first(analysis)),by=alias]
+safe_alias <- amap[n_analysis==1]
+bw[,alias:=fullkey(fifelse(rank=="Subspecies"&!is.na(subspecies)&subspecies!="",subspecies,species))]
+bw <- merge(bw,safe_alias[,.(alias,analysis)],by="alias",all.x=TRUE)
+# Fallback only if ALL compatible Drilobase binomials map to one analysis taxon.
+bw[is.na(analysis)&rank=="Species",analysis:=obsmap[n_analysis==1]$analysis[match(taxon,obsmap[n_analysis==1]$drilo)]]
+bw <- bw[!is.na(analysis)]
+# Map back to observed names with an unambiguous species-level mapping.
+bw <- merge(bw[,!"taxon"],obsmap[n_analysis==1,.(analysis,taxon=drilo)],by="analysis",allow.cartesian=TRUE)
+save_t(obsmap,"earthworm_taxonomy_resolution")
+# Equal weight to each source; deduplicate exact repeated source/trait values.
+make_trait <- function(x,trait) {
+ y <- unique(x[raw_trait_value==trait,.(taxon,source_name,val)])
+ if(!nrow(y)) return(data.table(taxon=character(),betsi=numeric(),n_sources=integer(),n_values=integer()))
+ yy <- y[,.(source_mean=mean(val),n=.N),by=.(taxon,source_name)]
+ yy[,.(betsi=mean(source_mean),n_sources=.N,n_values=sum(n)),by=taxon]
+}
+lengths <- make_trait(bt,"Body_length"); carmass <- make_trait(bt,"Fresh_body_weight"); wormmass <- make_trait(bw,"Fresh_body_weight")
+# Alternate exact synonym for widespread carabid genera is deliberately NOT inferred.
+save_t(rbindlist(list(
+ lengths[,.(group="Carabidae",trait="Body_length",taxon,betsi,n_sources,n_values)],
+ carmass[,.(group="Carabidae",trait="Fresh_body_weight",taxon,betsi,n_sources,n_values)],
+ wormmass[,.(group="Earthworms",trait="Fresh_body_weight",taxon,betsi,n_sources,n_values)])), "betsi_species_values")
+# Prepare observations; never export private station IDs.
+cf <- file.path(src,"data/raw/carabidae/carabidae.csv")
+c <- fread(cf,sep=";",encoding="Latin-1",colClasses="character",select=c("PROJET","METHODE","NOM_STATION","ID_ECHANTILLON","RANG","NOM_VALIDE","ABONDANCE_TOTALE","MASSE (mg)"))
+c <- c[PROJET %chin% c("RMQS_2024","RMQS_2025") & METHODE=="Pitfall"]
+c[,cohort:=sub("RMQS_","Carabidae_",PROJET)]
+c[,suffix:=gsub("[[:space:]\u00a0]","",sub(".*_","",toupper(ID_ECHANTILLON)))]
+c[,unit:=fifelse(grepl("^PB[0-9]+$",suffix),num(sub("^PB","",suffix)),NA_real_)]
+c[, `:=`(site=trimws(NOM_STATION),taxon=fifelse(RANG=="ES",key(NOM_VALIDE),NA_character_),count=num(ABONDANCE_TOTALE),mass=num(`MASSE (mg)`))]
+c[is.na(count)|count!=1|!is.finite(mass)|mass<=0,mass:=NA_real_]
+c[,nominal:=fifelse(cohort=="Carabidae_2024",6L,10L)]
+c[,valid_unit:=!is.na(unit)&unit>=1&unit<=nominal&!is.na(site)&site!=""]
+audit_c <- c[,.(records=.N,abundance=sum(count,na.rm=TRUE),measured=sum(is.finite(mass))),by=.(cohort,valid_unit)]
+save_t(audit_c,"carabidae_unit_audit")
+# Complete *observed* unit labels; additional unknown units retained only in audit.
+car <- c[valid_unit==TRUE,.(cohort,site,unit,taxon,count,mass)]
+# Check whether station labels join distinct site codes (do not collapse).
+c[valid_unit==TRUE,site_code:=sub("_[^_]+$","",trimws(ID_ECHANTILLON))]
+collisions <- c[valid_unit==TRUE,.(n_code=uniqueN(site_code)),by=.(cohort,site)][n_code>1]
+save_t(collisions[,.(ambiguous_site_labels=.N),by=cohort],"carabidae_site_code_audit")
+if(nrow(collisions)) car <- car[!collisions,on=.(cohort,site)]
+wf <- file.path(src,"data/processed/earthworms/earthworms_raw_clean.rds")
+mf <- file.path(src,"data/processed/earthworms/earthworms_mass_individual_adult_subadult.rds")
+w <- as.data.table(readRDS(wf)); m <- as.data.table(readRDS(mf))
+# Capture denominator = whole adults and subadults only, same biological population.
+w <- w[methode=="quantitatif"&stade %chin% c("adulte","subadulte")&etat=="entier"&replicat %in% 1:6]
+# Only one-individual records with positive mass, validated RDS eligibility.
+m <- m[methode=="quantitatif"&replicat %in% 1:6]
+w[, `:=`(cohort="Earthworms",site=as.character(id_station),unit=as.integer(replicat),taxon=key(taxon),count=num(abondance),mass=NA_real_)]
+m[, `:=`(site=as.character(id_station),unit=as.integer(replicat),taxon=key(taxon))]
+# Match by ID, station and replicate; reject duplicated IDs with discordant or redundant records.
+m <- m[!is.na(id_indiv)&id_indiv!=""]
+m <- m[,if(.N==1L) .(eligible_mass=biomasse) else .(eligible_mass=NA_real_),by=.(site,unit,id_indiv)]
+w[m,on=.(site,unit,id_indiv),mass:=i.eligible_mass]
+w[!is.finite(mass)|mass<=0,mass:=NA_real_]
+# Count and mass are separate record types; never add a weighed individual to count records.
+# All raw quantitative records, including juveniles and fragments, establish represented units.
+wu <- as.data.table(readRDS(wf))[methode=="quantitatif"&replicat %in% 1:6,.(cohort="Earthworms",site=as.character(id_station),unit=as.integer(replicat))]
+# Don't treat several rows with the same individual ID as separate mass observations.
+dup_w <- w[!is.na(id_indiv)&id_indiv!="",.N,by=.(site,unit,id_indiv)][N>1]
+w[dup_w,on=.(site,unit,id_indiv),mass:=NA_real_]
+save_t(data.table(raw_adult_subadult_rows=nrow(w),processed_quantitative_mass_rows=nrow(m),matched_individual_masses=sum(is.finite(w$mass)),duplicate_ids=nrow(dup_w)),"earthworm_mass_audit")
+d <- rbindlist(list(car,w[,.(cohort,site,unit,taxon,count,mass)]))
+u <- unique(rbindlist(list(car[,.(cohort,site,unit)],wu)))
+u[,nominal:=ifelse(cohort=="Carabidae_2025",10L,6L)]
+complete <- u[,.(n_units=uniqueN(unit),nominal=first(nominal)),by=.(cohort,site)][n_units==nominal]
+d[,complete:=FALSE]; d[complete,on=.(cohort,site),complete:=TRUE]
+# Empirical species means from all eligible measured individuals within cohort,
+# including incomplete sites but not non-individual pooled masses.
+emp <- d[is.finite(mass)&!is.na(taxon),.(emp=mean(mass),n_mass=.N),by=.(cohort,taxon)]
+d[emp,on=.(cohort,taxon),`:=`(emp=i.emp,n_mass=i.n_mass)]
+d[cohort!="Earthworms",betsi:=lengths$betsi[match(taxon,lengths$taxon)]]
+d[cohort=="Earthworms",betsi:=wormmass$betsi[match(taxon,wormmass$taxon)]]
+d[cohort!="Earthworms",betsi_mass_alt:=carmass$betsi[match(taxon,carmass$taxon)]]
+d[cohort=="Earthworms",betsi_mass_alt:=betsi]
+d[,common:=is.finite(mass)&is.finite(emp)&is.finite(betsi)]
+save_t(d[,.(sites=uniqueN(site),records=.N,captured=sum(count,na.rm=TRUE),measured=sum(is.finite(mass)),
+ taxa=uniqueN(taxon,na.rm=TRUE),taxa_emp=uniqueN(taxon[is.finite(emp)],na.rm=TRUE),
+ taxa_betsi=uniqueN(taxon[is.finite(betsi)],na.rm=TRUE),
+ taxa_betsi_mass=uniqueN(taxon[is.finite(betsi_mass_alt)],na.rm=TRUE),
+ captured_emp=sum(count[is.finite(emp)],na.rm=TRUE),captured_betsi=sum(count[is.finite(betsi)],na.rm=TRUE),
+ captured_betsi_mass=sum(count[is.finite(betsi_mass_alt)],na.rm=TRUE),
+ measured_emp=sum(is.finite(mass)&is.finite(emp)),measured_common=sum(common)),
+ by=.(cohort,complete)],"coverage")
+save_t(d[!is.na(taxon),.(n_captured=sum(count,na.rm=TRUE),n_measured=sum(is.finite(mass)),emp=first(emp),betsi=first(betsi),betsi_mass_alt=first(betsi_mass_alt)),by=.(cohort,taxon)],"observed_species_coverage")
+# Distinct captured vs weighed denominators. For beetles only, both refer to the
+# same capture table; length proxy comparison is on available trait support.
+proxy <- d[cohort!="Earthworms"&complete&is.finite(betsi),.(
+ captured=sum(count,na.rm=TRUE),measured=sum(is.finite(mass)),
+ cwm_capture=weighted.mean(log(betsi),count,na.rm=TRUE),
+ cwm_measured=if(any(is.finite(mass)))mean(log(betsi[is.finite(mass)])) else NA_real_
+),by=.(cohort,site)]
+save_t(proxy[,.(n_sites=.N,n_paired=sum(is.finite(cwm_measured)&is.finite(cwm_capture)),
+ median_ratio_measured_to_capture=exp(median(cwm_measured-cwm_capture,na.rm=TRUE)),
+ median_absolute_factor=exp(median(abs(cwm_measured-cwm_capture),na.rm=TRUE)),
+ rho=cor(cwm_measured,cwm_capture,method="spearman",use="complete.obs")),by=cohort],"mass_selection_proxy")
+# Leave-one-site-out empirical species means, as a diagnostic of data reuse.
+pool_emp <- d[is.finite(mass)&!is.na(taxon),.(sum_mass=sum(mass),n_total=.N),by=.(cohort,taxon)]
+site_emp <- d[is.finite(mass)&!is.na(taxon),.(site_sum=sum(mass),site_n=.N),by=.(cohort,site,taxon)]
+site_emp <- merge(site_emp,pool_emp,by=c("cohort","taxon"))
+site_emp[,loso:=fifelse(n_total>site_n,(sum_mass-site_sum)/(n_total-site_n),NA_real_)]
+d[site_emp,on=.(cohort,site,taxon),loso:=i.loso]
+los <- d[complete&is.finite(mass)&is.finite(emp),.(n=.N,n_loso=sum(is.finite(loso)),rho=if(sum(is.finite(loso))>=3&&uniqueN(emp[is.finite(loso)])>1&&uniqueN(loso[is.finite(loso)])>1)cor(emp[is.finite(loso)],loso[is.finite(loso)],method="spearman")else NA_real_,abs_log_shift=if(any(is.finite(loso)))median(abs(log(emp[is.finite(loso)])-log(loso[is.finite(loso)])))else NA_real_),by=.(cohort,site)]
+save_t(los[,.(n_sites=.N,coverage_loso=sum(n_loso)/sum(n),median_abs_log_shift=median(abs_log_shift,na.rm=TRUE),median_rank_correlation=median(rho,na.rm=TRUE)),by=cohort],"empirical_loso")
+# Species-level cross-validated allometry. No conversion used in main scenario.
+cal <- list(); cal_pred <- list()
+for(g in unique(d$cohort)){
+ x <- unique(d[cohort==g&is.finite(emp)&is.finite(betsi),.(taxon,emp,betsi,n_mass)])
+ # exclude rare empirical estimates from calibration only
+ x <- x[n_mass>=5]
+ if(nrow(x)<5||length(unique(x$betsi))<3) next
+ fit <- lm(log(emp)~log(betsi),data=x)
+ x[,pred_log:=sapply(seq_len(.N),function(i)predict(lm(log(emp)~log(betsi),data=x[-i]),newdata=x[i]))]
+ x[,cohort:=g]; cal_pred[[g]] <- x
+ cal[[g]] <- data.table(cohort=g,n_species=nrow(x),slope=unname(coef(fit)[2]),rho=cor(x$emp,x$betsi,method="spearman"),loo_rmse_log=sqrt(mean((log(x$emp)-x$pred_log)^2)),loo_median_factor=exp(median(abs(log(x$emp)-x$pred_log))),loo_rho=cor(log(x$emp),x$pred_log,method="spearman"))
+}
+save_t(rbindlist(cal),"calibration_diagnostic");save_t(rbindlist(cal_pred),"calibration_species_loo")

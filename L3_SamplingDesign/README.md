@@ -1,0 +1,91 @@
+# ALTI-TRAITS — L3 Sampling Design, pilot V1
+
+## Objective and reproducibility
+
+Compare convergence of distributions of community body dimensions with number of sampling units (pitfall traps or earthworm monoliths) and number of measured individuals. Three representations use exactly the same measured individuals for the main comparison:
+
+- S1: measured positive individual mass; carabid mass in mg as named in input; earthworm mass in input units.
+- S2: arithmetic mean mass per observed species, estimated separately for each cohort using all eligible individual masses, including incomplete sites. This removes observed intraspecific variation. Leave-one-site-out estimates are a separate sensitivity diagnostic.
+- S3: species-level BETSI Body_length for carabids, Fresh_body_weight for earthworms (Bouché source). Native trait scales; length is not biomass. BETSI values = mean of distinct numeric values within each reference, then an unweighted mean of source means. For Bouché this is a central value of reported entries, potentially range bounds, not necessarily a measured arithmetic mean. No automatic fuzzy matching or imputation.
+
+Length is the proposed body-dimension proxy for future Isopoda/Diplopoda. The current archive does not contain their individual-level datasets. Extension requires checking trait names, taxonomy, measurement units, sex/stage, and sampling-unit design.
+
+Requires R >= 4.3, data.table, ggplot2 (tested with R 4.5.3, data.table 1.18.6.1 and ggplot2 4.0.5 in QuantEco-R). Run from this directory:
+
+```bash
+Rscript --vanilla R/run.R /path/to/ALTI-TRAITS-fauna ./outputs
+```
+
+First argument points to unzipped private data project with original directory structure. BETSI dump and processed earthworm RDS files are used. Original inputs are never modified. Input MD5 checksums and R session details are written on success. Use a fresh output directory for each run. Seed 20261221. The repository contains code and documentation only. Keep the input datasets and generated outputs outside Git until their publication has been approved; derived tables include unpublished empirical species means and coverage counts.
+
+## Design, support and limitations
+
+1. Carabidae: RMQS_2024 and RMQS_2025, Pitfall method only, nominal units 6 and 10 (PB1..PB6 / PB1..PB10). Trim whitespace from code suffixes; do not reinterpret alternative labels (BA, GB or impossible PB numbers) without deployment register. Station labels checked against ID prefixes. Require all nominal numbered units to appear in capture file; this does not prove complete deployment or valid trap effort and excludes sites with possibly empty traps. The 2025 sample includes many unweighed individuals. Pooled mass or abundance not equal to one excluded from S1. Captured abundance includes valid numeric counts even if unweighed.
+2. Earthworms: quantitative records only, six replicates represented in raw records (all stages for unit completeness). Trait and separate count data: entire adults/subadults, no juvenile pooled weights or fragments. Existing validated mass RDS matched by station, replicate, individual ID; duplicate ID records rejected. Count-only and weighing-only records must not be added: counts are a distinct denominator and do not establish the fraction weighed. VERS2022 crosswalk used; subspecies records accepted only where observed binomial maps to one analysis taxon. Ambiguous complexes excluded, making common-support pool selective; not representative of the whole community. Unresolved taxa need a separately labeled sensitivity study after taxonomic approval.
+3. Support: measured includes S1/S2 on identified, measured positive-mass records; common additionally requires BETSI value. Each row represents a measured individual; species means implicitly abundance-weighted through repeated individuals. Full observed trait coverage reported separately on captured abundance with available traits; main comparison is not reconstruction of unweighed individuals. Sites with zero eligible trait observations are counted in pool audit but not convergence curve.
+4. Effort: for each k, enumerate all possible k-unit subsets if <=100, otherwise sample 100 uniformly without replacement. Same subsets for each scenario within site/scope. Unit-level distributions include all eligible observations from selected units; empty subsets invalid rather than zero. Observed full-unit distribution in same scope/scenario is conditional reference, not the true local population distribution.
+5. Individual effort: select 5, 10, 15, 20, 25, 30 measured individuals without replacement, 100 replicates each. Fixed sites with at least 30 eligible individuals at full effort. Measurement-effort curve conditional on caught/eligible individuals, not a trap-based field sampling curve.
+6. Distance: exact first Wasserstein distance on natural-log traits, divided by pooled cohort-and-scenario log-trait IQR for dimensionless convergence. Report site medians across draws, then median and 25th/75th percentiles across sites. Quantile and IQR errors likewise scaled; median_mean_log_error is mean-log error, not arithmetic CWM error. Equal weight per site. The 0.1 benchmark is illustrative (not validated); success fraction counts empty subsets as failures. Sensitivity with at least 20 eligible individuals at full extent helps diagnose optimistic distances at tiny sample sizes.
+7. Fidelity vs S1: separately, pooled-median-and-IQR standardized log distributions and site median rank agreement. These preserve relative trait positions but do not test equality of absolute masses. LOSO empirical diagnostic excludes focal-site individuals, reports support from elsewhere. Allometric diagnostic: species-level regression log(empirical mean mass) on log(BETSI value), at least five measured individuals per species; leave-one-species-out predictions. Calibration tests association, not equivalence. No allometric transformation is used in S3, as BETSI units and source/stage comparability are not fully verified in export. Cross-validation assesses prediction to held-out species, not prediction of within-species variability.
+8. Repository: pilot under development on the feature branch. Do not copy raw inputs, original BETSI dump or generated analytical outputs into public GitHub without the project team's approval. Use the external input directory; the module's local outputs directory is ignored by Git.
+
+## Outputs (CSV, PNG)
+
+- coverage: complete/incomplete cohorts, BETSI mass versus length coverage, mass support, common measured support.
+- observed_species_coverage: species-by-cohort aggregated diagnostics; betsi_species_values: selected central values and reference counts.
+- earthworm_taxonomy_resolution: unique vs ambiguous analysis-taxon mappings.
+- carabidae_unit_audit, carabidae_site_code_audit, earthworm_mass_audit: QC.
+- analysis_pool: complete and trait-supported sites.
+- effort_curves, effort_curves_min20: convergence by sampling effort, including restricted sample-size sensitivity.
+- individual_curves: convergence by number of measured individuals.
+- distribution_fidelity, site_rank_agreement: relative distribution and site-rank comparison to S1.
+- calibration_diagnostic, calibration_species_loo: allometric diagnostics with held-out species.
+- mass_selection_proxy: carabid measured subset vs all captured trait-supported individuals (geometric means on native length).
+- empirical_loso: focal-site data-reuse diagnostic for S2.
+- figures: convergence by sampling unit and measured-individual count, common support.
+
+## Before selecting a sampling protocol
+
+Agree on target (relative body-dimension location, tails, spread, full distribution), acceptable error, and target proportion of stations attaining it. Compare same-support curves separately from full-community trait coverage and sampling selection; a smoother species-assigned distribution does not imply better characterization of real intraspecific variation. Confirm unit codes and deployment register; resolve earthworm complexes and BETSI unit provenance; examine possible stage/sex/phenology bias. These are exploratory curves conditional on supplied records, not a power analysis or universal sampling recommendation.
+
+## Scale-sensitivity follow-up
+
+After the main run, execute:
+
+```bash
+Rscript --vanilla R/scale_sensitivity.R /path/to/ALTI-TRAITS-fauna ./outputs
+```
+
+This reuses the same preparation file and recalculates the normalization of all
+reported distance and quantile errors on the observed individual log-mass IQR.
+S1 and S2 retain their native log-mass differences; S3 log differences are
+multiplied by the estimated log-log slope (fit on species with at least five
+observations). This is an allometry-based normalization diagnostic, not a fully
+validated conversion of length to mass. The slope is fitted on the reference
+species, not held out in this sensitivity; see the independent LOSO-species
+calibration diagnostic for predictive checks. Absolute offsets are not inferred.
+It does not recompute threshold-success fractions, which are deliberately
+omitted in these scaled tables. See scale_audit.csv, the three
+mass_scale_sensitivity tables and figure 03. Strong sensitivity to the
+normalization is a warning against comparing the original curves naively.
+
+## Developer checks
+
+From the repository root, run the synthetic end-to-end test (no research data required):
+
+```bash
+Rscript --vanilla L3_SamplingDesign/tests/smoke.R
+```
+
+The test constructs and deletes temporary fictional data with the required schema,
+runs both analytical scripts and checks key output invariants. It checks pipeline
+execution, not ecological validity or the completeness of real-world taxonomy.
+
+## Next steps
+
+- Confirm deployment/validity metadata and harmonise atypical trap identifiers.
+- Review ambiguous earthworm synonym complexes and the unit, sex and life-stage provenance of BETSI records.
+- Diagnose measured-subset selection versus the full captured community, especially in 2025.
+- Compare location, spread, tails and distribution shape separately on defined common support;
+  choose biologically justified error tolerances and target proportions of sites before issuing sampling recommendations.
+- Add other taxonomic groups only after validating their respective measurement and sampling schemas.

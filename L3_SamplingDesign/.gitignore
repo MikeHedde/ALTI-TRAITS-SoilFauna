@@ -1,0 +1,12 @@
+# Unpublished data and analytical outputs must remain local.
+/data/
+/outputs/
+/results/
+/logs/
+/RESULTATS*.md
+*.log
+*.csv
+*.rds
+*.RData
+*.rda
+*.zip

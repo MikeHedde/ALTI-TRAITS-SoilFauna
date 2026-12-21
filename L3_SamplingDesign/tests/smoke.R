@@ -1,0 +1,73 @@
+#!/usr/bin/env Rscript
+# Entirely fictional fixtures: no project data, site names or observed results.
+suppressPackageStartupMessages(library(data.table))
+here <- dirname(normalizePath(sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value=TRUE)[1])))
+module <- dirname(here)
+local({
+  root <- tempfile("alti-synthetic-")
+  dir.create(root)
+  on.exit(unlink(root, recursive=TRUE), add=TRUE)
+  src <- file.path(root,"input")
+  out <- file.path(root,"output")
+  dirs <- c("data/external/betsi/full_dump","data/raw/carabidae","data/processed/earthworms")
+  for (p in dirs) dir.create(file.path(src,p), recursive=TRUE)
+  # Invented genus/species names and numerical values; eight distinct traits.
+  suffix <- c("alfa","beta","gamma","delta","epsilon","zeta","eta","theta")
+  beetles <- paste("Ficticarabus",suffix)
+  worms <- paste("Fictilumbricus",suffix)
+  traits <- rbindlist(list(
+    data.table(family="Carabidae",species=beetles,raw_trait_value="Body_length",trait_value=seq(4,18,2),source_name="Synthetic only"),
+    data.table(family="Carabidae",species=beetles,raw_trait_value="Fresh_body_weight",trait_value=seq(4,18,2)^3,source_name="Synthetic only"),
+    data.table(family="Lumbricidae",species=worms,raw_trait_value="Fresh_body_weight",trait_value=seq(.2,1.6,.2),source_name="Lombriciens de France — synthetic fixture")
+  ))
+  traits[, `:=`(rank="Species",subspecies="",taxon_id=seq_len(.N))]
+  betsi_dir <- file.path(src,dirs[1])
+  fwrite(traits,file.path(betsi_dir,"betsi_all.csv"),sep=";")
+  tax <- data.table(bouche72_name=worms,drilobase_name=worms,name_for_analysis=worms)
+  fwrite(tax,file.path(betsi_dir,"VERS2022_taxonomy.csv"),sep=";")
+  set.seed(42)
+  car <- rbindlist(lapply(c(2024L,2025L),function(yr){
+    z <- CJ(site=c("SyntheticA","SyntheticB","SyntheticC"),unit=seq_len(if(yr==2024)6L else 10L),sp=seq_along(beetles))
+    # Make site compositions distinct without removing any species.
+    z <- rbind(z,z[site=="SyntheticA"&sp<=3],z[site=="SyntheticC"&sp>=6])
+    z[, `:=`(PROJET=paste0("RMQS_",yr),METHODE="Pitfall",NOM_STATION=site,
+             ID_ECHANTILLON=paste0(site,"_PB",unit),RANG="ES",NOM_VALIDE=beetles[sp],
+             ABONDANCE_TOTALE=1L,`MASSE (mg)`=(2+2*sp)^3 * exp(rnorm(.N,0,.2)))]
+    z[,c("site","unit","sp"):=NULL]
+    z
+  }))
+  # Deliberately include a captured but unweighed specimen.
+  car[1,`MASSE (mg)`:=NA_real_]
+  fwrite(car,file.path(src,dirs[2],"carabidae.csv"),sep=";",na="")
+  w <- CJ(id_station=c("SyntheticX","SyntheticY","SyntheticZ"),replicat=1:6,sp=seq_along(worms))
+  w <- rbind(w,w[id_station=="SyntheticX"&sp<=3],w[id_station=="SyntheticZ"&sp>=6])
+  w[, `:=`(id_indiv=paste0("fictional",seq_len(.N)),taxon=worms[sp],methode="quantitatif",stade="adulte",etat="entier",
+           abondance=1L,biomasse=(sp*.2)*exp(rnorm(.N,0,.2)))]
+  w[,sp:=NULL]
+  saveRDS(w,file.path(src,dirs[3],"earthworms_raw_clean.rds"))
+  saveRDS(w,file.path(src,dirs[3],"earthworms_mass_individual_adult_subadult.rds"))
+  exe <- file.path(R.home("bin"),"Rscript")
+  for (script in c("run.R","scale_sensitivity.R")) {
+    code <- system2(exe,c("--vanilla",shQuote(file.path(module,"R",script)),shQuote(src),shQuote(out)))
+    stopifnot(code==0L)
+  }
+  tab <- function(name) fread(file.path(out,"tables",paste0(name,".csv")))
+  eff <- tab("effort_curves")
+  stopifnot(setequal(eff$cohort,c("Carabidae_2024","Carabidae_2025","Earthworms")),
+            setequal(eff[scope=="common",scenario],c("mass","emp","betsi")),
+            all(eff$n_sites==3),all(eff$median_w1>=0),all(eff$mean_valid_fraction==1),
+            all(eff[k==ifelse(cohort=="Carabidae_2025",10L,6L),median_w1]<1e-10))
+  cov <- tab("coverage")
+  stopifnot(all(cov$complete),all(cov$taxa_betsi==8),cov[cohort=="Carabidae_2024",measured]<cov[cohort=="Carabidae_2024",captured])
+  cal <- tab("calibration_diagnostic")
+  stopifnot(nrow(cal)==3L,all(is.finite(cal$slope)),all(cal$slope>0))
+  ranks <- tab("site_rank_agreement")
+  stopifnot(all(is.finite(ranks$rho_emp)),all(is.finite(ranks$rho_betsi)))
+  sc <- tab("effort_curves_mass_scale_sensitivity")
+  stopifnot(nrow(sc)==nrow(eff),all(sc$median_w1>=0),!"mean_p_w1_le_0_1" %in% names(sc),
+            all(sc[scenario=="mass",factor]==1))
+  stopifnot(nrow(tab("individual_curves"))>0,
+            length(list.files(file.path(out,"figures"),pattern="\\.png$"))==3L,
+            file.exists(file.path(out,"input_md5.txt")),file.exists(file.path(out,"sessionInfo.txt")))
+  message("Synthetic end-to-end smoke test passed")
+})
