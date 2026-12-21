@@ -89,3 +89,56 @@ execution, not ecological validity or the completeness of real-world taxonomy.
 - Compare location, spread, tails and distribution shape separately on defined common support;
   choose biologically justified error tolerances and target proportions of sites before issuing sampling recommendations.
 - Add other taxonomic groups only after validating their respective measurement and sampling schemas.
+
+## Intermediate community and trait coverage
+
+Run independently of the distribution curves (same input schema):
+
+```bash
+Rscript --vanilla R/intermediate_coverage.R /path/to/ALTI-TRAITS-fauna ./outputs
+```
+
+This separates three questions:
+
+- **Taxonomic completeness relative to observed full effort:** fraction of
+  identified reference taxa recovered and fraction of identified reference
+  abundance belonging to those detected taxa. These reach one at full effort by
+  definition, and are not estimates of unknown species richness.
+- **Estimated incidence sample coverage:** coverage estimated with unit
+  incidences (single-unit and double-unit taxa; Chao–Jost formula, checked
+  against iNEXT DataInfo when iNEXT is installed). Not evaluated for one unit.
+  With few replicates or spatial heterogeneity the estimator can be uncertain.
+- **Trait availability:** share of identified species and counted abundance
+  having directly measured individual mass, empirical species values, or
+  BETSI traits. Separate BETSI mass versus length for carabids. Only beetle
+  counted abundance has a directly interpretable fraction individually
+  weighed; earthworm records for counts and weights are separate.
+
+The coverage curves use all positive counts, not only weighed individuals.
+Sites require positive count records at every nominal unit and at least one
+identified taxon overall; the pool can differ from the trait-distribution
+pool. Unknown taxa contribute to counted-abundance trait availability but
+are excluded from taxonomic richness and reference-abundance recovery.
+Sampling is as in the main analysis, with a separate random seed. The curves
+summarize median across subsets, then median and IQR across eligible sites.
+They are conditional on count-complete observed units, not confirmation of
+deployment or unobserved species occupancy.
+
+The three new tables (`intermediate_trait_availability`,
+`intermediate_coverage_pool`, `intermediate_coverage_curves`) and figures
+04–06 report these intermediate diagnostics. Integrate with distribution
+curves only after comparing their respective site pools and denominators.
+
+### Detection modelling follow-up
+
+A repeated-detection occupancy model can extend the observational curves:
+separate occurrence and detection by species, estimate detection under
+alternative trap effort, and investigate dependence of detection on body
+dimension. Fit/validate against correctly recorded sampling effort and
+non-detections, distinguish lost/unrecorded traps from observed zeros, and
+allow species-specific detectability plus site/season/method covariates.
+Check independence of within-site units and whether occurrence assumptions
+hold. Occupancy-corrected presence distributions answer a different
+question from abundance-weighted or individual body-mass distributions;
+do not reweight individual masses using occupancy probabilities alone.
+No occupancy model is fitted by this diagnostic script.

@@ -47,7 +47,7 @@ local({
   saveRDS(w,file.path(src,dirs[3],"earthworms_raw_clean.rds"))
   saveRDS(w,file.path(src,dirs[3],"earthworms_mass_individual_adult_subadult.rds"))
   exe <- file.path(R.home("bin"),"Rscript")
-  for (script in c("run.R","scale_sensitivity.R")) {
+  for (script in c("run.R","scale_sensitivity.R","intermediate_coverage.R")) {
     code <- system2(exe,c("--vanilla",shQuote(file.path(module,"R",script)),shQuote(src),shQuote(out)))
     stopifnot(code==0L)
   }
@@ -67,7 +67,11 @@ local({
   stopifnot(nrow(sc)==nrow(eff),all(sc$median_w1>=0),!"mean_p_w1_le_0_1" %in% names(sc),
             all(sc[scenario=="mass",factor]==1))
   stopifnot(nrow(tab("individual_curves"))>0,
-            length(list.files(file.path(out,"figures"),pattern="\\.png$"))==3L,
+            length(list.files(file.path(out,"figures"),pattern="\\.png$"))==6L,
             file.exists(file.path(out,"input_md5.txt")),file.exists(file.path(out,"sessionInfo.txt")))
+  inter <- tab("intermediate_coverage_curves")
+  stopifnot(all(inter[metric=="incidence_coverage"&k==1L,n_valid]==0L),
+            all(inter[metric %in% c("relative_richness","reference_abundance_represented")&k==ifelse(cohort=="Carabidae_2025",10L,6L),median]==1),
+            all(inter[is.finite(median),median>=0&median<=1]))
   message("Synthetic end-to-end smoke test passed")
 })
