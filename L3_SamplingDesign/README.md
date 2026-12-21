@@ -142,3 +142,95 @@ hold. Occupancy-corrected presence distributions answer a different
 question from abundance-weighted or individual body-mass distributions;
 do not reweight individual masses using occupancy probabilities alone.
 No occupancy model is fitted by this diagnostic script.
+
+## Detection pilot — pooled RMQS Carabidae (2024–2025)
+
+Run independently, preferably in a fresh private output directory:
+
+```bash
+Rscript --vanilla R/detection.R /path/to/ALTI-TRAITS-fauna ./detection_outputs
+Rscript --vanilla tests/detection_smoke.R
+```
+
+Requires unmarked in addition to the existing L3 dependencies. This extends
+Prunot et al. (2026), *Imperfect detection and sampling effort shape ground
+beetle (Carabidae) diversity indicators in large-scale monitoring*, Ecological
+Indicators 190, 115220. It differs from that protocol comparison: we use each
+individual numbered pitfall trap as a spatial replicate rather than treating
+nested 2-, 4-, 6-, 8- and 10-trap aggregations as independent observations.
+No GPD data or cross-method interception length is modelled here.
+
+**Critical limitation:** the current carabid file is a positive-capture table,
+not a verified trap-deployment/recovery register. We only assign a zero to a
+focal species when another positive carabid count establishes that the trap
+was represented. Unrepresented traps remain NA; wholly unrepresented
+stations cannot enter this analysis. Even represented traps may have incomplete
+effort or taxonomic identification. Consequently these are provisional,
+capture-conditioned detection estimates, not absolute field detectability.
+The main pool requires all nominal numbers to be represented (6 in 2024,
+10 in 2025). A sensitivity includes all site-years with >=2 represented units.
+Neither pool is an unbiased sample of deployed traps. The main pool can be
+enriched for highly productive sites. Replace the inferred mask with verified
+trap-level recovery/usability and actual exposure records before interpreting
+absolute detection estimates or recommending effort.
+
+- Site-year dates from capture records require one valid start/end pair within
+  the campaign year and duration 1–60 d (screen for gross date anomalies, not
+  independent validation). Date-incomplete/conflicting or implausible records
+  excluded from the models, audited by year. The modelled pool may differ
+  from the trait-resampling pool. Year and centered DOY are occupancy covariates.
+  Main detection probability per represented trap is constant within species;
+  sensitivity lets log(duration/28 d) or campaign (2024 reference) enter p.
+  These alternatives estimate p at 28 d and in 2024 respectively, not
+  identical estimands. Spatial replicates require conditional independence
+  and site-level availability throughout the sampling period; activity,
+  microhabitat, heterogeneous density and trap spacing can violate this.
+- Species-level unmarked::occu fits; primary threshold >=7 observed
+  station-years, >=2 with multiple positive traps, and positive-definite
+  finite coefficient covariance, optimizer convergence, bounded detection
+  intercept and SE. Report candidates, rejected/unstable fits and alternative
+  thresholds >=5 and >=10. The stability rules are pragmatic diagnostics,
+  not proof of good fit. Species with insufficient records are not assigned
+  estimated p. No zero history is inferred for sites outside the positive
+  capture table.
+- Within-species cumulative detection = 1-(1-p)^k, conditional on comparable
+  independent represented traps. It is not a prediction of true assemblage
+  richness or a proof that ten traps exhaust diversity. The p quartiles
+  describe heterogeneity across retained species, not confidence intervals.
+- Species logit detection estimates are related separately to log2(BETSI
+  length) and log2(empirical mean mass, >=5 eligible individuals) via Gaussian
+  random-effects meta-regression (REML between-species variance, inverse total
+  variance, conservative modified Knapp–Hartung t intervals). Coefficient
+  is log-odds change per doubling of the trait. Empirical mass and length
+  have different dimensions; do not compare their doubling slopes directly.
+  Sensitivity checks the same species across the two site pools as well as
+  alternate frequency thresholds and detection covariates. First-stage
+  ecological dependence across species and phylogeny are not modelled;
+  interpret inference as exploratory. Neither p nor its trait regression
+  is individual capture probability, and missing BETSI traits are not imputed.
+- Observed directional bias is an additional exploratory resampling diagnostic
+  using the same common measured-individual support, reference draws, and
+  six-trap matched design as the L3 distribution analyses (ten-trap sensitivity
+  also produced as a table). It reports geometric mean trait relative to
+  the paired reference, aggregating across draws then station-years. A
+  ratio of one at the reference is mechanical. Also report the median absolute
+  multiplicative deviation across draws and the fraction within a factor of
+  1.10 (illustrative, not a validated biological tolerance; empty draws count
+  as failures). For comparing scenarios, the figure and mass-equivalent
+  columns multiply BETSI log deviations by the pooled calibration slope;
+  native values are retained. This is diagnostic scaling, not validated mass
+  conversion. This is NOT a correction
+  of individual masses or activity-density based on species detectability.
+  Incidence-weighted occupancy spectra and abundance-weighted distributions
+  are different estimands; never use 1/p for species occupancy to correct
+  individual mass distributions.
+
+Outputs (private, outside Git): detection_pool_audit, detection_duration_audit,
+detection_species_fits, detection_fit_audit, detection_model_coverage,
+detection_cumulative_summary, detection_species_cumulative,
+detection_trait_meta_regression, detection_trait_prediction,
+detection_trait_effort, detection_matched_species_meta,
+detection_matched_species_effort and detection_observed_size_shift; figures
+09–12, input MD5 and sessionInfo. No raw station histories or identifiers
+are exported. The synthetic test checks correct NA and focal-species coding,
+cumulative probability, recovery of simulated p and random-effects meta slope.
