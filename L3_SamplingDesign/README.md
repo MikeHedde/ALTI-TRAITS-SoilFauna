@@ -471,3 +471,51 @@ Compare the same stable taxa and report how selective that subset is.
 The sensitivity script independently reads the V3 files and reuses the
 exact published-record and unit preparation functions without reading
 RMQS or BETSI, since trait information is unnecessary for this model.
+
+### Cross-taxon synthesis (carabids / adult earthworms)
+
+After the full V3 and carabid detection runs, compare their aggregate output
+tables without rerunning the expensive resampling:
+
+```bash
+Rscript --vanilla tests/comparison_smoke.R
+Rscript --vanilla R/compare_groups.R /private/v3/tables /private/carabid_detection/tables /private/comparison [ /private/all_clean_sp.csv ] [ /private/betsi_all.csv ]
+```
+
+The optional fourth argument is the RMQS/ORCHAMP semicolon-delimited register
+of identified specimens, encoded Latin-1. Only RMQS Isopoda and Diplopoda
+records are audited; positive station and sample counts are not sampling frame
+denominators. Do not equate missing group records with confirmed absences.
+The register has taxon counts but no individual body measurements. The optional
+fifth argument is the BETSI dump: audit positive numeric Body_length at Species
+rank using exact binomial matches, within group; report coverage among identified
+individuals and all counted individuals separately. This is a conservative
+coverage screen, not synonym resolution or assignment of final trait values. The audit
+counts species-level abundance separately, without treating genus-only
+determinations as species or fabricating BETSI values. Before S3 analysis,
+verify group-specific protocol completeness/identification progress and map
+accepted names to BETSI body length; S1 and S2 require individual measurements.
+
+Common6 is a six-unit observed reference (pitfall traps vs destructive
+monoliths): equivalent unit counts are neither equivalent cost nor equivalent
+ecological effort. Coverage curves use the count-analysis pool; trait curves
+use matched measured S1/S2/S3 records, with a second view restricted to sites
+with >=20 common reference individuals. Use the same native log-trait IQR
+normalization as the V3 curves and show the observed-log-mass-IQR/slope
+sensitivity separately (not a calibrated mass distribution). Do not carry
+the native 0.1 threshold probabilities into the rescaled distances. The
+individual curves condition on sites with >=30 common measured individuals
+and resample within observed captures; they do not estimate a per-species
+measurement target or capture probability.
+
+Illustrative decision criteria: median recovery of 90% observed richness,
+95% of reference abundance attributable to detected taxa, 90% estimated
+incidence coverage, and 80% of draws achieving native normalized W1 <= 0.1.
+An absent first_k_before6 means the target was not reached before full
+observed effort, not that six units suffice. Full recovery and zero W1 at
+six are structural (conditional on valid reference); coverage is not.
+Thresholds are adjustable scientific design choices, not validated
+ecological standards. The separate detection curves describe different
+group-specific model estimands; beta-binomial heterogeneity sensitivity is
+currently only available for adult earthworms, not matched for carabids.
+All comparison outputs are aggregate and must stay private until authorized.
