@@ -3,6 +3,7 @@
 # Uses counted records, not only weighed individuals. No occupancy is inferred.
 script <- sub("^--file=","",grep("^--file=",commandArgs(FALSE),value=TRUE)[1])
 source(file.path(dirname(normalizePath(script)),"prepare.R"))
+source(file.path(dirname(normalizePath(script)),"effort_design.R"))
 # Estimated incidence sample coverage (Chao-Jost) for observed selected units:
 # first- and second-order incidence frequencies, with bias-corrected case Q2=0.
 # NA for k=1: coverage cannot be estimated from a single incidence replicate.
@@ -47,7 +48,7 @@ save_t(avail,"intermediate_trait_availability")
 # the denominator includes captured but unidentified individuals.
 counted <- d[complete==TRUE&is.finite(count)&count>0]
 count_pool <- counted[,.(n_count_units=uniqueN(unit),n_identified_taxa=uniqueN(taxon,na.rm=TRUE)),by=.(cohort,site)]
-count_pool[,nominal:=ifelse(cohort=="Carabidae_2025",10L,6L)]
+count_pool[complete,on=.(cohort,site),`:=`(nominal=i.nominal,year=i.year)]
 count_pool[,eligible:=n_count_units==nominal&n_identified_taxa>0]
 eligible <- count_pool[eligible==TRUE]
 save_t(merge(complete[,.(n_complete=.N),by=cohort],eligible[,.(n_count_complete=.N),by=cohort],by="cohort",all.x=TRUE),"intermediate_coverage_pool")
@@ -55,45 +56,48 @@ counted <- counted[eligible,on=.(cohort,site),nomatch=0L]
 set.seed(20261222)
 rows <- list()
 for(g in unique(eligible$cohort)){
- nom <- if(g=="Carabidae_2025")10L else 6L
- for(i in seq_len(nrow(eligible[cohort==g]))){
-  st<-eligible[cohort==g,site][i]
+ group_meta <- complete[cohort==g]
+ for(st in eligible[cohort==g,site]){
+  i<-match(st,group_meta$site); nom<-group_meta$nominal[i]
   x<-counted[cohort==g&site==st]
   taxa<-sort(unique(x$taxon[!is.na(x$taxon)]))
   mat<-matrix(0,nrow=length(taxa),ncol=nom,dimnames=list(taxa,NULL))
   tmp<-x[!is.na(taxon),.(n=sum(count)),by=.(taxon,unit)]
   mat[cbind(match(tmp$taxon,taxa),tmp$unit)]<-tmp$n
-  fulln<-rowSums(mat); full_total<-sum(fulln)
   unit_counts <- x[,.(total=sum(count),emp=sum(count[is.finite(emp)]),
                      betsi=sum(count[is.finite(betsi)]),
                      individual=sum(count[is.finite(mass)])),by=unit][order(unit)]
   stopifnot(identical(as.integer(unit_counts$unit),seq_len(nom)))
-  for(k in seq_len(nom)){
-   cmb<-combn(nom,k,simplify=FALSE)
-   if(length(cmb)>100L)cmb<-cmb[sample.int(length(cmb),100L)]
-   summ<-vapply(cmb,function(a){
-    nd<-rowSums(mat[,a,drop=FALSE])
-    present<-nd>0
-    inc<-rowSums(mat[,a,drop=FALSE]>0)
-    den<-sum(unit_counts$total[a])
-    c(relative_richness=sum(present)/length(taxa),
-      reference_abundance_represented=sum(fulln[present])/full_total,
-      incidence_coverage=incidence_coverage(inc,k),
-      captured_trait_emp=sum(unit_counts$emp[a])/den,
-      captured_trait_betsi=sum(unit_counts$betsi[a])/den,
-      captured_individual=if(g=="Earthworms")NA_real_ else sum(unit_counts$individual[a])/den)
-   },numeric(6))
-   vals<-apply(summ,1,function(y)if(all(is.na(y)))NA_real_ else median(y,na.rm=TRUE))
-   rows[[length(rows)+1L]]<-data.table(cohort=g,site_index=i,k=k,metric=names(vals),val=unname(vals))
+  for(reference in if(nom==10L)c(6L,10L)else 6L){
+   design<-if(reference==6L)"common6"else"extended10"
+   draws<-design_draws(nom,reference,site_seed(g,i,reference))
+   for(k in seq_len(reference)){
+    summ<-vapply(draws[[k]],function(pair){
+     a<-pair$selected; ref<-pair$reference
+     nd<-rowSums(mat[,a,drop=FALSE]); fulln<-rowSums(mat[,ref,drop=FALSE])
+     present<-nd>0
+     inc<-rowSums(mat[,a,drop=FALSE]>0)
+     den<-sum(unit_counts$total[a])
+     c(relative_richness=if(sum(fulln>0)>0)sum(present)/sum(fulln>0)else NA_real_,
+       reference_abundance_represented=if(sum(fulln)>0)sum(fulln[present])/sum(fulln)else NA_real_,
+       incidence_coverage=incidence_coverage(inc,k),
+       captured_trait_emp=sum(unit_counts$emp[a])/den,
+       captured_trait_betsi=sum(unit_counts$betsi[a])/den,
+       captured_individual=if(g=="Earthworms")NA_real_ else sum(unit_counts$individual[a])/den)
+    },numeric(6))
+    vals<-apply(summ,1,function(y)if(all(is.na(y)))NA_real_ else median(y,na.rm=TRUE))
+    rows[[length(rows)+1L]]<-data.table(cohort=g,design=design,site_index=i,k=k,metric=names(vals),val=unname(vals))
+   }
   }
  }
 }
 rr<-rbindlist(rows)
 qfun<-function(x,p)if(all(is.na(x)))NA_real_ else unname(quantile(x,p,na.rm=TRUE))
-curves<-rr[,.(n_sites=.N,n_valid=sum(is.finite(val)),median=qfun(val,.5),p25=qfun(val,.25),p75=qfun(val,.75)),by=.(cohort,k,metric)]
+curves<-rr[,.(n_sites=.N,n_valid=sum(is.finite(val)),median=qfun(val,.5),p25=qfun(val,.25),p75=qfun(val,.75)),by=.(cohort,design,k,metric)]
 stopifnot(all(curves[is.finite(median),median>=0&median<=1+1e-10]),
- all(curves[k==ifelse(cohort=="Carabidae_2025",10L,6L)&metric %chin% c("relative_richness","reference_abundance_represented"),abs(median-1)<1e-10]))
-save_t(curves,"intermediate_coverage_curves")
+ all(curves[k==ifelse(design=="extended10",10L,6L)&metric %chin% c("relative_richness","reference_abundance_represented"),abs(median-1)<1e-10]))
+save_t(curves[design=="common6"],"intermediate_coverage_curves")
+save_t(curves[design=="extended10"],"intermediate_coverage_10trap_sensitivity")
 # Figure 1: trait coverage. Missing S1 earthworm abundance is not a zero.
 plot_av<-melt(avail,id.vars=c("cohort","representation"),measure.vars=c("taxa_fraction","abundance_fraction"),variable.name="denominator",value.name="fraction")
 plot_av[,representation:=factor(representation,levels=c("individual","emp","betsi","betsi_mass"),labels=c("S1 Individual mass","S2 Empirical mean","S3 BETSI trait","BETSI mass (alternative)"))]
@@ -101,8 +105,10 @@ plot_av[,denominator:=factor(denominator,levels=c("taxa_fraction","abundance_fra
 p<-ggplot(plot_av[is.finite(fraction)],aes(denominator,fraction,fill=representation))+geom_col(position=position_dodge(width=.83),width=.77)+facet_wrap(~cohort)+scale_fill_manual(values=c("S1 Individual mass"="#193E71","S2 Empirical mean"="#D17B29","S3 BETSI trait"="#27836B","BETSI mass (alternative)"="#9676B2"))+scale_y_continuous(labels=scales::label_percent(),limits=c(0,1))+labs(x=NULL,y="Trait availability",fill=NULL,title="Availability of body-dimension information",subtitle="Complete labelled units; S1 abundance not identifiable for earthworm count records")+theme_bw(base_size=12)+theme(legend.position="bottom")+guides(fill=guide_legend(nrow=2))
 ggsave(file.path(out,"figures","04_trait_availability.png"),p,width=11,height=5.5,dpi=180)
 # Figure 2: separate composition recovery from estimated coverage.
-p2<-ggplot(curves[metric %chin% c("relative_richness","reference_abundance_represented","incidence_coverage")&is.finite(median)],aes(k,median,color=metric))+geom_line(linewidth=.9)+geom_point(size=1.6)+facet_wrap(~cohort,scales="free_x")+scale_x_continuous(breaks=1:10)+scale_y_continuous(labels=scales::label_percent(),limits=c(0,1))+scale_color_manual(values=c(relative_richness="#193E71",reference_abundance_represented="#D17B29",incidence_coverage="#27836B"),labels=c(relative_richness="Observed reference richness recovered",reference_abundance_represented="Reference abundance of detected taxa",incidence_coverage="Estimated incidence sample coverage"))+labs(x="Sampling units",y="Community completeness",color=NULL,title="Taxonomic completeness before trait analysis",subtitle="Conditional on count-complete sites; site medians across unit subsets; coverage not estimable at k=1")+theme_bw(base_size=12)+theme(legend.position="bottom")+guides(color=guide_legend(nrow=2))
+p2<-ggplot(curves[design=="common6"&metric %chin% c("relative_richness","reference_abundance_represented","incidence_coverage")&is.finite(median)],aes(k,median,color=metric))+geom_line(linewidth=.9)+geom_point(size=1.6)+facet_wrap(~cohort,scales="free_x")+scale_x_continuous(breaks=1:10)+scale_y_continuous(labels=scales::label_percent(),limits=c(0,1))+scale_color_manual(values=c(relative_richness="#193E71",reference_abundance_represented="#D17B29",incidence_coverage="#27836B"),labels=c(relative_richness="Observed reference richness recovered",reference_abundance_represented="Reference abundance of detected taxa",incidence_coverage="Estimated incidence sample coverage"))+labs(x="Sampling units",y="Community completeness",color=NULL,title="Taxonomic completeness before trait analysis",subtitle="Pooled RMQS; matched six-unit references; incidence coverage not estimable at k=1")+theme_bw(base_size=12)+theme(legend.position="bottom")+guides(color=guide_legend(nrow=2))
 ggsave(file.path(out,"figures","05_taxonomic_completeness.png"),p2,width=11,height=5.5,dpi=180)
-p3<-ggplot(curves[metric %chin% c("captured_trait_emp","captured_trait_betsi","captured_individual")&is.finite(median)],aes(k,median,color=metric))+geom_line(linewidth=.9)+geom_point(size=1.6)+facet_wrap(~cohort,scales="free_x")+scale_x_continuous(breaks=1:10)+scale_y_continuous(labels=scales::label_percent(),limits=c(0,1))+scale_color_manual(values=c(captured_individual="#193E71",captured_trait_emp="#D17B29",captured_trait_betsi="#27836B"),breaks=c("captured_individual","captured_trait_emp","captured_trait_betsi"),labels=c(captured_individual="S1 Individual mass",captured_trait_emp="S2 Empirical species mean",captured_trait_betsi="S3 BETSI trait"))+labs(x="Sampling units",y="Fraction of counted abundance with trait",color=NULL,title="Functional information with sampling effort",subtitle="Native trait availability among caught individuals; no claim of distribution fidelity")+theme_bw(base_size=12)+theme(legend.position="bottom")
+p210 <- p2 %+% curves[design=="extended10"&metric %chin% c("relative_richness","reference_abundance_represented","incidence_coverage")&is.finite(median)] + labs(title="Additional effort: ten-trap protocol",subtitle="Conditional 2025 sensitivity; reference is all ten observed units")
+ggsave(file.path(out,"figures","08_taxonomic_completeness_10trap_sensitivity.png"),p210,width=8,height=5.5,dpi=180)
+p3<-ggplot(curves[design=="common6"&metric %chin% c("captured_trait_emp","captured_trait_betsi","captured_individual")&is.finite(median)],aes(k,median,color=metric))+geom_line(linewidth=.9)+geom_point(size=1.6)+facet_wrap(~cohort,scales="free_x")+scale_x_continuous(breaks=1:10)+scale_y_continuous(labels=scales::label_percent(),limits=c(0,1))+scale_color_manual(values=c(captured_individual="#193E71",captured_trait_emp="#D17B29",captured_trait_betsi="#27836B"),breaks=c("captured_individual","captured_trait_emp","captured_trait_betsi"),labels=c(captured_individual="S1 Individual mass",captured_trait_emp="S2 Empirical species mean",captured_trait_betsi="S3 BETSI trait"))+labs(x="Sampling units",y="Fraction of counted abundance with trait",color=NULL,title="Functional information with sampling effort",subtitle="Pooled RMQS, common six-unit reference; no claim of distribution fidelity")+theme_bw(base_size=12)+theme(legend.position="bottom")
 ggsave(file.path(out,"figures","06_functional_coverage_effort.png"),p3,width=11,height=5.5,dpi=180)
 message("INTERMEDIATE COVERAGE SUCCESS")

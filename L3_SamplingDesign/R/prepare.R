@@ -68,22 +68,26 @@ save_t(rbindlist(list(
 cf <- file.path(src,"data/raw/carabidae/carabidae.csv")
 c <- fread(cf,sep=";",encoding="Latin-1",colClasses="character",select=c("PROJET","METHODE","NOM_STATION","ID_ECHANTILLON","RANG","NOM_VALIDE","ABONDANCE_TOTALE","MASSE (mg)"))
 c <- c[PROJET %chin% c("RMQS_2024","RMQS_2025") & METHODE=="Pitfall"]
-c[,cohort:=sub("RMQS_","Carabidae_",PROJET)]
+c[, `:=`(year=as.integer(sub("RMQS_","",PROJET)),cohort="Carabidae_RMQS")]
 c[,suffix:=gsub("[[:space:]\u00a0]","",sub(".*_","",toupper(ID_ECHANTILLON)))]
 c[,unit:=fifelse(grepl("^PB[0-9]+$",suffix),num(sub("^PB","",suffix)),NA_real_)]
 c[, `:=`(site=trimws(NOM_STATION),taxon=fifelse(RANG=="ES",key(NOM_VALIDE),NA_character_),count=num(ABONDANCE_TOTALE),mass=num(`MASSE (mg)`))]
 c[is.na(count)|count!=1|!is.finite(mass)|mass<=0,mass:=NA_real_]
-c[,nominal:=fifelse(cohort=="Carabidae_2024",6L,10L)]
+c[,nominal:=fifelse(year==2024L,6L,10L)]
 c[,valid_unit:=!is.na(unit)&unit>=1&unit<=nominal&!is.na(site)&site!=""]
-audit_c <- c[,.(records=.N,abundance=sum(count,na.rm=TRUE),measured=sum(is.finite(mass))),by=.(cohort,valid_unit)]
+audit_c <- c[,.(records=.N,abundance=sum(count,na.rm=TRUE),measured=sum(is.finite(mass))),by=.(cohort,year,valid_unit)]
 save_t(audit_c,"carabidae_unit_audit")
 # Complete *observed* unit labels; additional unknown units retained only in audit.
-car <- c[valid_unit==TRUE,.(cohort,site,unit,taxon,count,mass)]
+car <- c[valid_unit==TRUE,.(cohort,year,site,unit,taxon,count,mass)]
 # Check whether station labels join distinct site codes (do not collapse).
 c[valid_unit==TRUE,site_code:=sub("_[^_]+$","",trimws(ID_ECHANTILLON))]
-collisions <- c[valid_unit==TRUE,.(n_code=uniqueN(site_code)),by=.(cohort,site)][n_code>1]
-save_t(collisions[,.(ambiguous_site_labels=.N),by=cohort],"carabidae_site_code_audit")
-if(nrow(collisions)) car <- car[!collisions,on=.(cohort,site)]
+collisions <- c[valid_unit==TRUE,.(n_code=uniqueN(site_code)),by=.(cohort,year,site)][n_code>1]
+save_t(collisions[,.(ambiguous_site_labels=.N),by=.(cohort,year)],"carabidae_site_code_audit")
+if(nrow(collisions)) car <- car[!collisions,on=.(cohort,year,site)]
+# Keep repeated geographic names separate by campaign; retain year for audits.
+site_overlap <- unique(car[,.(year,site)])[,.(years=uniqueN(year)),by=site]
+save_t(data.table(labels_in_both_years=sum(site_overlap$years==2L)),"carabidae_site_year_overlap")
+car[,site:=paste(year,site,sep="::")]
 wf <- file.path(src,"data/processed/earthworms/earthworms_raw_clean.rds")
 mf <- file.path(src,"data/processed/earthworms/earthworms_mass_individual_adult_subadult.rds")
 w <- as.data.table(readRDS(wf)); m <- as.data.table(readRDS(mf))
@@ -91,7 +95,7 @@ w <- as.data.table(readRDS(wf)); m <- as.data.table(readRDS(mf))
 w <- w[methode=="quantitatif"&stade %chin% c("adulte","subadulte")&etat=="entier"&replicat %in% 1:6]
 # Only one-individual records with positive mass, validated RDS eligibility.
 m <- m[methode=="quantitatif"&replicat %in% 1:6]
-w[, `:=`(cohort="Earthworms",site=as.character(id_station),unit=as.integer(replicat),taxon=key(taxon),count=num(abondance),mass=NA_real_)]
+w[, `:=`(cohort="Earthworms",year=NA_integer_,site=as.character(id_station),unit=as.integer(replicat),taxon=key(taxon),count=num(abondance),mass=NA_real_)]
 m[, `:=`(site=as.character(id_station),unit=as.integer(replicat),taxon=key(taxon))]
 # Match by ID, station and replicate; reject duplicated IDs with discordant or redundant records.
 m <- m[!is.na(id_indiv)&id_indiv!=""]
@@ -100,17 +104,18 @@ w[m,on=.(site,unit,id_indiv),mass:=i.eligible_mass]
 w[!is.finite(mass)|mass<=0,mass:=NA_real_]
 # Count and mass are separate record types; never add a weighed individual to count records.
 # All raw quantitative records, including juveniles and fragments, establish represented units.
-wu <- as.data.table(readRDS(wf))[methode=="quantitatif"&replicat %in% 1:6,.(cohort="Earthworms",site=as.character(id_station),unit=as.integer(replicat))]
+wu <- as.data.table(readRDS(wf))[methode=="quantitatif"&replicat %in% 1:6,.(cohort="Earthworms",year=NA_integer_,site=as.character(id_station),unit=as.integer(replicat))]
 # Don't treat several rows with the same individual ID as separate mass observations.
 dup_w <- w[!is.na(id_indiv)&id_indiv!="",.N,by=.(site,unit,id_indiv)][N>1]
 w[dup_w,on=.(site,unit,id_indiv),mass:=NA_real_]
 save_t(data.table(raw_adult_subadult_rows=nrow(w),processed_quantitative_mass_rows=nrow(m),matched_individual_masses=sum(is.finite(w$mass)),duplicate_ids=nrow(dup_w)),"earthworm_mass_audit")
-d <- rbindlist(list(car,w[,.(cohort,site,unit,taxon,count,mass)]))
-u <- unique(rbindlist(list(car[,.(cohort,site,unit)],wu)))
-u[,nominal:=ifelse(cohort=="Carabidae_2025",10L,6L)]
-complete <- u[,.(n_units=uniqueN(unit),nominal=first(nominal)),by=.(cohort,site)][n_units==nominal]
+d <- rbindlist(list(car,w[,.(cohort,year,site,unit,taxon,count,mass)]))
+u <- unique(rbindlist(list(car[,.(cohort,year,site,unit)],wu)))
+u[,nominal:=fifelse(cohort=="Carabidae_RMQS"&!is.na(year)&year==2025L,10L,6L)]
+complete <- u[,.(n_units=uniqueN(unit),nominal=first(nominal),year=first(year)),by=.(cohort,site)][n_units==nominal]
 d[,complete:=FALSE]; d[complete,on=.(cohort,site),complete:=TRUE]
-# Empirical species means from all eligible measured individuals within cohort,
+save_t(complete[,.(n_site_years=.N),by=.(cohort,year,nominal)],"site_year_protocol_audit")
+# Empirical species means from all eligible measured individuals pooled across RMQS years,
 # including incomplete sites but not non-individual pooled masses.
 emp <- d[is.finite(mass)&!is.na(taxon),.(emp=mean(mass),n_mass=.N),by=.(cohort,taxon)]
 d[emp,on=.(cohort,taxon),`:=`(emp=i.emp,n_mass=i.n_mass)]
@@ -127,7 +132,15 @@ save_t(d[,.(sites=uniqueN(site),records=.N,captured=sum(count,na.rm=TRUE),measur
  captured_betsi_mass=sum(count[is.finite(betsi_mass_alt)],na.rm=TRUE),
  measured_emp=sum(is.finite(mass)&is.finite(emp)),measured_common=sum(common)),
  by=.(cohort,complete)],"coverage")
+save_t(d[,.(sites=uniqueN(site),records=.N,captured=sum(count,na.rm=TRUE),measured=sum(is.finite(mass)),measured_common=sum(common),captured_emp=sum(count[is.finite(emp)],na.rm=TRUE),captured_betsi=sum(count[is.finite(betsi)],na.rm=TRUE)),by=.(cohort,year,complete)],"coverage_year_audit")
 save_t(d[!is.na(taxon),.(n_captured=sum(count,na.rm=TRUE),n_measured=sum(is.finite(mass)),emp=first(emp),betsi=first(betsi),betsi_mass_alt=first(betsi_mass_alt)),by=.(cohort,taxon)],"observed_species_coverage")
+year_emp <- d[cohort=="Carabidae_RMQS"&is.finite(mass)&!is.na(taxon),.(year_mean=mean(mass),n_mass=.N),by=.(taxon,year)]
+ye <- dcast(year_emp[n_mass>=5],taxon~year,value.var="year_mean")
+if(all(c("2024","2025")%in%names(ye))){
+ ye <- ye[is.finite(`2024`)&is.finite(`2025`)]
+ save_t(data.table(n_shared_species=nrow(ye),rho=if(nrow(ye)>1L)cor(ye$`2024`,ye$`2025`,method="spearman")else NA_real_,
+ median_abs_mass_factor=if(nrow(ye))exp(median(abs(log(ye$`2025`/ye$`2024`))))else NA_real_), "empirical_year_sensitivity")
+}
 # Distinct captured vs weighed denominators. For beetles only, both refer to the
 # same capture table; length proxy comparison is on available trait support.
 proxy <- d[cohort!="Earthworms"&complete&is.finite(betsi),.(

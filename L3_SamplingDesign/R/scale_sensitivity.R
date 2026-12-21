@@ -19,7 +19,7 @@ for(g in unique(d$cohort)){
  }
 }
 sc<-rbindlist(sc);save_t(sc,"scale_audit")
-for(n in c("effort_curves","effort_curves_min20","individual_curves")){
+for(n in c("effort_curves","effort_curves_10trap_sensitivity","effort_curves_min20","individual_curves")){
  z<-merge(fread(file.path(out,"tables",paste0(n,".csv"))),sc,by=c("cohort","scope","scenario"))
  for(v in intersect(c("median_w1","p25_w1","p75_w1","median_median_error","median_mean_log_error","median_q10_error","median_q90_error","median_iqr_error"),names(z))){
   z[,(v):=get(v)*factor]

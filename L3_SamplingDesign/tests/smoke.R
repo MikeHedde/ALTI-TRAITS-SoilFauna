@@ -53,25 +53,34 @@ local({
   }
   tab <- function(name) fread(file.path(out,"tables",paste0(name,".csv")))
   eff <- tab("effort_curves")
-  stopifnot(setequal(eff$cohort,c("Carabidae_2024","Carabidae_2025","Earthworms")),
+  stopifnot(setequal(eff$cohort,c("Carabidae_RMQS","Earthworms")),
             setequal(eff[scope=="common",scenario],c("mass","emp","betsi")),
-            all(eff$n_sites==3),all(eff$median_w1>=0),all(eff$mean_valid_fraction==1),
-            all(eff[k==ifelse(cohort=="Carabidae_2025",10L,6L),median_w1]<1e-10))
+            all(eff[cohort=="Earthworms",n_sites]==3),all(eff[cohort=="Carabidae_RMQS",n_sites]==6),all(eff$median_w1>=0),all(eff$mean_valid_fraction==1),
+            all(eff[k==6L,median_w1]<1e-10))
   cov <- tab("coverage")
-  stopifnot(all(cov$complete),all(cov$taxa_betsi==8),cov[cohort=="Carabidae_2024",measured]<cov[cohort=="Carabidae_2024",captured])
+  stopifnot(all(cov$complete),all(cov$taxa_betsi==8),cov[cohort=="Carabidae_RMQS",measured]<cov[cohort=="Carabidae_RMQS",captured])
   cal <- tab("calibration_diagnostic")
-  stopifnot(nrow(cal)==3L,all(is.finite(cal$slope)),all(cal$slope>0))
+  stopifnot(nrow(cal)==2L,all(is.finite(cal$slope)),all(cal$slope>0))
   ranks <- tab("site_rank_agreement")
   stopifnot(all(is.finite(ranks$rho_emp)),all(is.finite(ranks$rho_betsi)))
   sc <- tab("effort_curves_mass_scale_sensitivity")
   stopifnot(nrow(sc)==nrow(eff),all(sc$median_w1>=0),!"mean_p_w1_le_0_1" %in% names(sc),
             all(sc[scenario=="mass",factor]==1))
   stopifnot(nrow(tab("individual_curves"))>0,
-            length(list.files(file.path(out,"figures"),pattern="\\.png$"))==6L,
+            length(list.files(file.path(out,"figures"),pattern="\\.png$"))==8L,
             file.exists(file.path(out,"input_md5.txt")),file.exists(file.path(out,"sessionInfo.txt")))
   inter <- tab("intermediate_coverage_curves")
   stopifnot(all(inter[metric=="incidence_coverage"&k==1L,n_valid]==0L),
-            all(inter[metric %in% c("relative_richness","reference_abundance_represented")&k==ifelse(cohort=="Carabidae_2025",10L,6L),median]==1),
+            all(inter[metric %in% c("relative_richness","reference_abundance_represented")&k==6L,median]==1),
             all(inter[is.finite(median),median>=0&median<=1]))
+  ext <- tab("effort_curves_10trap_sensitivity")
+  stopifnot(all(ext$cohort=="Carabidae_RMQS"),all(ext$n_sites==3L),max(ext$k)==10L,
+            all(ext[k==10L,median_w1]<1e-10),
+            all(tab("site_year_protocol_audit")[cohort=="Carabidae_RMQS",n_site_years]==3L))
+  source(file.path(module,"R","effort_design.R"),local=TRUE)
+  dr <- design_draws(10L,6L,3L)
+  stopifnot(all(vapply(seq_len(100L),function(i)all(vapply(seq_len(6L),function(k)
+    identical(dr[[k]][[i]]$reference,dr[[6L]][[i]]$reference)&&length(dr[[k]][[i]]$selected)==k&&
+    all(dr[[k]][[i]]$selected%in%dr[[6L]][[i]]$reference),logical(1))),logical(1))))
   message("Synthetic end-to-end smoke test passed")
 })
