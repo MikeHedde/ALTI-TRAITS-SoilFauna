@@ -1005,3 +1005,80 @@ For recovery after completed measured-cohort exports, `TR_REGISTER_ONLY=1`
 reuses the same audited source preparation but runs only the S3 count
 register and writes 09–12 (and identical input/run metadata). Do not
 change source inputs between the measured and register invocations.
+
+### Capture counts, protocol portfolios and weighing (extension)
+
+Run the frozen-input extension after the consolidated S1–S4 analysis:
+
+```bash
+CT_DRAWS=200 Rscript R/capture_tradeoff.R \
+  /private/path/ALTI-TRAITS-fauna /private/path/all_clean_sp.csv /private/output/capture_tradeoff
+Rscript tests/capture_tradeoff_smoke.R
+```
+
+If stages 1–2 completed successfully, rerun only the strict measured protocol
+comparison with `CT_STAGE=protocol_mass`, using the same inputs, output directory
+and draw count. The resume checks all eight previous output tables, input
+hashes and recorded draw counts before proceeding.
+
+This is not a fifth scenario. It separates three estimands and retains the
+previous references and stage filters. No provisional 2026 records are included.
+
+1. **S1, capture-count vs weighing.** For every nested whole-unit subset,
+   derive the total observed count from its own count stream (adult/subadult
+   counts for #Vers2022; all counted carabids). Do not use the number of
+   available individual masses as a synonym for captured count. Exclude from
+   this joint analysis sites with positive weights exceeding counted individuals
+   in any unit, invalid counts, no eligible measured reference, or unresolved
+   adult count allocation. The reference is still the measured/identified
+   individuals at maximum observed effort. Only these measured individuals
+   can be selected for a retrospective weighing design; census at a budget
+   above what is available; failures and actual budgets remain explicit.
+   Post-stratify by fixed capture-count bins within station; aggregate station
+   medians and frequencies with equal station weight. Capture bins pool
+   different subset efforts, hence describe observed conditional performance,
+   not a randomized intervention fixing the number caught.
+2. **S3, equal captured N across portfolios.** Use the documented method
+   registry and the same group/year/frame stations as the strict complementarity
+   audit (2024/25 core, 2025 PB+GPD, 2025 full four-method frame). Sample the
+   realized full portfolio at exactly N=5,10,20,30,50,100,200 *all* counted
+   animals, including unidentified or unmatched animals. All portfolios use
+   one random ranking of the observed union in each draw; comparisons use
+   paired feasible sites at each N. A method with fewer than N collected
+   individuals is infeasible, never substituted by a smaller sample. Report
+   the full-frame feasibility denominators and the informative paired support.
+   W1 is evaluated against the observed union, not the true community; a
+   one-value reference is not informative. Species-unweighted inverse-ECDF
+   IQR of log-trait is a declared S3 scale, not a fallback for a zero
+   count-weighted IQR; both scales are recorded. Repeat with equal weights
+   among represented methods with matched traits as a sensitivity target,
+   not an ecological abundance correction. Recovery, distance and moment
+   metrics can disagree. Conditioning on N does not equalize field costs and
+   does not resample units within portfolios.
+3. **S1, strict PB+GPD 2025.** Establish exact sample-prefix matches and
+   require all 10 PB and 4 GPD unit labels and positive individual identified
+   mass records for both methods. Exclude invalid unit/count and duplicate
+   collection-ID sites; report differing measurement coverage. Rarefy equal
+   numbers of *already weighed* animals, a distinct diagnostic from equal
+   total captured N. For the joint capture/weighing simulation, match the
+   same nested PB subsets at each budget and compare PB-only with PB plus
+   the entire GPD (four arms together, not four independent protocols).
+   Reference = observed measured union; no assertion of unbiased
+   representativeness for unmeasured captures. Different methods add effort
+   and may have selective weighing, so treat this small support as exploratory.
+   No individual mass comparison for DVAC/TM, spiders, isopods, diplopods;
+   no linking of earthworm qualitative and quantitative stations.
+
+Fidelity conventions from the consolidation remain exploratory: W1/IQR <=
+0.1, absolute skewness and Pearson kurtosis errors <=0.25/0.5. SKR fits are
+paired on common informative sites (>=10 pairs, >=3 distinct squared
+skewness values, site moments require >=10 actual matched/measured individuals
+and >=3 trait levels); quartiles reflect random draws, not population CIs.
+No protocol has a cost-based optimum or abundance correction.
+
+Output tables: 01 count/mass support; 02 captured-count bands and 03
+whole-unit effort; 04–06 registry audits and scales; 07 equal-captured-N S3,
+08 paired SKR; 09 method mass audits; 10 equal-weighed-N S1, 11 SKR;
+12–13 joint protocol/count/measurement curves; 14 paired incremental
+contrasts at identical Barber subsets; 15 matched SKR. All are aggregates.
+Missing or small-support values must be reported, not extrapolated.

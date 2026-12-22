@@ -153,3 +153,74 @@ NumericMatrix tc_joint(NumericVector grid,IntegerVector value,IntegerVector spec
  }
  CharacterVector cols(N_MET+9);const char* names[]={"draw","k","budget_id","strategy_id","available","requested","actual","taxa","feasible"};for(int j=0;j<9;++j)cols[j]=names[j];for(int j=0;j<N_MET;++j)cols[j+9]=MET[j];colnames(ans)=cols;return ans;
 }
+
+// Rarefy entire documented protocol portfolios at the SAME number of collected
+// individuals (including unidentified/unmatched ones). A common random ranking
+// of the full observed union couples all portfolios and nested exact-size draws.
+// The balanced output gives equal weight to represented methods with matched
+// traits; it is a sensitivity target, NOT an ecological abundance correction.
+// [[Rcpp::export]]
+NumericMatrix tc_equal_capture(NumericVector grid,IntegerVector value,IntegerVector species,
+    IntegerVector method,IntegerVector count,IntegerMatrix portfolios,IntegerVector targets,
+    int B,double scale,NumericVector cuts,int seed){
+  int nr=value.size(),M=portfolios.ncol(),P=portfolios.nrow(),L=targets.size();
+  if(species.size()!=nr||method.size()!=nr||count.size()!=nr||M<1||P<1||L<1||B<1||cuts.size()<2)
+    stop("invalid rarefaction design");
+  if(targets[0]<1)stop("nonpositive target");
+  for(int l=1;l<L;++l)if(targets[l]<=targets[l-1])stop("targets must increase");
+  Context c(grid,cuts,scale);
+  int maxsp=0;
+  vector<int> universe;
+  vector<vector<double>> full_m(M,vector<double>(grid.size(),0.0));
+  vector<int> full_n(M,0),avail(P,0);vector<double> full_w(grid.size(),0.0),full_bal(grid.size(),0.0);
+  for(int i=0;i<nr;++i){
+    if(method[i]<1||method[i]>M||count[i]<0||value[i]<0||value[i]>grid.size()||species[i]<0)
+      stop("invalid record");
+    maxsp=std::max(maxsp,species[i]);
+    if(count[i]==0)continue;
+    int m=method[i]-1;for(int j=0;j<count[i];++j)universe.push_back(i);
+    if(value[i]>0){full_m[m][value[i]-1]+=count[i];full_w[value[i]-1]+=count[i];full_n[m]+=count[i];}
+    for(int p=0;p<P;++p)if(portfolios(p,m))avail[p]+=count[i];
+  }
+  vector<unsigned char> full_sp(maxsp+1,0);int nref_sp=0;
+  for(int i:universe){int s=species[i];if(s>0&&!full_sp[s]){full_sp[s]=1;nref_sp++;}}
+  int ref_n=std::accumulate(full_n.begin(),full_n.end(),0);
+  for(int m=0;m<M;++m)if(full_n[m]>0)for(size_t v=0;v<grid.size();++v)full_bal[v]+=full_m[m][v]/full_n[m];
+  Dist ref=make_dist(c,full_w,ref_n),ref_bal=make_dist(c,full_bal,ref_n);
+  const int EXTRA=13;NumericMatrix ans(B*P*L*2,N_MET+EXTRA);
+  std::mt19937_64 rng{uint64_t(seed)};int row=0;
+  for(int b=0;b<B;++b){
+    if((b&15)==0)checkUserInterrupt();
+    std::shuffle(universe.begin(),universe.end(),rng);
+    for(int p=0;p<P;++p){
+      vector<int> order;order.reserve(avail[p]);for(int i:universe)if(portfolios(p,method[i]-1))order.push_back(i);
+      vector<unsigned char> sp(maxsp+1,0),meth(M,0);
+      vector<double> w(grid.size(),0.0);vector<vector<double>> wm(M,vector<double>(grid.size(),0.0));
+      vector<int> nm(M,0);int used=0,matched=0,nsp=0,nmeth=0;
+      for(int l=0;l<L;++l){
+        int n=targets[l];bool ok=n<=avail[p];
+        if(ok)while(used<n){
+          int i=order[used++],m=method[i]-1,s=species[i],v=value[i]-1;
+          if(!meth[m]){meth[m]=1;++nmeth;}
+          if(s>0&&!sp[s]){sp[s]=1;++nsp;}
+          if(v>=0){w[v]++;wm[m][v]++;nm[m]++;matched++;}
+        }
+        vector<double> bal(grid.size(),0.0);
+        if(ok)for(int m=0;m<M;++m)if(nm[m]>0)for(size_t v=0;v<grid.size();++v)bal[v]+=wm[m][v]/nm[m];
+        for(int balanced=0;balanced<2;++balanced){
+          Dist a=make_dist(c,ok?(balanced?bal:w):vector<double>(grid.size(),0.0),ok?matched:0);
+          auto q=compare(c,a,balanced?ref_bal:ref);
+          double ex[EXTRA]={double(b+1),double(p+1),double(n),double(balanced),double(ok),double(avail[p]),
+            double(ok?n:0),double(ok?matched:0),double(ok?nsp:0),double(ok?nmeth:0),
+            double(universe.size()),double(nref_sp),double(ref.idx.size())};
+          for(int j=0;j<EXTRA;++j)ans(row,j)=ex[j];
+          for(int j=0;j<N_MET;++j)ans(row,EXTRA+j)=q[j];
+          ++row;
+        }
+      }
+    }
+  }
+  CharacterVector cols(EXTRA+N_MET);
+  const char* names[]={"draw","portfolio_id","target","balanced","feasible","available","actual","matched","species","methods_sampled","ref_captured","ref_species","ref_traits"};
+  for(int j=0;j<EXTRA;++j)cols[j]=names[j];for(int j=0;j<N_MET;++j)cols[EXTRA+j]=MET[j];colnames(ans)=cols;return ans;
+}
