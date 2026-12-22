@@ -1145,3 +1145,87 @@ Include input hash and settings manifests. Figures F01–F07 refer to these
 tables. Exact-frame aggregates are written as checkpoints. Keep all private
 outputs outside Git. The synthetic objective test and actual restricted-input
 runs are required before use.
+
+### Harmonized environmental context and inference sensitivity
+
+Use a frozen, shared environmental table for RMQS and #Vers2022; this adds
+covariates, not another trait scenario. With GDAL CLI, curl, terra, data.table
+and the existing QuantEco-R environment:
+
+```bash
+Rscript --vanilla tests/environment_covariates_smoke.R
+bash R/fetch_environment_rasters.sh /private/environment/rasters
+Rscript --vanilla R/environment_covariates.R /private/source_root /private/all_clean_sp.csv /private/environment/rasters /private/environment/extract
+Rscript --vanilla tests/environment_inference_smoke.R
+EI_DRAWS=200 Rscript --vanilla R/environment_inference.R /private/source_root /private/all_clean_sp.csv /private/environment/extract /private/environment/inference
+Rscript --vanilla R/environment_figures.R /private/environment/inference
+Rscript --vanilla tests/functional_profile_smoke.R
+Rscript --vanilla R/functional_profile.R /private/source_root /private/all_clean_sp.csv /private/environment/extract /private/environment/functional
+```
+
+Data sources: CHELSA v2.1 baseline 1981–2010
+(<https://www.chelsa-climate.org/datasets/chelsa_bioclim>), BIO1, 4, 12,
+15, 17 (~1 km); SoilGrids WCS mean maps
+(<https://docs.isric.org/globaldata/soilgrids/wcs.html>) at native 250 m,
+pH in water, SOC and clay, 0–5, 5–15, 15–30 cm. Download fixed public
+France envelopes; no station coordinate is sent to a remote point API.
+Extract containing cell without interpolation. CHELSA TIFF scale and offset
+are applied by terra; BIO4 additionally divided by 100 to yield SD in °C.
+SoilGrids encodings converted per
+<https://docs.isric.org/globaldata/soilgrids/SoilGrids_faqs_01.html>:
+pH/10, SOC dg/kg /10 (g/kg), clay g/kg /10 (percent).
+Require valid same-depth pH for soil cells without reliable nodata metadata.
+Missing signals remain missing. SoilGrids values are predictions not site
+measurements, and WCS latest is not a permanent version: retain raster hashes
+and freeze the extracted values for future runs. No uncertainty intervals
+downloaded at this exploratory stage.
+
+Validate coordinate orientation against the declared France envelope.
+The source RMQS coordinate headers can be reversed; only a consistent
+orientation is admitted. Mixed orientations stop the run and conflicting
+coordinate pairs within a name-year are excluded; no averaging or imputation.
+Bridge register station codes only via exact explicit normalized sample
+prefix, year and station number, requiring a unique match. Do not equate
+unverified CD_STATION and register identifiers. Keep station-year and
+spatial block distinction. Use #Vers2022 quantitative protocol declarations
+only, no qualitative or historical linking. Manifest contains input and raster
+MD5, native resolutions and source URLs. The private extract contains
+station keys and covariates, without coordinates. Do not commit it.
+
+Initial inference sensitivity: reuse strict complete observation-unit
+frames and existing S1/S3 supports. 200 targeted nested permutations,
+fixed standardized slopes on common informative sites, nine declared
+univariate predictors (altitude, five CHELSA variables, three 5–15 cm
+SoilGrids variables). Minimum 20 reference/pair sites and five distinct
+predictor values; compare sampled vs paired reference and vs complete
+reference. Operational success requires absolute standardized slope error
+<=0.1 and at least 80% of informative reference sites. Sign agreement
+reported only for |reference beta|>=0.2. These thresholds are illustrative:
+correlated covariates, weak slopes, selection of site support, and spatial
+dependence preclude causal or independent-effect interpretation. No
+significance selection or environmental extrapolation. Depths 0–5 and
+15–30 remain available for sensitivity. Max observed effort is a reference,
+not ground truth.
+
+For SKR, fit Pearson K on S^2 for log and raw trait values, at least ten
+paired informative stations and three distinct S^2 values. Higher moments
+require >=10 individual measurements/counts and >=3 distinct trait values.
+Track full and paired slopes, intercepts and residual RMSE, with 0.1 / 0.25 /
+0.5 absolute tolerances and >=80% support (0.5x and 2x sensitivity).
+Joint success is a draw-level event for those criteria, not a combination
+of marginal local success frequencies. The 100% reference is an identity,
+not validation. Existing capture x weighing analyses are retained, not
+re-run; this extension specifically targets capture-stage inference.
+
+Trait size-class profiles use exact hypergeometric probability under
+rarefaction of the observed captured pool, with equal N=20/50/100 and
+unmatched counted animals in the denominator. Size bins based on unweighted
+species-level BETSI quartiles within each strict protocol frame. Report
+paired exposure/coverage contrasts and descriptive site bootstrap intervals;
+do not interpret these as occupancy detection probabilities or density.
+For comparison of carabid mass and length, use on-site measured individuals
+with both BETSI length and held-out spatial-block species mean mass available.
+S2 training minimum five masses at two other blocks, no focal records.
+Compare ranks and separate standardized environmental slopes on common
+finite station support; no raw unit equivalence or inference of individual
+length. No new S5.

@@ -1,0 +1,21 @@
+# Analytic equal-capture-N contrast of observed trait classes.
+fp_presence<-function(N,A,k){
+ if(!is.finite(N)||!is.finite(A)||N<k||A<0||A>N)return(NA_real_)
+ if(N-A<k)return(1)
+ -expm1(lchoose(N-A,k)-lchoose(N,k))
+}
+fp_ci<-function(x,B=200,seed=1L){
+ x<-x[is.finite(x)];if(length(x)<10)return(c(NA_real_,NA_real_))
+ set.seed(seed);z<-replicate(B,mean(sample(x,length(x),TRUE)))
+ unname(quantile(z,c(.025,.975)))
+}
+fp_mom<-function(x){
+ if(!length(x))return(setNames(rep(NA_real_,4),c("mean","sd","skew","kurt")))
+ z<-data.table::data.table(x=log(x))[,.(w=.N),by=x]
+ tr_mom(z$x,z$w,sum(z$w))[c("mean","sd","skew","kurt")]
+}
+fp_rho<-function(x,y){
+ ok<-is.finite(x)&is.finite(y)
+ if(sum(ok)<10||length(unique(x[ok]))<3||length(unique(y[ok]))<3)return(NA_real_)
+ cor(x[ok],y[ok],method="spearman")
+}
