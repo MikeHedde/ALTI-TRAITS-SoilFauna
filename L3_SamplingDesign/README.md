@@ -897,3 +897,111 @@ includes input basenames and MD5 hashes plus R session information.
   and fidelity on matched support. Do not select a raw/log scale or a
   metric solely because it favors a candidate representation. These are
   planned analyses, not results from an additional run.
+
+### Consolidated robustness design (S1–S4, 200 replicates)
+
+`trait_robustness_consolidated.R` is a new driver, preserving the previous
+pilot for reproducibility. It requires the existing R environment with
+data.table, ggplot2, Rcpp and an available C++17 compiler (include the
+conda environment's bin directory in PATH). It reads the same audited
+inputs. Run a frozen copy of the source directory; the C++ cache is private.
+
+    Rscript --vanilla tests/trait_robustness_consolidated_smoke.R
+    TR_DRAWS=200 TR_JOINT_DRAWS=200 Rscript --vanilla R/trait_robustness_consolidated.R /private/source_root /private/all_clean_sp.csv /private/consolidated
+    Rscript --vanilla R/trait_robustness_consolidated_figures.R /private/consolidated
+
+- Capture: exact evaluation of all 63 or 1023 nonempty subsets for full
+  six- or ten-unit reference stations, equally weighted within each effort.
+  For six-of-ten conditional reference, use 200 independent nested
+  permutations, retaining repetitions. The common-six estimand combines
+  station-level medians equally; its exact vs Monte Carlo station counts
+  are reported in 01a/11a. Across-station SKR needs matched draw-level
+  moments, hence 200 nested random permutations even when subset-level
+  recovery can be enumerated. Hold-out comparisons use the existing
+  S1/S2_LOSO/S4_LOSO shared support and pooled log-mass IQR.
+- The C++ kernel calculates the same exact one-dimensional empirical W1,
+  W2 and KS, the same functional coverage, Pearson raw/log moments, and
+  empirical inverse-ECDF quantiles. It caches the distributions per
+  subset, uses double precision, and preserves actual measured n for
+  moment gates (>=10 individuals and >=3 distinct trait values). Tiny
+  floating-point endpoint and quantile-boundary differences are possible.
+  The synthetic tests compare kernel distances/moments/coverage with the
+  previous R implementation and check complete-effort recovery and empty
+  distributions.
+- S4 calibration: threshold >=5/10/20/30 individuals, >=2 distinct
+  other spatial blocks per species. Individual-pooled versus
+  equal-population probability weighting (each training spatial block
+  contributes equal total probability for that species). S2_LOSO uses the
+  arithmetic mass mean of the same weighted training distribution. Report
+  calibration coverage, aggregate fidelity, paired station-minus-individual
+  errors at each threshold (same target) and raw/log SKR. Raising an
+  eligibility threshold cannot change the prediction for a species already
+  eligible at all thresholds; it changes the support. The >=30 support
+  is the common strict support; the threshold curves themselves use
+  threshold-specific support and must not be interpreted as a causal
+  effect of increasing sample size. FDS is not recoupled to RMQS; its
+  separate previous transfer sensitivity remains unchanged.
+- Joint capture x measurement: full observed **measured and identified**
+  station mass distribution as target (not unweighed captured individuals
+  or ecological truth); capture effort 2/4/6 and for ten-unit stations
+  8/10. 200 nested capture draws. Absolute weighing budgets 5, 10, 20,
+  30, 50, 100 and fractions 25/50/75/100% of the selected individuals.
+  Cap absolute budget at available measured individuals, report actual
+  n and cap attainment; censorship by availability is not a failure of
+  a feasible census. Four conceptual strategies: random, proportional
+  minimum-one-per-species, training-variability (other-station log-mass
+  SD, fallback 1), rare-taxon census with exploratory rarity definitions
+  <=2/3/5 individuals, minimum one for other taxa; allocate the remainder
+  by proportional priority. If mandatory allocation exceeds the budget,
+  strategy is infeasible, not silently altered. For stratification weights
+  N_s/n_s use the counts in the selected capture units. Separate feasibility,
+  conditional distance, unconditional illustrative success, and paired
+  deltas vs random on matching draws. Also report proportional-reference
+  medians on the same feasible draw support for rare/SD comparisons; compare
+  aggregate medians descriptively, not as paired median deltas against
+  proportional. No financial or laboratory cost model; no imposed ceiling.
+  Individual subsampling is independent between budgets conditional on
+  shared capture draw; curve monotonicity of finite-draw summaries is not
+  guaranteed.
+- Streaming SKR: accumulate paired sufficient statistics across stations,
+  for each draw and effort/budget, with >=10 informative paired stations,
+  >=3 distinct squared skewness values on both sides. Compute raw and log
+  fits separately. Draw IQR is Monte Carlo variation, not a population
+  confidence interval. At full-effort calibration there is only one
+  deterministic contrast. As in the pilot, Pearson's inequality creates
+  mathematical coupling; no ecological null test or causal inference.
+- S3 count-register-only for Isopoda, Diplopoda and Araneae, same register
+  eligibility and stage caveats as V4. The earlier conditional detection
+  and method complementarity analyses remain unchanged; no automatic
+  detectability correction. No S5 and no new calibration source.
+- 01–02 measured capture and SKR; 03–06 calibration support, fidelity,
+  matched weighting delta and SKR; 07–08 joint capture/weighing and SKR;
+  09–12 register support, capture and SKR; 00 budget and strategy keys.
+  Results are written cohort-by-cohort; private output contains only
+  aggregates and input fingerprints, not site identifiers. Thresholds
+  W1/IQR, W2/IQR, KS <=0.1 and |ΔS|<=0.25, |ΔK|<=0.5 are exploratory
+  criteria; noncomputable cases remain in the denominator of success.
+
+    Rscript --vanilla R/trait_robustness_consolidated_decision.R /private/consolidated
+    TR_DRAWS=200 Rscript --vanilla R/trait_robustness_influence.R /private/source_root /private/consolidated
+
+- 13: illustrative Pareto frontiers over capture units and nominal measurement
+  budget (absolute and relative budgets separately) for success targets
+  50% and 80%. All feasible nondominated combinations reported, or
+  not-attained. The log-moment success conditional on an informative
+  reference is separately labeled; cannot assume equivalence to overall
+  success. The thresholds are not fixed biological or economical optima.
+- 14: sensitivity of each observed reference SKR slope to leaving out one
+  station, min/max slope, maximum leverage and Cook distance, no site
+  identifiers. 15: targeted re-randomization of full-effort weighing on
+  carabid ten-unit stations (30/50/100 budget, 200 draws) after leaving out
+  the one or two stations with largest absolute leave-one-out change in
+  raw reference slope. Report all stations first; exclusions are solely a
+  leverage check, not justified removals for the primary analysis.
+  Both scales evaluated on those same alternative sites. Uses new
+  independently seeded measurement draws, not the exact same draws as 07–08.
+
+For recovery after completed measured-cohort exports, `TR_REGISTER_ONLY=1`
+reuses the same audited source preparation but runs only the S3 count
+register and writes 09–12 (and identical input/run metadata). Do not
+change source inputs between the measured and register invocations.
