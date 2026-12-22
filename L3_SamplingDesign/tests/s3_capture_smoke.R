@@ -36,4 +36,12 @@ stopifnot(s3_registry(rbind(base,q),ref)$registry_audit$n_code_invalid==1L)
 # A valid reference with no matched traits is never counted as a successful draw.
 x[,trait:=NA_real_]; r<-s3_site(x,6,6,1,1)
 stopifnot(all(r$p_success==0),all(r$p_valid==0),all(is.na(r$w1)))
+# Araneae: generic length only, no sex-specific proxy and no loss of unmatched counts.
+sp<-copy(iso);sp[,`:=`(class="Arachnida",order="Araneae",valid_name="Fictus arachnid",CD_COLLECTION="spider")]
+sb<-data.table(class="Arachnida",order="Araneae",species="Fictus arachnid",
+ rank="Species",raw_trait_value=c("Body_length","Body_length_female"),trait_value=c(3,30),source_name="x")
+sr<-s3_length_reference(sb)
+stopifnot(nrow(sr)==1L,sr$group=="Araneae",sr$trait==3)
+sreg<-s3_registry(rbind(base,sp),sr)
+stopifnot(nrow(sreg$records)==1L,sreg$records$group=="Araneae",sreg$records$count==2L,sreg$records$trait==3)
 cat("S3 CAPTURE SMOKE SUCCESS\n")

@@ -1,6 +1,6 @@
 # Abundance-weighted S3 on recorded captures, independent of individual weighing.
 suppressPackageStartupMessages(library(data.table))
-s3_group <- function(class,order) fcase(class=="Diplopoda","Diplopoda",order=="Isopoda","Isopoda",default=NA_character_)
+s3_group <- function(class,order) fcase(class=="Diplopoda","Diplopoda",order=="Isopoda","Isopoda",order=="Araneae","Araneae",default=NA_character_)
 s3_num <- function(x) suppressWarnings(as.numeric(sub(",",".",trimws(as.character(x)),fixed=TRUE)))
 s3_key <- function(x) {
  x<-tolower(trimws(gsub("[[:space:]]+"," ",x)))
@@ -52,7 +52,7 @@ s3_registry <- function(raw,ref) {
  dq[,duplicate_collection:=TRUE];bad[,invalid_count_or_code:=TRUE]
  g[,taxon:=fifelse(rank=="S",s3_key(valid_name),NA_character_)]
  g[ref,on=.(group,taxon),trait:=i.trait]
- candidates<-rbindlist(lapply(c("Isopoda","Diplopoda"),function(gr){a<-copy(frame);a[,group:=gr];a}))
+ candidates<-rbindlist(lapply(c("Isopoda","Diplopoda","Araneae"),function(gr){a<-copy(frame);a[,group:=gr];a}))
  candidates[, `:=`(duplicate_collection=FALSE,invalid_count_or_code=FALSE,positive=FALSE,identified=FALSE,matched=FALSE)]
  candidates[dq,on=.(group,year,site,method),duplicate_collection:=TRUE]
  candidates[bad,on=.(group,year,site,method),invalid_count_or_code:=TRUE]

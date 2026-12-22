@@ -5,8 +5,8 @@ mc_plot<-function(dest){
  core<-fread(file.path(dest,"06_barber_tri.csv"))
  res<-list(scenarios=fread(file.path(dest,"04_scenarios.csv")),incremental=fread(file.path(dest,"05_incremental.csv")))
 sty<-theme_bw(base_size=12)+theme(legend.position="bottom",panel.grid.minor=element_blank(),plot.title=element_text(face="bold"),strip.background=element_rect(fill="#F0F0F0",colour=NA))
-pal<-c(Carabidae="#447D9B",Isopoda="#338568",Diplopoda="#9266A3")
-labels<-c(Carabidae="Carabidés",Isopoda="Isopodes",Diplopoda="Diplopodes")
+pal<-c(Carabidae="#447D9B",Isopoda="#338568",Diplopoda="#9266A3",Araneae="#A16D31")
+labels<-c(Carabidae="Carabidés",Isopoda="Isopodes",Diplopoda="Diplopodes",Araneae="Araignées")
 a<-melt(core,id.vars=c("group","year","n_paired"),measure.vars=c("p_gain_b_species","p_gain_b_trait"),variable.name="metric",value.name="proportion")
 a[,metric:=factor(metric,levels=c("p_gain_b_species","p_gain_b_trait"),labels=c("Au moins une espèce supplémentaire","Au moins une valeur BETSI supplémentaire"))]
 a[,label:=paste0(labels[group]," · ",year," (n=",n_paired,")")]

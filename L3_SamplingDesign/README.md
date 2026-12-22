@@ -749,3 +749,121 @@ group/year/frame. With missing cost or insufficient eligible denominator,
 status remains unresolved. It is an exploratory trade-off on observed
 collections, not a field optimum. Never publish the private output tables
 or figures without owner approval.
+
+### Trait-distribution robustness, higher moments and held-out S4 (V4 pilot)
+
+Extends the V3 design without replacing the existing decision grid. The
+new driver reuses the audited V3 preparation, keeps measured and count
+support separate, and adds **Araneae** to the RMQS register/BETSI S3
+pipeline. Diplopoda 2025 remain excluded pending processing confirmation.
+Isopoda, Diplopoda and Araneae use S3 only; no individual trait values are
+imputed for them. General species-level positive numeric BETSI Body_length
+is matched strictly, with no silent synonym substitution or combination
+of male/female-specific values. The recorded captures include stage-unresolved
+individuals; assigned species trait values are not individual measurements.
+
+    Rscript --vanilla tests/trait_robustness_smoke.R
+    Rscript --vanilla tests/s3_capture_smoke.R
+    Rscript --vanilla tests/method_complementarity_smoke.R
+    TR_DRAWS=20 Rscript --vanilla R/trait_robustness.R /private/source_root /private/all_clean_sp.csv /private/trait_robustness
+
+Optional environment variable TR_FDS_MASSES points to the audited private
+FDS individual-mass QC export (no raw data in Git). It adds a **separate
+external transfer sensitivity for carabids**, using taxa with >=5 positive
+masses across >=2 project/site blocks after excluding duplicate-visible
+or campaign/plot-disagreement flags; exact binomial matching only. It
+compares external FDS S4 to in-domain LOSO S4 on identical RMQS species
+and individual support; never merges the two training pools. The owner
+confirmed comparable protocols within FDS and the 2015 morphometry
+workbook, not necessarily between FDS and RMQS or #Vers2022; transfer
+performance is descriptive. Earthworm FDS masses are not combined with
+#Vers2022 without an explicit cross-study protocol bridge. The
+morphometric workbook remains separate (uncertain individual linkage);
+no fictitious mass-length conversion.
+
+#### Design and metrics
+
+- For each eligible station, use 20 independently drawn nested
+  permutations of its available sampling units, same permutations across
+  scenarios and effort. Six-unit common frame and conditional ten-unit
+  frame are separate. At the maximum observed reference, self-recovery
+  is tautological; the reference is not ecological truth.
+- W1 and W2 are exact weighted empirical quantile/CDF distances on log
+  trait; use group/scope/scenario constant pooled inverse-ECDF IQR
+  (not V3 type-8 IQR). Raw log W1/W2 retained, normalized distances missing
+  when IQR zero. KS is the maximum CDF gap, dimensionless. Thresholds
+  W1 <= .1, W2 <= .1 and KS <= .1 are exploratory, **not equivalent
+  biological tolerances**. No distribution is assumed Gaussian.
+- Functional coverage: fraction of reference probability mass in occupied
+  pooled log-trait decile bins, proportion of reference occupied bins
+  recovered, and fraction inside selected min/max, with missing low/high
+  tails. Duplicate cutpoints collapsed. These are relative recovery
+  diagnostics, not ecological completeness estimates.
+- Pearson skewness and kurtosis (K, not excess), empirical weighted
+  moments (no sample-size bias correction). Gate moment comparisons on
+  >=10 selected/target individuals and >=3 distinct values (explicit
+  exploratory guardrail, not guaranteed estimation accuracy). Variance
+  zero and two-level degeneracy are not interpreted as valid SKR.
+  Keep signed and absolute errors, difference in Pearson gap K-S^2-1,
+  Q05/Q10/Q90/Q95, median/IQR, and raw-vs-log moment sensitivity.
+- SKR: fit K ~ S^2 for each resampling draw across exactly the same
+  candidate/reference informative stations (>=10 pairs with variable
+  S^2); report slope, intercept and delta with draw IQR and number of
+  pairs. This is a paired descriptive assessment, not an ecological
+  null-model test. Changing valid support by effort can affect estimates;
+  report it, and do not infer ecological drivers.
+- S4 primary: pooled empirical species mass distribution learned from
+  **other spatial stations** only (year prefix removed for RMQS block),
+  >=5 measured individuals and >=2 other station blocks; reference uses
+  complete stations. Species with insufficient training excluded from the
+  shared LOSO support and reported. Mixture weights are counts of *held-out
+  measured* individuals by species and unit, not assumed counts of all
+  captured animals, never held-out masses in training. S2_LOSO uses the
+  arithmetic mass mean from precisely the same external training support.
+  Compare S1, S2_LOSO and S4_LOSO to held-out S1 (common mass IQR),
+  plus S4 self-convergence separately. Original S2 pooled and S3 retained
+  on the original common measured support; S3 length is not equivalent to
+  mass. Pooled training individuals weight abundant sampled populations
+  more strongly; equal-population/gradient-conditioned sensitivity remains
+  future work.
+- Selection of individuals: within stations with >=30 measured individuals,
+  random selection vs minimum-one-per-species stratification with
+  proportional or other-station training SD priority; budget 5/10/20/30.
+  Strata with unavailable/zero training SD use explicit priority multiplier
+  1. Allocation priority heuristic, not a proof of Neyman optimality for
+  higher moments or W1. Stratified estimators weight each selected
+  individual by known stratum size / sampled stratum size. Stratification
+  infeasible when n < number of taxa; compare with random only on matched
+  feasible sites, and retain random infeasible cases separately. This
+  assumes species and abundances in the measured reference are already
+  known, not a test of unidentified captures or labor costs.
+- Conditional repeat detection: positive observed taxon site-methods,
+  zero-truncated binomial adjusted for number of replicated units,
+  require >=7 observed positive sites and >=2 repeated sites; unstable
+  boundary/SE estimates rejected. Species-level random-effects meta-
+  regression on log2 BETSI trait (and S2 mass if available >=5 measures),
+  sensitivity >=10 sites; OR per trait doubling. Provisional negative
+  records, heterogeneous detection and activity-density remain limitations;
+  this is NOT occupancy, abundance correction, individual detection, or
+  a replacement for earlier occupancy models. Paired method complementarity
+  includes spiders across PB/TM/GPD/DVAC; GPD/DVAC are complete protocols,
+  not independent detection replicates.
+- No altitude model or cross-study calibration presumed. No actual
+  field/lab time data; no claim of economic optimum.
+
+Outputs: 01–05 register/scale/LOSO support; 06–09 distribution recovery,
+moment errors, paired SKR and illustrative thresholds; 10 eligible
+register sites including no match; 11 selection strategy; 12–13
+conditional detection audit/meta-regressions; 14–15 expanded method
+complementarity; optional 16 external FDS transfer. Plots regenerated by
+the driver. Run settings record the resampling count. **Only aggregate
+tables and figures** in private output, no station/individual records or
+unpublished results in Git. Increase Monte Carlo draws for confirmatory
+analysis after checking pilot results.
+
+Production execution: run a frozen copy of the R sources (do not edit a
+script while Rscript is reading it). `TR_CHECKPOINT_DIR` optionally saves
+private R workspaces at the measured, all-curves, summarized, and
+detection milestones. These checkpoints may contain individual and
+station records: **do not upload or commit them**. The aggregate output
+includes input basenames and MD5 hashes plus R session information.

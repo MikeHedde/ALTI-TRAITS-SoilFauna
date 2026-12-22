@@ -3,8 +3,8 @@ suppressPackageStartupMessages({library(data.table);library(ggplot2)})
 s3_plot_outputs<-function(dest){
 # Interpretable visual comparisons: separate method and reference; conditional
 # register curves visibly distinguished (dashed); structural endpoints noted.
-labs_group<-c(Carabidae_RMQS="Carabidés · Barber",Earthworms="VDT · monolithes",Isopoda="Isopodes",Diplopoda="Diplopodes (2024)")
-pal<-c(Carabidae_RMQS="#447D9B",Earthworms="#BC8150",Isopoda="#338568",Diplopoda="#9266A3")
+labs_group<-c(Carabidae_RMQS="Carabidés · Barber",Earthworms="VDT · monolithes",Isopoda="Isopodes",Diplopoda="Diplopodes (2024)",Araneae="Araignées")
+pal<-c(Carabidae_RMQS="#447D9B",Earthworms="#BC8150",Isopoda="#338568",Diplopoda="#9266A3",Araneae="#A16D31")
 q<-fread(file.path(dest,"05_capture_curves.csv"))
 old_w<-fread(file.path(dest,"07_carabid_10trap_measured.csv"))
 q[,panel:=fcase(method=="pitfall-trap","Pièges Barber",method=="hand-sorting","Tri manuel",default="Monolithes VDT")]

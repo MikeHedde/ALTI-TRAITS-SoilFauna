@@ -2,8 +2,8 @@
 suppressPackageStartupMessages(library(data.table))
 mc_methods<-c("pitfall-trap","hand-sorting","Xshape-trap","DVAC")
 mc_short<-setNames(c("PB","TM","GPD","DVAC"),mc_methods)
-mc_groups<-c("Carabidae","Isopoda","Diplopoda")
-mc_group<-function(class,order,family)fcase(family=="Carabidae","Carabidae",class=="Diplopoda","Diplopoda",order=="Isopoda","Isopoda",default=NA_character_)
+mc_groups<-c("Carabidae","Isopoda","Diplopoda","Araneae")
+mc_group<-function(class,order,family)fcase(family=="Carabidae","Carabidae",class=="Diplopoda","Diplopoda",order=="Isopoda","Isopoda",order=="Araneae","Araneae",default=NA_character_)
 mc_key<-function(x)s3_key(gsub("\\([^)]*\\)"," ",x))
 mc_reference<-function(b){
  b<-copy(b[rank=="Species"&raw_trait_value=="Body_length"])
