@@ -867,3 +867,33 @@ private R workspaces at the measured, all-curves, summarized, and
 detection milestones. These checkpoints may contain individual and
 station records: **do not upload or commit them**. The aggregate output
 includes input basenames and MD5 hashes plus R session information.
+
+### Confirmed design decisions — 2026-12-22
+
+- Retain both scientific objectives: community/trait-distribution
+  characterization and specific recovery of skewness, kurtosis and their
+  relationship (SKR). Do not require the two objectives to yield the same
+  recommendation for capture or measurement effort.
+- Retain **S1–S4 only**. No hybrid local/external S5. Evaluate S4 as an
+  external representation of intraspecific variation, and separately
+  quantify the amount of actual local measurement needed under alternative
+  sampling designs. Isopoda, Diplopoda and Araneae remain S3 only.
+- Species identification precedes weighing; species abundances in captured
+  material are available to allocate the measurement budget. Exhaustive
+  measurement of rare species and subsampling abundant species is
+  operationally feasible if supported by comparisons at equal budget.
+- No prespecified laboratory capacity or maximum number of individuals
+  weighed per station. Estimate effort–fidelity curves over feasible
+  budgets, not a purported economic optimum. Compare random,
+  abundance-proportional stratified, rare-species-priority and
+  training-variability-priority allocation with design weights and common
+  evaluable supports. Rare-species priority and budget definitions are
+  sensitivities, not a fixed biological cutoff. Keep relative and absolute
+  moment errors and assess SKR separately from global distances.
+- Next robustness work: more repetitions or exact subset enumeration where
+  feasible, sensitivity to minimum external calibration sizes
+  (5/10/20/30 individuals), and individual- versus station-balanced
+  calibration. For each calibration comparison, retain both coverage loss
+  and fidelity on matched support. Do not select a raw/log scale or a
+  metric solely because it favors a candidate representation. These are
+  planned analyses, not results from an additional run.
