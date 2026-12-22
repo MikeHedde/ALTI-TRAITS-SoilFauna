@@ -1082,3 +1082,66 @@ whole-unit effort; 04–06 registry audits and scales; 07 equal-captured-N S3,
 12–13 joint protocol/count/measurement curves; 14 paired incremental
 contrasts at identical Barber subsets; 15 matched SKR. All are aggregates.
 Missing or small-support values must be reported, not extrapolated.
+
+### Objective-specific convergence and resource decisions (S1–S4)
+
+Targeted extension of the frozen consolidated and capture tradeoff runs.
+From `L3_SamplingDesign`:
+
+```bash
+Rscript --vanilla tests/objective_convergence_smoke.R
+OC_DRAWS=500 Rscript --vanilla R/objective_convergence.R /private/source_root /private/all_clean_sp.csv /private/objectives
+Rscript --vanilla R/autonomous_decision.R /private/consolidated /private/capture_tradeoff /private/objectives
+OC_DRAWS=500 Rscript --vanilla R/autonomous_tail.R /private/source_root /private/all_clean_sp.csv /private/objectives
+Rscript --vanilla R/autonomous_figures.R /private/objectives
+```
+
+The first run computes exact nonempty subsets of the strict nominal effort,
+separately by frame. In S1, masses are limited to already measured animals;
+identified count-based Hill metrics use the same sites. In S3, trait
+distributions use only matched counts and the external species-level trait.
+References are the observed maximum in each frame, never the true community.
+W1 and W2 on log-traits are normalized by the frame's individual IQR (S1)
+or species-unweighted IQR (S3); count-weighted IQR is an S3 sensitivity scale.
+KS is unscaled. A one-value reference is not informative for distribution
+distances; high moments require the declared minimum support. Report both
+conditional and all-site success, plus denominators, not only successes.
+The exact subset probabilities are averaged with equal site weight; 500
+nested permutations evaluate common-site rank correlation and dispersion, and
+spatial-block bootstrap gives descriptive uncertainty (not a survey CI).
+Equal numerical distance thresholds do not represent equal ecological errors.
+Rank stability is not validation of an environmental gradient.
+
+The method comparison draws the same realized captured N (20, 50, 100)
+from paired portfolios, including unmatched individuals. Compare gain and
+loss of distinct external trait values, their net difference, and W1
+success against the observed union. Equal-method weighting is a sensitivity
+estimand, not a density correction. PB+GPD and full four-method frames are
+separate. No merging of quantitative and qualitative earthworm sites.
+
+The decision script reuses the 200-draw frozen aggregates after confirming
+identical input MD5 manifests. It reports exact resource nondominance and a
+two-percentage-point rounding sensitivity (not statistical equivalence);
+resources are units, requested weighing budget and explicit GPD addition.
+The 60/80/90% target grid includes 95% feasibility; W1 and moment criteria
+are marginal rather than simultaneous success probabilities. Costs and
+cost-optimal field allocations cannot be inferred. S4 LOSO vs S2 is compared
+on the same held-out support per calibration threshold; coverage is reported
+alongside fidelity. Do not select thresholds merely by lowest error on
+changing test support.
+
+The new post-identification priority is an allocation strategy, not an S5:
+species with training-only extreme mean log mass receive higher priority;
+the focal spatial block is excluded. Require at least 5 masses in 2 other
+blocks, else neutral priority. Within-species selection remains random;
+reconstruct with N_s/n_s weights. Compare paired changes against
+proportional stratification; no oracle access to focal unmeasured masses.
+Test at maximum effort as a targeted sensitivity, not a new joint grid.
+
+Private outputs 01–04: exact convergence, rankings, scale audit,
+complementarity gains/losses; 05–07: Pareto and resource targets; 08: LOSO
+coverage/sensitivity; 09–11: weighing allocation contrasts and tail priority.
+Include input hash and settings manifests. Figures F01–F07 refer to these
+tables. Exact-frame aggregates are written as checkpoints. Keep all private
+outputs outside Git. The synthetic objective test and actual restricted-input
+runs are required before use.
