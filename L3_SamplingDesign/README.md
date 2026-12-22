@@ -681,3 +681,71 @@ Plots can be regenerated independently from the aggregate outputs:
 ```bash
 Rscript --vanilla R/method_complementarity_figures.R /private/method_complementarity
 ```
+
+### Multi-taxon sampling decision grid
+
+Run after the V3/comparative, S3 capture and paired-method analyses. The
+input root contains the private aggregate directories
+`comparative_v1`, `earthworm_v3_published/tables`,
+`s3_capture_v1/s3`, and `method_complementarity_v1`.
+No site or individual records are read by this synthesis.
+
+    Rscript --vanilla tests/decision_grid_smoke.R
+    Rscript --vanilla R/decision_grid.R /private/aggregate_root /private/decision_grid
+
+The separate objectives are inventory (relative richness, represented
+reference abundance, incidence coverage), distribution fidelity (probability
+of normalized W1 <= 0.10 within the original scenario/scope), and yield
+(proportions of positive union stations with >=20 BETSI-matched individuals
+and >=2 distinct external trait values). Yield is a prerequisite, not a
+proof of fidelity or a recommendation to weigh 20 individuals. S1 and S2
+are limited to taxa with actual observed masses; isopods and diplopods
+are S3 only. Keep the matched common support separate from the S3 count
+register. Report capture and individual-measurement efforts separately.
+A median recovery of 100% can be misleading in species-poor references;
+read the informative-reference counts alongside recovery.
+
+Thresholds 60%, 80%, 90% and the minimum of 10 valid sites are illustrative
+screening parameters, not statistically calibrated tolerances. The
+threshold table searches the first observed effort reaching each threshold
+before the maximum reference effort. If none qualifies, report that rather
+than calling the tautological endpoint a validated requirement. The
+register-based S3 curves and new-group diagnostic remain descriptive:
+their support differs from the common measured scope. In the paired
+comparisons, the same group/year/frame stations are used for each subset,
+not necessarily the same stations or positive denominators between taxa.
+No multi-taxon score or joint success probability is inferred. Diplopods
+2025 remain excluded. Method-level normalized W1 is unresolved if fewer
+than 10 informative references, the primary log-IQR is zero, or fewer
+than 10 valid distances; alternative-scale distances in the source grid
+are not interchangeable.
+
+Outputs 01–03: capture curves, pre-reference threshold crossings and S3
+reference diagnostic. Outputs 04–07: full method-combination grid, threshold
+sensitivity, marginal gains and paired Barber–hand-sorting complementarity.
+Outputs 08–10: cost input, protocol cost and group/frame/objective Pareto
+status. Output 11: independent individual-subsampling results; output 12:
+replicate-level capture workload, output 13: separate individual mass
+measurement-time template. Two plots contrast inventory, trait fidelity
+and collection yield.
+
+Costs default to missing; no cost-optimal protocol is identified without
+recorded workload. To calculate costs, copy 08_cost_inputs.csv and fill
+person-minutes (not clock time): per-method fixed field workload once per
+station, field workload per unit, lab sorting/identification per unit.
+Include deployment and retrieval for PB/GPD; GPD is one whole trap (four
+arms), DVAC one complete protocol. PB+TM+GPD+DVAC uses the year-specific
+nominal effort. Fixed shared travel/overheads/resources are not represented;
+the linear/additive workload model needs validation, particularly if lab
+time depends on yield. Do not double-count shared sorting across taxonomic
+groups. The separate mass-measurement template is not part of the S3 cost.
+Run with the filled table as optional third argument:
+
+    Rscript --vanilla R/decision_grid.R /private/aggregate_root /private/decision_grid_costed /private/cost_inputs.csv
+
+Pareto screening uses total measured person-minutes and maximizes median
+richness recovery (inventory) or both yield proportions separately, within
+group/year/frame. With missing cost or insufficient eligible denominator,
+status remains unresolved. It is an exploratory trade-off on observed
+collections, not a field optimum. Never publish the private output tables
+or figures without owner approval.
